@@ -1,0 +1,57 @@
+{
+  "acontecimiento_id": "2026-11-29-rio-parana-villa-paranacito-baja-1-60-metros",
+  "titulo": "El Río Paraná en Villa Paranacito Baja a 1,60 Metros: Sin Alerta pero con Precaución",
+  "copete": "El caudal del río Paraná a la altura de Villa Paranacito registró un descenso de 25 centímetros en la última semana, situándose en 1,60 metros y muy por debajo del nivel de alerta.",
+  "cuerpo": [
+    "El río Paraná, vital arteria para la vida y la economía del Delta entrerriano, ha experimentado un marcado descenso en su nivel a la altura de Villa Paranacito. En la última semana, la Prefectura Naval Argentina registró una baja de 25 centímetros, llevando la altura a 1,60 metros. Esta situación, aunque no representa un riesgo inmediato de evacuación, mantiene a las autoridades y a la comunidad en estado de monitoreo constante.",
+    "Según los registros de la estación local de Prefectura Naval Argentina en Villa Paranacito, el nivel actual de 1,60 metros se encuentra significativamente por debajo del umbral de alerta establecido en 2,30 metros. La tendencia descendente se mantiene, lo que sugiere la necesidad de seguir de cerca la evolución hidrométrica en las próximas semanas, especialmente de cara a la temporada estival.",
+    "Para los vecinos de Villa Paranacito y las Islas del Ibicuy, el descenso del río impacta directamente en la navegación, el acceso a muelles y la toma de agua para consumo o producción. Si bien la situación actual no es crítica, los navegantes deben extremar las precauciones ante la posible aparición de bancos de arena o la disminución de la profundidad en pasos habituales. Pescadores y productores también ajustan sus actividades a las nuevas condiciones del caudal.",
+    "Desde el Municipio de Islas del Ibicuy se informó que se mantiene un seguimiento diario de los informes hidrométricos. Se recomienda a la comunidad estar atenta a los comunicados oficiales y, en caso de requerir asistencia o reportar alguna anomalía relacionada con el río, contactar a la Prefectura Naval Argentina local o a las autoridades municipales. La prevención y la información son claves para afrontar estas variaciones naturales del ecosistema del Delta."
+  ],
+  "resumen": "El río Paraná en Villa Paranacito descendió 25 centímetros en una semana, alcanzando 1,60 metros. Aunque está por debajo del nivel de alerta de 2,30 metros, la Prefectura Naval monitorea la tendencia. Se recomienda precaución a navegantes y estar atentos a comunicados oficiales por el impacto en la vida isleña.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Río Paraná",
+    "Nivel del Río",
+    "Delta Entrerriano",
+    "Prefectura Naval",
+    "Hidrometría"
+  ],
+  "slug": "rio-parana-villa-paranacito-baja-1-60-metros",
+  "resumen_whatsapp": "🚨 Río Paraná en Villa Paranacito baja a 1,60m. Sin alerta, pero precaución para navegantes. Monitoreo constante. #VillaParanacito #RíoParaná",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/amp/el-rio-parana-bajo-25-centimetros-las-proyecciones-para-diciembre.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3k9fmINWl01V83uKbfaVMJ",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/amp/el-rio-parana-bajo-25-centimetros-las-proyecciones-para-diciembre.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3k9fmINWl01V83uKbfaVMJ",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/amp/el-rio-parana-bajo-25-centimetros-las-proyecciones-para-diciembre.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3k9fmINWl01V83uKbfaVMJ",
+      "fecha_consulta": "2026-11-29T01:03:25.923660"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "01:03",
+      "fecha": "2026-11-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El río Paraná en Villa Paranacito descendió 25 centímetros en una semana, alcanzando 1,60 metros. Aunque está por debajo del nivel de alerta de 2,30 metros, la Prefectura Naval monitorea la tendencia.",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "1f744364488ae28aa84f31897620625944d9cd7f45c890aae72ea5b1c05e1c9c"
+  ],
+  "fecha_iso": "2026-11-29T01:03:25.923660",
+  "fecha_inicio_iso": "2026-11-29T01:03:25.923660",
+  "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:25.923660",
+  "fecha_publicacion": "29 de Noviembre de 2026, 01:03 hs",
+  "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 01:03 hs",
+  "archivo": "2026-11-29-rio-parana-villa-paranacito-baja-1-60-metros.json"
+}

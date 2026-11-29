@@ -1,5 +1,121 @@
 [
   {
+    "acontecimiento_id": "2026-11-29-fiscalia-paranacito-secuestro-vehiculo-robado-ruta-12",
+    "slug": "fiscalia-paranacito-secuestro-vehiculo-robado-ruta-12",
+    "titulo": "Refuerzan Controles en Ruta 12: Fiscalía de Villa Paranacito Actúa ante Secuestro de Vehículo Robado",
+    "copete": "La intervención de la Fiscalía Auxiliar de Villa Paranacito fue clave en el reciente secuestro de una camioneta robada con patentes paraguayas en la Ruta Nacional 12, reforzando la vigilancia en el corredor vial del Delta.",
+    "categoria": "Sociedad",
+    "tags": [
+      "Villa Paranacito",
+      "Ruta 12",
+      "Seguridad Vial",
+      "Fiscalía",
+      "Delta Entrerriano",
+      "Vehículo Robado"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "29 de Noviembre de 2026, 01:03 hs",
+    "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 01:03 hs",
+    "fecha_inicio_iso": "2026-11-29T01:03:40.040868",
+    "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:40.040868",
+    "resumen_whatsapp": "🚨 La Fiscalía de Villa Paranacito actuó en el secuestro de una Hilux robada en Ruta 12, reforzando la seguridad vial en el Delta. ¡Atención vecinos!"
+  },
+  {
+    "acontecimiento_id": "2026-11-29-rio-parana-villa-paranacito-baja-1-60-metros",
+    "slug": "rio-parana-villa-paranacito-baja-1-60-metros",
+    "titulo": "El Río Paraná en Villa Paranacito Baja a 1,60 Metros: Sin Alerta pero con Precaución",
+    "copete": "El caudal del río Paraná a la altura de Villa Paranacito registró un descenso de 25 centímetros en la última semana, situándose en 1,60 metros y muy por debajo del nivel de alerta.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Río Paraná",
+      "Nivel del Río",
+      "Delta Entrerriano",
+      "Prefectura Naval",
+      "Hidrometría"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "29 de Noviembre de 2026, 01:03 hs",
+    "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 01:03 hs",
+    "fecha_inicio_iso": "2026-11-29T01:03:25.923660",
+    "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:25.923660",
+    "resumen_whatsapp": "🚨 Río Paraná en Villa Paranacito baja a 1,60m. Sin alerta, pero precaución para navegantes. Monitoreo constante. #VillaParanacito #RíoParaná"
+  },
+  {
+    "acontecimiento_id": "2026-11-27-niveles-rios-normales-villa-paranacito-delta",
+    "slug": "niveles-rios-normales-villa-paranacito-delta",
+    "titulo": "Monitoreo Hídrico: Ríos en Niveles Normales en Villa Paranacito y el Delta Entrerriano",
+    "copete": "Los niveles de los ríos en Villa Paranacito e Ibicuy se mantienen dentro de los parámetros normales, brindando tranquilidad a los habitantes del Delta entrerriano.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Delta Entrerriano",
+      "Nivel del Río",
+      "Monitoreo Hídrico",
+      "Ibicuy"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 3,
+    "fecha_publicacion": "27 de Noviembre de 2026, 23:55 hs",
+    "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 01:03 hs",
+    "fecha_inicio_iso": "2026-11-27T23:55:41.577230",
+    "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:15.411059",
+    "resumen_whatsapp": "💧 ¡Buenas noticias en el Delta! Los ríos en Villa Paranacito (2.10m) e Ibicuy (1.60m) están en niveles normales. Monitoreo constante para la tranquilidad de los isleños. ✅"
+  },
+  {
+    "acontecimiento_id": "2026-11-29-golpe-narcotrafico-villa-paranacito-detencion-terminal",
+    "slug": "golpe-narcotrafico-villa-paranacito-detencion-terminal",
+    "titulo": "Fuerte Golpe al Narcotráfico en Villa Paranacito: Detienen a una Mujer con Cocaína en la Terminal",
+    "copete": "Un operativo policial en la terminal de ómnibus de Villa Paranacito resultó en la detención de una mujer que transportaba una cantidad significativa de cocaína, en el marco de una investigación contra el narcomenudeo en la región.",
+    "categoria": "Sociedad",
+    "tags": [
+      "Villa Paranacito",
+      "Narcotráfico",
+      "Seguridad",
+      "Operativo Policial",
+      "Islas del Ibicuy"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "29 de Noviembre de 2026, 01:03 hs",
+    "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 01:03 hs",
+    "fecha_inicio_iso": "2026-11-29T01:03:00.831730",
+    "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:00.831730",
+    "resumen_whatsapp": "🚨 Operativo en Villa Paranacito: Detienen a mujer con cocaína en la Terminal de Ómnibus. ¡Fuerzas de seguridad combaten el narcomenudeo en el Delta!"
+  },
+  {
     "acontecimiento_id": "2026-11-23-villa-paranacito-delta-creciente-arroyos-prevencion",
     "slug": "villa-paranacito-delta-creciente-arroyos-prevencion",
     "titulo": "Villa Paranacito y el Delta: Refuerzan Defensas y Asistencia ante la Creciente de Arroyos Locales",
@@ -56,34 +172,6 @@
     "fecha_inicio_iso": "2026-11-26T00:00:24.430876",
     "fecha_ultima_actualizacion_iso": "2026-11-27T23:55:41.581408",
     "resumen_whatsapp": "📰 *Llamado a Concurso – Instituto Superior de Formación Docente Continua – “ Villa Paranacito ” -ISLAS* — google.com"
-  },
-  {
-    "acontecimiento_id": "2026-11-27-niveles-rios-normales-villa-paranacito-delta",
-    "slug": "niveles-rios-normales-villa-paranacito-delta",
-    "titulo": "Monitoreo Hídrico: Ríos en Niveles Normales en Villa Paranacito y el Delta Entrerriano",
-    "copete": "Los niveles de los ríos en Villa Paranacito e Ibicuy se mantienen dentro de los parámetros normales, brindando tranquilidad a los habitantes del Delta entrerriano.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Delta Entrerriano",
-      "Nivel del Río",
-      "Monitoreo Hídrico",
-      "Ibicuy"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "27 de Noviembre de 2026, 23:55 hs",
-    "fecha_ultima_actualizacion": "27 de Noviembre de 2026, 23:55 hs",
-    "fecha_inicio_iso": "2026-11-27T23:55:41.577230",
-    "fecha_ultima_actualizacion_iso": "2026-11-27T23:55:41.577230",
-    "resumen_whatsapp": "💧 ¡Buenas noticias en el Delta! Los ríos en Villa Paranacito (2.10m) e Ibicuy (1.60m) están en niveles normales. Monitoreo constante para la tranquilidad de los isleños. ✅"
   },
   {
     "acontecimiento_id": "2026-11-27-obras-clave-delta-presupuesto-nacional",

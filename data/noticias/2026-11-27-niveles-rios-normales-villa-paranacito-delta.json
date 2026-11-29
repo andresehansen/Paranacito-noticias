@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/monitoreo-permanente-de-la-situacion-meteorologica-e-hidrica-en-entre-rios/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0nxLxv7HTITlb-KqgXrvcI",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/monitoreo-permanente-de-la-situacion-meteorologica-e-hidrica-en-entre-rios/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0nxLxv7HTITlb-KqgXrvcI",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Media",
   "es_alerta": false,
   "requiere_revision": false,
@@ -33,6 +33,16 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/monitoreo-permanente-de-la-situacion-meteorologica-e-hidrica-en-entre-rios/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0nxLxv7HTITlb-KqgXrvcI",
       "fecha_consulta": "2026-11-27T23:55:41.577230"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/el-monitoreo-permanente-de-la-situacion-hidrica-continua-en-entre-rios-con-alerta-verde-meteorologica/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw18ht_Hr1pEHEBZYTlKmROW",
+      "fecha_consulta": "2026-11-29T01:03:08.652717"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lapiramide.net/noticias/2026/11/28/366999-entre-rios-mantiene-el-monitoreo-hidrico-hay-evacuados-y-autoevacuados-en-distintas-localidades&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0Uwk3pn7YGG9d1HuW6bbRW",
+      "fecha_consulta": "2026-11-29T01:03:15.411059"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +52,31 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Los niveles de los ríos en Villa Paranacito (2,10m) e Ibicuy (1,60m) se mantienen estables y dentro de los parámetros normales, según el monitoreo hídrico provincial. Esta situación brinda tranquilida",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "01:03",
+      "fecha": "2026-11-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nivel actual del río en Villa Paranacito es de 1.60 metros (anteriormente 2.10 metros), se establece una alerta en 2.30 metros y evacuación en 2.60 metros, con la situación en 'alerta verde'.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "01:03",
+      "fecha": "2026-11-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nivel del río en Villa Paranacito descendió a 1.60 metros (antes 2.10 metros) con tendencia descendente. Se informa que hay evacuados y autoevacuados en distintas localidades de Entre Ríos, aunque no en Villa Paranacito.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "a16b48831fec50c01c29703e0657ae891d2aaf934dadb8fdae3ad433c0c637fd"
+    "a16b48831fec50c01c29703e0657ae891d2aaf934dadb8fdae3ad433c0c637fd",
+    "e174ee9b12bc9ecdb0352620ec53fbcde4e6273a89a85b34c6fde50018d64982",
+    "7707a6f0672f95e34c4d292b75d9238e44b929a4feffe784f27c0248feb5ee0b"
   ],
   "fecha_iso": "2026-11-27T23:55:41.577230",
   "fecha_inicio_iso": "2026-11-27T23:55:41.577230",
-  "fecha_ultima_actualizacion_iso": "2026-11-27T23:55:41.577230",
+  "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:15.411059",
   "fecha_publicacion": "27 de Noviembre de 2026, 23:55 hs",
-  "fecha_ultima_actualizacion": "27 de Noviembre de 2026, 23:55 hs",
+  "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 01:03 hs",
   "archivo": "2026-11-27-niveles-rios-normales-villa-paranacito-delta.json"
 }

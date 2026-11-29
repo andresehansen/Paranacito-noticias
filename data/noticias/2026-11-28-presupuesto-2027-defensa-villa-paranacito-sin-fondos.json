@@ -35,6 +35,16 @@
       "nombre": "Google News (https://www.examedia.com.ar/)",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPemNndFdjNXdBelAwSmRNX2FIeWxoZXdUeWFCVmkzRzNmalF2Z0RxLWhuVWVLTmcyS3RhTzd5M0NQRmxuTWNXdzF4cE1fX21aUXYtUlRQa282RGZlbzI1NmRFRTlVNWJuWmhaOWo2a1VKdkMtUm1EaWlIdFF3SGxfSG1tbkwtLXRBUjFQOXJVUUtFLUk?oc=5",
       "fecha_consulta": "2026-11-28T16:39:19.269187"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/analisis/804-bordet-presupuesto-2027-obras-entre-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1J5zi17pEmf27Q12QRN544",
+      "fecha_consulta": "2026-11-29T01:03:30.446034"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://informedigital.com.ar/que-dice-la-ia-del-presupuesto-2027-y-como-afecta-a-entre-rios/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1fImeYr3eZ2gVunDAoaiZa",
+      "fecha_consulta": "2026-11-29T01:03:46.032407"
     }
   ],
   "cronologia_actualizaciones": [
@@ -44,15 +54,23 @@
       "fuente": "Google News (https://www.examedia.com.ar/)",
       "dato": "El proyecto de Presupuesto 2027 genera alarma en Villa Paranacito al no incluir una partida específica para obras de defensa, cruciales para la protección hídrica y de infraestructura en el Delta entr",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "01:03",
+      "fecha": "2026-11-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo artículo amplía la noticia al mencionar que la falta de partida específica también afecta a 'agua de Concordia' y 'accesos a Paraná', y destaca que el diputado nacional por Entre Ríos, Gustavo Bordet, es quien realizó reclamos al respecto.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "1edfa805f92ed33e0abb22912868cb555faa917a2d85e0a524b7b1fc5fdef186"
+    "1edfa805f92ed33e0abb22912868cb555faa917a2d85e0a524b7b1fc5fdef186",
+    "3bcdf23c325e22c34159104ecb0315651a77cfdde279406d4d80654024998351"
   ],
   "fecha_iso": "2026-11-28T16:39:19.269187",
   "fecha_inicio_iso": "2026-11-28T16:39:19.269187",
-  "fecha_ultima_actualizacion_iso": "2026-11-28T16:39:19.269187",
+  "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:30.446034",
   "fecha_publicacion": "28 de Noviembre de 2026, 16:39 hs",
-  "fecha_ultima_actualizacion": "28 de Noviembre de 2026, 16:39 hs",
+  "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 01:03 hs",
   "archivo": "2026-11-28-presupuesto-2027-defensa-villa-paranacito-sin-fondos.json"
 }
