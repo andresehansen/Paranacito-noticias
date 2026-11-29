@@ -1,5 +1,36 @@
 [
   {
+    "acontecimiento_id": "2026-11-29-rio-parana-villa-paranacito-baja-1-60-metros",
+    "slug": "rio-parana-villa-paranacito-baja-1-60-metros",
+    "titulo": "El Río Paraná en Villa Paranacito Baja a 1,60 Metros: Sin Alerta pero con Precaución",
+    "copete": "El caudal del río Paraná a la altura de Villa Paranacito registró un descenso de 25 centímetros en la última semana, situándose en 1,60 metros y muy por debajo del nivel de alerta.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Río Paraná",
+      "Nivel del Río",
+      "Delta Entrerriano",
+      "Prefectura Naval",
+      "Hidrometría"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 3,
+    "fecha_publicacion": "29 de Noviembre de 2026, 01:03 hs",
+    "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 22:36 hs",
+    "fecha_inicio_iso": "2026-11-29T01:03:25.923660",
+    "fecha_ultima_actualizacion_iso": "2026-11-29T22:36:34.796145",
+    "resumen_whatsapp": "🚨 Río Paraná en Villa Paranacito baja a 1,60m. Sin alerta, pero precaución para navegantes. Monitoreo constante. #VillaParanacito #RíoParaná"
+  },
+  {
     "acontecimiento_id": "2026-11-29-fiscalia-paranacito-secuestro-vehiculo-robado-ruta-12",
     "slug": "fiscalia-paranacito-secuestro-vehiculo-robado-ruta-12",
     "titulo": "Refuerzan Controles en Ruta 12: Fiscalía de Villa Paranacito Actúa ante Secuestro de Vehículo Robado",
@@ -27,35 +58,6 @@
     "fecha_inicio_iso": "2026-11-29T01:03:40.040868",
     "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:40.040868",
     "resumen_whatsapp": "🚨 La Fiscalía de Villa Paranacito actuó en el secuestro de una Hilux robada en Ruta 12, reforzando la seguridad vial en el Delta. ¡Atención vecinos!"
-  },
-  {
-    "acontecimiento_id": "2026-11-29-rio-parana-villa-paranacito-baja-1-60-metros",
-    "slug": "rio-parana-villa-paranacito-baja-1-60-metros",
-    "titulo": "El Río Paraná en Villa Paranacito Baja a 1,60 Metros: Sin Alerta pero con Precaución",
-    "copete": "El caudal del río Paraná a la altura de Villa Paranacito registró un descenso de 25 centímetros en la última semana, situándose en 1,60 metros y muy por debajo del nivel de alerta.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Río Paraná",
-      "Nivel del Río",
-      "Delta Entrerriano",
-      "Prefectura Naval",
-      "Hidrometría"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "29 de Noviembre de 2026, 01:03 hs",
-    "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 01:03 hs",
-    "fecha_inicio_iso": "2026-11-29T01:03:25.923660",
-    "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:25.923660",
-    "resumen_whatsapp": "🚨 Río Paraná en Villa Paranacito baja a 1,60m. Sin alerta, pero precaución para navegantes. Monitoreo constante. #VillaParanacito #RíoParaná"
   },
   {
     "acontecimiento_id": "2026-11-27-niveles-rios-normales-villa-paranacito-delta",

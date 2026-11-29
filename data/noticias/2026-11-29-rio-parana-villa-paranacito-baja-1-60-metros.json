@@ -24,7 +24,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/amp/el-rio-parana-bajo-25-centimetros-las-proyecciones-para-diciembre.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3k9fmINWl01V83uKbfaVMJ",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/amp/el-rio-parana-bajo-25-centimetros-las-proyecciones-para-diciembre.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3k9fmINWl01V83uKbfaVMJ",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Media",
   "es_alerta": false,
   "requiere_revision": false,
@@ -34,6 +34,16 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/amp/el-rio-parana-bajo-25-centimetros-las-proyecciones-para-diciembre.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3k9fmINWl01V83uKbfaVMJ",
       "fecha_consulta": "2026-11-29T01:03:25.923660"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/situacion-hidrica-en-entre-rios-estado-verde-del-tiempo-pero-persiste-el-impacto-ribereno/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2-tVivuV2vlVnTnVSZ3P_J",
+      "fecha_consulta": "2026-11-29T22:36:24.378826"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/entre-rios-cuatro-puertos-superan-el-nivel-evacuacion-n10294833.html/amp&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0kMk9dGMJUFRFcZcxLCEJu",
+      "fecha_consulta": "2026-11-29T22:36:34.796145"
     }
   ],
   "cronologia_actualizaciones": [
@@ -43,15 +53,31 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El río Paraná en Villa Paranacito descendió 25 centímetros en una semana, alcanzando 1,60 metros. Aunque está por debajo del nivel de alerta de 2,30 metros, la Prefectura Naval monitorea la tendencia.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:36",
+      "fecha": "2026-11-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El río se mantiene estacionario en 1.60 metros.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:36",
+      "fecha": "2026-11-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "1f744364488ae28aa84f31897620625944d9cd7f45c890aae72ea5b1c05e1c9c"
+    "1f744364488ae28aa84f31897620625944d9cd7f45c890aae72ea5b1c05e1c9c",
+    "9f48eff16bb255793636b3cd3b538de30c8dc383c4bc45cc8eb54f61b73239ce",
+    "0d7e36961b253ca59f711f73c615476b3a47b8378e47d236ba65d71501b887c9"
   ],
   "fecha_iso": "2026-11-29T01:03:25.923660",
   "fecha_inicio_iso": "2026-11-29T01:03:25.923660",
-  "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:25.923660",
+  "fecha_ultima_actualizacion_iso": "2026-11-29T22:36:34.796145",
   "fecha_publicacion": "29 de Noviembre de 2026, 01:03 hs",
-  "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 01:03 hs",
+  "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 22:36 hs",
   "archivo": "2026-11-29-rio-parana-villa-paranacito-baja-1-60-metros.json"
 }
