@@ -1,48 +1,48 @@
 {
-  "ultima_actualizacion": "29/11/2026 01:06",
-  "timestamp_iso": "2026-11-29T01:06:48.623121",
+  "ultima_actualizacion": "29/11/2026 12:57",
+  "timestamp_iso": "2026-11-29T12:57:31.086363",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 23,
-    "sensacion_termica": 24,
-    "humedad": 65,
-    "viento_velocidad_kmh": 6,
-    "viento_direccion": "NNE",
-    "presion_hpa": 1014,
+    "temperatura": 28,
+    "sensacion_termica": 29,
+    "humedad": 44,
+    "viento_velocidad_kmh": 9,
+    "viento_direccion": "NE",
+    "presion_hpa": 1016,
     "descripcion": "Cielo despejado",
     "icono": "☀️",
     "pronostico_extendido": [
       {
-        "fecha": "2026-11-28",
+        "fecha": "2026-11-29",
         "temp_max": 32,
-        "temp_min": 16,
+        "temp_min": 18,
         "prob_lluvia": 0,
         "descripcion": "Cielo despejado",
         "icono": "☀️"
       },
       {
-        "fecha": "2026-11-29",
-        "temp_max": 32,
-        "temp_min": 17,
+        "fecha": "2026-11-30",
+        "temp_max": 34,
+        "temp_min": 20,
         "prob_lluvia": 0,
         "descripcion": "Nublado",
         "icono": "☁️"
       },
       {
-        "fecha": "2026-11-30",
-        "temp_max": 34,
+        "fecha": "2026-12-01",
+        "temp_max": 30,
         "temp_min": 20,
-        "prob_lluvia": 2,
-        "descripcion": "Nublado",
-        "icono": "☁️"
+        "prob_lluvia": 65,
+        "descripcion": "Chaparrones moderados",
+        "icono": "🌧️"
       },
       {
-        "fecha": "2026-12-01",
-        "temp_max": 32,
-        "temp_min": 20,
-        "prob_lluvia": 53,
-        "descripcion": "Llovizna moderada",
-        "icono": "🌧️"
+        "fecha": "2026-12-02",
+        "temp_max": 24,
+        "temp_min": 16,
+        "prob_lluvia": 51,
+        "descripcion": "Llovizna leve",
+        "icono": "🌦️"
       }
     ]
   },
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-11-29 01:06"
+    "actualizado": "2026-11-29 12:57"
   }
 }
