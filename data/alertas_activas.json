@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-11-30-rios-calma-paranacito-ibicuy-niveles-normales",
+    "slug": "rios-calma-paranacito-ibicuy-niveles-normales",
+    "titulo": "Ríos en Calma: Villa Paranacito e Ibicuy Reportan Niveles Normales, Lejos de la Alerta Provincial",
+    "copete": "Mientras varios puertos entrerrianos continúan por encima de la cota de evacuación, los niveles de los ríos en Villa Paranacito e Ibicuy se mantienen dentro de los parámetros normales, brindando tranquilidad a los vecinos del Delta.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Ibicuy",
+      "Nivel del Río",
+      "Delta Entrerriano",
+      "Alerta Hídrica"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "30 de Noviembre de 2026, 06:24 hs",
+    "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 06:24 hs",
+    "fecha_inicio_iso": "2026-11-30T06:24:00.342266",
+    "fecha_ultima_actualizacion_iso": "2026-11-30T06:24:00.342266",
+    "resumen_whatsapp": "🌊 Tranquilidad en Villa Paranacito e Ibicuy: niveles de río normales, sin alerta de crecida en el Delta. ¡A seguir informados! ℹ️"
+  },
+  {
     "acontecimiento_id": "2026-11-23-emergencia-hidrica-villa-paranacito-delta-180-dias",
     "slug": "emergencia-hidrica-villa-paranacito-delta-180-dias",
     "titulo": "Emergencia Hídrica en Entre Ríos: Villa Paranacito y el Delta Bajo Alerta por 180 Días",

@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-11-30-rios-calma-paranacito-ibicuy-niveles-normales",
+  "titulo": "Ríos en Calma: Villa Paranacito e Ibicuy Reportan Niveles Normales, Lejos de la Alerta Provincial",
+  "copete": "Mientras varios puertos entrerrianos continúan por encima de la cota de evacuación, los niveles de los ríos en Villa Paranacito e Ibicuy se mantienen dentro de los parámetros normales, brindando tranquilidad a los vecinos del Delta.",
+  "cuerpo": [
+    "Los vecinos de Villa Paranacito y las Islas del Ibicuy pueden respirar con alivio. A pesar de que la provincia de Entre Ríos enfrenta una compleja situación hídrica con varios puertos por encima de la cota de evacuación, los niveles de los ríos en nuestra región del Delta se mantienen estables y dentro de los parámetros normales, sin representar riesgos inminentes de crecida para la comunidad.",
+    "Según los últimos informes hídricos de Prefectura Naval Argentina y el monitoreo provincial, mientras puertos como La Paz registran 5,95 metros y permanecen en alerta, tanto Villa Paranacito como Ibicuy se encuentran en una situación hídrica normal. Esta información es crucial para diferenciar la realidad local de la situación general de la provincia, que a menudo genera preocupación entre los habitantes del Delta.",
+    "Esta estabilidad es fundamental para la vida cotidiana de los isleños y productores de Villa Paranacito y sus alrededores. Garantiza la normalidad en el transporte fluvial, el acceso a los caminos internos y la continuidad de las actividades productivas, turísticas y escolares, evitando las interrupciones y los desafíos que implican las crecidas para la comunidad que depende directamente de los cursos de agua.",
+    "Desde el Municipio de Islas del Ibicuy se mantiene un monitoreo constante de los cursos de agua, en coordinación con Prefectura Naval y Defensa Civil. Se recomienda a los vecinos mantenerse informados a través de los canales oficiales y tomar las precauciones habituales, aunque la situación actual no presenta alertas para nuestra zona, permitiendo que la vida en el Delta continúe su curso sin mayores sobresaltos."
+  ],
+  "resumen": "Villa Paranacito e Ibicuy mantienen niveles de río normales, contrastando con la alerta en otros puertos entrerrianos. Esta estabilidad asegura la continuidad de la vida cotidiana en el Delta, sin riesgos de crecida. Se recomienda a los vecinos seguir los informes oficiales.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Ibicuy",
+    "Nivel del Río",
+    "Delta Entrerriano",
+    "Alerta Hídrica"
+  ],
+  "slug": "rios-calma-paranacito-ibicuy-niveles-normales",
+  "resumen_whatsapp": "🌊 Tranquilidad en Villa Paranacito e Ibicuy: niveles de río normales, sin alerta de crecida en el Delta. ¡A seguir informados! ℹ️",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.mercurionoticias.com.ar/noticias/62587_cuatro-puertos-entrerrianos-continuan-por-encima-de-la-cota-de-evacuacion.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw15nlFd6MQaIu64JbSDXhyV",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.mercurionoticias.com.ar/noticias/62587_cuatro-puertos-entrerrianos-continuan-por-encima-de-la-cota-de-evacuacion.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw15nlFd6MQaIu64JbSDXhyV",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": true,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.mercurionoticias.com.ar/noticias/62587_cuatro-puertos-entrerrianos-continuan-por-encima-de-la-cota-de-evacuacion.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw15nlFd6MQaIu64JbSDXhyV",
+      "fecha_consulta": "2026-11-30T06:24:00.342266"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "06:24",
+      "fecha": "2026-11-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito e Ibicuy mantienen niveles de río normales, contrastando con la alerta en otros puertos entrerrianos. Esta estabilidad asegura la continuidad de la vida cotidiana en el Delta, sin rie",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "c12866d4c67781e589e3546d637a429668b2605beb50a0e37aa8496fd3927e00"
+  ],
+  "fecha_iso": "2026-11-30T06:24:00.342266",
+  "fecha_inicio_iso": "2026-11-30T06:24:00.342266",
+  "fecha_ultima_actualizacion_iso": "2026-11-30T06:24:00.342266",
+  "fecha_publicacion": "30 de Noviembre de 2026, 06:24 hs",
+  "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 06:24 hs",
+  "archivo": "2026-11-30-rios-calma-paranacito-ibicuy-niveles-normales.json"
+}

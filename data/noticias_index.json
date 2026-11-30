@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-11-30-rios-calma-paranacito-ibicuy-niveles-normales",
+    "slug": "rios-calma-paranacito-ibicuy-niveles-normales",
+    "titulo": "Ríos en Calma: Villa Paranacito e Ibicuy Reportan Niveles Normales, Lejos de la Alerta Provincial",
+    "copete": "Mientras varios puertos entrerrianos continúan por encima de la cota de evacuación, los niveles de los ríos en Villa Paranacito e Ibicuy se mantienen dentro de los parámetros normales, brindando tranquilidad a los vecinos del Delta.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Ibicuy",
+      "Nivel del Río",
+      "Delta Entrerriano",
+      "Alerta Hídrica"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "30 de Noviembre de 2026, 06:24 hs",
+    "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 06:24 hs",
+    "fecha_inicio_iso": "2026-11-30T06:24:00.342266",
+    "fecha_ultima_actualizacion_iso": "2026-11-30T06:24:00.342266",
+    "resumen_whatsapp": "🌊 Tranquilidad en Villa Paranacito e Ibicuy: niveles de río normales, sin alerta de crecida en el Delta. ¡A seguir informados! ℹ️"
+  },
+  {
     "acontecimiento_id": "2026-11-29-rio-parana-villa-paranacito-baja-1-60-metros",
     "slug": "rio-parana-villa-paranacito-baja-1-60-metros",
     "titulo": "El Río Paraná en Villa Paranacito Baja a 1,60 Metros: Sin Alerta pero con Precaución",
@@ -58,36 +86,6 @@
     "fecha_inicio_iso": "2026-11-29T01:03:40.040868",
     "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:40.040868",
     "resumen_whatsapp": "🚨 La Fiscalía de Villa Paranacito actuó en el secuestro de una Hilux robada en Ruta 12, reforzando la seguridad vial en el Delta. ¡Atención vecinos!"
-  },
-  {
-    "acontecimiento_id": "2026-11-27-niveles-rios-normales-villa-paranacito-delta",
-    "slug": "niveles-rios-normales-villa-paranacito-delta",
-    "titulo": "Monitoreo Hídrico: Ríos en Niveles Normales en Villa Paranacito y el Delta Entrerriano",
-    "copete": "Los niveles de los ríos en Villa Paranacito e Ibicuy se mantienen dentro de los parámetros normales, brindando tranquilidad a los habitantes del Delta entrerriano.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Delta Entrerriano",
-      "Nivel del Río",
-      "Monitoreo Hídrico",
-      "Ibicuy"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 3,
-    "fecha_publicacion": "27 de Noviembre de 2026, 23:55 hs",
-    "fecha_ultima_actualizacion": "29 de Noviembre de 2026, 01:03 hs",
-    "fecha_inicio_iso": "2026-11-27T23:55:41.577230",
-    "fecha_ultima_actualizacion_iso": "2026-11-29T01:03:15.411059",
-    "resumen_whatsapp": "💧 ¡Buenas noticias en el Delta! Los ríos en Villa Paranacito (2.10m) e Ibicuy (1.60m) están en niveles normales. Monitoreo constante para la tranquilidad de los isleños. ✅"
   },
   {
     "acontecimiento_id": "2026-11-29-golpe-narcotrafico-villa-paranacito-detencion-terminal",
