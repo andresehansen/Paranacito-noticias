@@ -1,5 +1,124 @@
 [
   {
+    "acontecimiento_id": "2026-11-30-pesca-villa-paranacito-delta-diciembre",
+    "slug": "pesca-villa-paranacito-delta-diciembre",
+    "titulo": "Villa Paranacito se Consolida como Destino Clave para la Pesca en el Delta Entrerriano",
+    "copete": "Con la llegada de diciembre, los aficionados a la pesca encuentran en Villa Paranacito y las islas Solís y Oyarbide un destino ideal para la captura de lenguados y variada, anticipando un fin de año con gran actividad.",
+    "categoria": "Turismo y Cultura",
+    "tags": [
+      "pesca",
+      "Villa Paranacito",
+      "Delta",
+      "Islas Solís y Oyarbide",
+      "turismo",
+      "río"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "30 de Noviembre de 2026, 20:52 hs",
+    "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 20:52 hs",
+    "fecha_inicio_iso": "2026-11-30T20:52:12.967592",
+    "fecha_ultima_actualizacion_iso": "2026-11-30T20:52:12.967592",
+    "resumen_whatsapp": "🎣 ¡Temporada de pesca a pleno en Villa Paranacito! Lenguados y variada te esperan en el Delta y las islas Solís y Oyarbide. ¡A disfrutar con responsabilidad! 🚤"
+  },
+  {
+    "acontecimiento_id": "2026-11-30-saneamiento-ambiental-villa-paranacito-delta",
+    "slug": "saneamiento-ambiental-villa-paranacito-delta",
+    "titulo": "Villa Paranacito se integra a un ambicioso plan provincial de saneamiento ambiental",
+    "copete": "La localidad del Delta entrerriano se suma a una iniciativa que busca saldar la deuda ambiental con el río Uruguay, con obras de infraestructura clave para la calidad del agua y la vida de sus habitantes.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Saneamiento",
+      "Medio Ambiente",
+      "Río Uruguay",
+      "Villa Paranacito",
+      "Delta Entrerriano",
+      "Obras Públicas"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "30 de Noviembre de 2026, 20:51 hs",
+    "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 20:51 hs",
+    "fecha_inicio_iso": "2026-11-30T20:51:59.542202",
+    "fecha_ultima_actualizacion_iso": "2026-11-30T20:51:59.542202",
+    "resumen_whatsapp": "💧 Villa Paranacito se integra a un plan provincial de saneamiento para mejorar la calidad del agua en el Delta. ¡Beneficios para la salud, pesca y turismo! 🏞️"
+  },
+  {
+    "acontecimiento_id": "2026-11-30-uner-unicef-infancias-villa-paranacito",
+    "slug": "uner-unicef-infancias-villa-paranacito",
+    "titulo": "Profundizan el Diagnóstico sobre Infancias en Villa Paranacito con el Apoyo de UNER y UNICEF",
+    "copete": "Villa Paranacito es uno de los 15 municipios entrerrianos donde la Universidad Nacional de Entre Ríos (UNER) y UNICEF están llevando a cabo un relevamiento exhaustivo para comprender las realidades de las infancias locales y diseñar políticas públicas específicas.",
+    "categoria": "Salud y Educación",
+    "tags": [
+      "Villa Paranacito",
+      "UNER",
+      "UNICEF",
+      "Infancia",
+      "Delta",
+      "Políticas Públicas",
+      "Educación",
+      "Salud"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "30 de Noviembre de 2026, 20:51 hs",
+    "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 20:51 hs",
+    "fecha_inicio_iso": "2026-11-30T20:51:47.985177",
+    "fecha_ultima_actualizacion_iso": "2026-11-30T20:51:47.985177",
+    "resumen_whatsapp": "UNER y UNICEF relevan datos sobre infancias en Villa Paranacito para mejorar políticas públicas. 🧒👧📚🩺 #Delta #Infancia"
+  },
+  {
+    "acontecimiento_id": "2026-11-30-alerta-meteorologica-villa-paranacito-rio-estable",
+    "slug": "alerta-meteorologica-villa-paranacito-rio-estable",
+    "titulo": "Alerta Meteorológica en el Delta: Villa Paranacito Mantiene Nivel del Río Estacionario y Sin Evacuados",
+    "copete": "A pesar de la alerta por tormentas que rige para varios departamentos de Entre Ríos, el nivel del río en Villa Paranacito se mantiene en 1,60 metros, estacionario y sin necesidad de evacuaciones.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Delta Entrerriano",
+      "Alerta Meteorológica",
+      "Nivel del Río",
+      "Islas del Ibicuy",
+      "Emergencia Hídrica"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "30 de Noviembre de 2026, 20:51 hs",
+    "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 20:51 hs",
+    "fecha_inicio_iso": "2026-11-30T20:51:37.412440",
+    "fecha_ultima_actualizacion_iso": "2026-11-30T20:51:37.414691",
+    "resumen_whatsapp": "⚠️ Alerta por tormentas en Entre Ríos, pero en Villa Paranacito el río se mantiene estable a 1.60m y sin evacuados. ¡Precaución! 🌊☔"
+  },
+  {
     "acontecimiento_id": "2026-11-30-rios-calma-paranacito-ibicuy-niveles-normales",
     "slug": "rios-calma-paranacito-ibicuy-niveles-normales",
     "titulo": "Ríos en Calma: Villa Paranacito e Ibicuy Reportan Niveles Normales, Lejos de la Alerta Provincial",
@@ -1154,34 +1273,6 @@
     "fecha_inicio_iso": "2026-10-30T20:26:18.956910",
     "fecha_ultima_actualizacion_iso": "2026-11-02T17:51:05.323709",
     "resumen_whatsapp": "🚨 Siniestro vial en Ruta 12 cerca de Villa Paranacito: Camión volcó en km 148. Bomberos de Ceibas actuaron rápido, sin heridos graves. ¡Precaución al circular! 🚧"
-  },
-  {
-    "acontecimiento_id": "2026-10-31-nivel-rio-paranacito-estacionario-sin-riesgo",
-    "slug": "nivel-rio-paranacito-estacionario-sin-riesgo",
-    "titulo": "Nivel del Río Uruguay en Villa Paranacito: La Tinta se mantiene en 1.64 metros, sin riesgo inminente",
-    "copete": "El hidrómetro de La Tinta, en Villa Paranacito, registra un nivel de 1.64 metros según el último informe disponible, manteniéndose estacionario y lejos de los umbrales de alerta y evacuación para la comunidad isleña.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Nivel del Río",
-      "Río Uruguay",
-      "Delta Entrerriano",
-      "Hidrometría"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": true,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "31 de Octubre de 2026, 19:44 hs",
-    "fecha_ultima_actualizacion": "31 de Octubre de 2026, 19:44 hs",
-    "fecha_inicio_iso": "2026-10-31T19:44:30.281444",
-    "fecha_ultima_actualizacion_iso": "2026-10-31T19:44:30.281444",
-    "resumen_whatsapp": "💧 El Río Uruguay en Villa Paranacito se mantiene en 1.64m en La Tinta. Nivel estable y lejos de alerta. ¡Tranquilidad en el Delta! #ParanacitoNoticias"
   },
   {
     "acontecimiento_id": "2026-10-30-planes-evacuacion-villa-paranacito-delta",

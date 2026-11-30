@@ -1,0 +1,70 @@
+{
+  "acontecimiento_id": "2026-11-30-alerta-meteorologica-villa-paranacito-rio-estable",
+  "titulo": "Alerta Meteorológica en el Delta: Villa Paranacito Mantiene Nivel del Río Estacionario y Sin Evacuados",
+  "copete": "A pesar de la alerta por tormentas que rige para varios departamentos de Entre Ríos, el nivel del río en Villa Paranacito se mantiene en 1,60 metros, estacionario y sin necesidad de evacuaciones.",
+  "cuerpo": [
+    "Una alerta meteorológica por tormentas, emitida para varios departamentos del sur de Entre Ríos, mantiene en vilo a la región, pero en Villa Paranacito, corazón del Delta entrerriano, la situación hídrica se presenta estable. Según el último relevamiento difundido este lunes, el nivel del río en la localidad registra una marca de 1,60 metros, permaneciendo estacionario y sin generar, hasta el momento, la necesidad de evacuaciones.",
+    "Fuentes municipales de Islas del Ibicuy confirmaron que, si bien la marca de 1,60 metros se encuentra por encima de los niveles habituales de estiaje, está lejos de los valores que activarían protocolos de emergencia o evacuación en la zona. La preocupación principal radica en el pronóstico de lluvias intensas y vientos fuertes que podrían afectar la cuenca y generar un repunte en los próximos días, aunque por ahora, la situación está bajo control y monitoreo constante.",
+    "Para los vecinos de Villa Paranacito y las zonas ribereñas, la estabilidad actual del río es un alivio temporal, permitiendo que las actividades cotidianas, el transporte fluvial y el acceso a las islas se desarrollen con normalidad. Sin embargo, la experiencia de crecidas anteriores mantiene a la comunidad en estado de alerta preventiva, especialmente a quienes dependen de los caminos de ripio y los muelles para su movilidad y la comercialización de su producción.",
+    "Desde el Municipio de Islas del Ibicuy se recomienda a la población mantenerse informada a través de los canales oficiales y tomar precauciones ante la posibilidad de cambios repentinos en las condiciones meteorológicas. Se aconseja asegurar embarcaciones, revisar techos y desagües, y tener a mano los números de emergencia. El Comité de Crisis local permanece activo, monitoreando la evolución del clima y el nivel de los cursos de agua para actuar rápidamente si fuera necesario."
+  ],
+  "resumen": "Villa Paranacito se mantiene estable con el río a 1,60 metros, pese a la alerta por tormentas en Entre Ríos. No hay evacuados y las actividades cotidianas continúan con normalidad. El Municipio de Islas del Ibicuy recomienda precaución y monitorea la situación.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Delta Entrerriano",
+    "Alerta Meteorológica",
+    "Nivel del Río",
+    "Islas del Ibicuy",
+    "Emergencia Hídrica"
+  ],
+  "slug": "alerta-meteorologica-villa-paranacito-rio-estable",
+  "resumen_whatsapp": "⚠️ Alerta por tormentas en Entre Ríos, pero en Villa Paranacito el río se mantiene estable a 1.60m y sin evacuados. ¡Precaución! 🌊☔",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://ahora.com.ar/sociedad/alerta-tormentas-entre-rios-creciente-1-diciembre&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0wLgEQZPNuc9W_b4EdN3SL",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://ahora.com.ar/sociedad/alerta-tormentas-entre-rios-creciente-1-diciembre&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0wLgEQZPNuc9W_b4EdN3SL",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": true,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://ahora.com.ar/sociedad/alerta-tormentas-entre-rios-creciente-1-diciembre&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0wLgEQZPNuc9W_b4EdN3SL",
+      "fecha_consulta": "2026-11-30T20:51:37.412440"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/monitoreo-de-la-situacion-hidrica-en-entre-rios-rige-alerta-amarilla-por-tormentas/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw220Rb5U3yYnGRRJAw4MJcs",
+      "fecha_consulta": "2026-11-30T20:51:37.414691"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "20:51",
+      "fecha": "2026-11-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito se mantiene estable con el río a 1,60 metros, pese a la alerta por tormentas en Entre Ríos. No hay evacuados y las actividades cotidianas continúan con normalidad. El Municipio de Isl",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "20:51",
+      "fecha": "2026-11-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Monitoreo de la situación hídrica en Entre Ríos: rige alerta amarilla por tormentas",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "a3a6df4b51b3646f6a594d87f3d18c570e7f0158fcc3ce027ba8054115447d71",
+    "42d92b0896e0de73c1ade81efdc27ff09328e2b930dda5c25f151038f50f6aaa"
+  ],
+  "fecha_iso": "2026-11-30T20:51:37.412440",
+  "fecha_inicio_iso": "2026-11-30T20:51:37.412440",
+  "fecha_ultima_actualizacion_iso": "2026-11-30T20:51:37.414691",
+  "fecha_publicacion": "30 de Noviembre de 2026, 20:51 hs",
+  "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 20:51 hs",
+  "archivo": "2026-11-30-alerta-meteorologica-villa-paranacito-rio-estable.json"
+}
