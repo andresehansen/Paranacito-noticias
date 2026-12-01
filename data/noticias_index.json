@@ -1,5 +1,35 @@
 [
   {
+    "acontecimiento_id": "2026-11-30-saneamiento-ambiental-villa-paranacito-delta",
+    "slug": "saneamiento-ambiental-villa-paranacito-delta",
+    "titulo": "Villa Paranacito se integra a un ambicioso plan provincial de saneamiento ambiental",
+    "copete": "La localidad del Delta entrerriano se suma a una iniciativa que busca saldar la deuda ambiental con el río Uruguay, con obras de infraestructura clave para la calidad del agua y la vida de sus habitantes.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Saneamiento",
+      "Medio Ambiente",
+      "Río Uruguay",
+      "Villa Paranacito",
+      "Delta Entrerriano",
+      "Obras Públicas"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "30 de Noviembre de 2026, 20:51 hs",
+    "fecha_ultima_actualizacion": "1 de Diciembre de 2026, 14:27 hs",
+    "fecha_inicio_iso": "2026-11-30T20:51:59.542202",
+    "fecha_ultima_actualizacion_iso": "2026-12-01T14:27:51.066077",
+    "resumen_whatsapp": "💧 Villa Paranacito se integra a un plan provincial de saneamiento para mejorar la calidad del agua en el Delta. ¡Beneficios para la salud, pesca y turismo! 🏞️"
+  },
+  {
     "acontecimiento_id": "2026-11-30-pesca-villa-paranacito-delta-diciembre",
     "slug": "pesca-villa-paranacito-delta-diciembre",
     "titulo": "Villa Paranacito se Consolida como Destino Clave para la Pesca en el Delta Entrerriano",
@@ -27,35 +57,6 @@
     "fecha_inicio_iso": "2026-11-30T20:52:12.967592",
     "fecha_ultima_actualizacion_iso": "2026-11-30T20:52:12.967592",
     "resumen_whatsapp": "🎣 ¡Temporada de pesca a pleno en Villa Paranacito! Lenguados y variada te esperan en el Delta y las islas Solís y Oyarbide. ¡A disfrutar con responsabilidad! 🚤"
-  },
-  {
-    "acontecimiento_id": "2026-11-30-saneamiento-ambiental-villa-paranacito-delta",
-    "slug": "saneamiento-ambiental-villa-paranacito-delta",
-    "titulo": "Villa Paranacito se integra a un ambicioso plan provincial de saneamiento ambiental",
-    "copete": "La localidad del Delta entrerriano se suma a una iniciativa que busca saldar la deuda ambiental con el río Uruguay, con obras de infraestructura clave para la calidad del agua y la vida de sus habitantes.",
-    "categoria": "Obras y Servicios",
-    "tags": [
-      "Saneamiento",
-      "Medio Ambiente",
-      "Río Uruguay",
-      "Villa Paranacito",
-      "Delta Entrerriano",
-      "Obras Públicas"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "30 de Noviembre de 2026, 20:51 hs",
-    "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 20:51 hs",
-    "fecha_inicio_iso": "2026-11-30T20:51:59.542202",
-    "fecha_ultima_actualizacion_iso": "2026-11-30T20:51:59.542202",
-    "resumen_whatsapp": "💧 Villa Paranacito se integra a un plan provincial de saneamiento para mejorar la calidad del agua en el Delta. ¡Beneficios para la salud, pesca y turismo! 🏞️"
   },
   {
     "acontecimiento_id": "2026-11-30-uner-unicef-infancias-villa-paranacito",

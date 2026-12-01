@@ -1,50 +1,17 @@
 {
-  "ultima_actualizacion": "30/11/2026 21:01",
-  "timestamp_iso": "2026-11-30T21:01:30.652315",
+  "ultima_actualizacion": "01/12/2026 14:27",
+  "timestamp_iso": "2026-12-01T14:27:07.783961",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 32,
-    "sensacion_termica": 33,
-    "humedad": 36,
-    "viento_velocidad_kmh": 6,
-    "viento_direccion": "ENE",
-    "presion_hpa": 1009,
-    "descripcion": "Cielo despejado",
-    "icono": "☀️",
-    "pronostico_extendido": [
-      {
-        "fecha": "2026-11-30",
-        "temp_max": 34,
-        "temp_min": 20,
-        "prob_lluvia": 0,
-        "descripcion": "Nublado",
-        "icono": "☁️"
-      },
-      {
-        "fecha": "2026-12-01",
-        "temp_max": 28,
-        "temp_min": 20,
-        "prob_lluvia": 77,
-        "descripcion": "Chaparrones moderados",
-        "icono": "🌧️"
-      },
-      {
-        "fecha": "2026-12-02",
-        "temp_max": 23,
-        "temp_min": 16,
-        "prob_lluvia": 67,
-        "descripcion": "Llovizna leve",
-        "icono": "🌦️"
-      },
-      {
-        "fecha": "2026-12-03",
-        "temp_max": 23,
-        "temp_min": 12,
-        "prob_lluvia": 2,
-        "descripcion": "Nublado",
-        "icono": "☁️"
-      }
-    ]
+    "temperatura": 22,
+    "sensacion_termica": 22,
+    "humedad": 75,
+    "viento_velocidad_kmh": 12,
+    "viento_direccion": "SE",
+    "presion_hpa": 1015,
+    "descripcion": "Parcialmente nublado",
+    "icono": "⛅",
+    "pronostico_extendido": []
   },
   "rio": {
     "estacion": "Puerto Paranacito (Río Paranacito)",
@@ -55,6 +22,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-11-30 21:01"
+    "actualizado": "2026-12-01 14:27"
   }
 }
