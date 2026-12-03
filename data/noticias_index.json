@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-03-villa-paranacito-obras-infraestructura-fondos-escuelas",
+    "slug": "villa-paranacito-obras-infraestructura-fondos-escuelas",
+    "titulo": "Villa Paranacito avanza en gestiones clave por obras de infraestructura y fondos para escuelas en el Delta",
+    "copete": "Autoridades locales y provinciales evalúan el impacto de los nuevos créditos internacionales destinados a mejorar la infraestructura vial y educativa en Villa Paranacito y el departamento Islas del Ibicuy.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Infraestructura",
+      "Educación",
+      "Delta de Entre Ríos"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "3 de Diciembre de 2026, 17:53 hs",
+    "fecha_ultima_actualizacion": "3 de Diciembre de 2026, 17:53 hs",
+    "fecha_inicio_iso": "2026-12-03T17:53:09.101840",
+    "fecha_ultima_actualizacion_iso": "2026-12-03T17:53:09.101840",
+    "resumen_whatsapp": "🏫 Gestiones clave para mejorar caminos, puentes y escuelas en Villa Paranacito y el Delta. ¡Enterate de los detalles! 📍"
+  },
+  {
     "acontecimiento_id": "2026-12-02-villa-paranacito-incluida-en-plan-de-saneamiento-rio",
     "slug": "villa-paranacito-incluida-en-plan-de-saneamiento-rio",
     "titulo": "Villa Paranacito incluida en el plan estratégico de saneamiento ambiental y fluvial para el río Uruguay",
