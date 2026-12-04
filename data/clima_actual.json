@@ -1,28 +1,20 @@
 {
-  "ultima_actualizacion": "03/12/2026 17:58",
-  "timestamp_iso": "2026-12-03T17:58:00.167858",
+  "ultima_actualizacion": "04/12/2026 10:06",
+  "timestamp_iso": "2026-12-04T10:06:22.463566",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 23,
-    "sensacion_termica": 24,
-    "humedad": 36,
-    "viento_velocidad_kmh": 6,
-    "viento_direccion": "SO",
-    "presion_hpa": 1022,
+    "temperatura": 13,
+    "sensacion_termica": 12,
+    "humedad": 73,
+    "viento_velocidad_kmh": 8,
+    "viento_direccion": "NNO",
+    "presion_hpa": 1023,
     "descripcion": "Cielo despejado",
     "icono": "☀️",
     "pronostico_extendido": [
       {
-        "fecha": "2026-12-03",
-        "temp_max": 23,
-        "temp_min": 10,
-        "prob_lluvia": 0,
-        "descripcion": "Mayormente despejado",
-        "icono": "🌤️"
-      },
-      {
         "fecha": "2026-12-04",
-        "temp_max": 27,
+        "temp_max": 28,
         "temp_min": 10,
         "prob_lluvia": 0,
         "descripcion": "Nublado",
@@ -30,19 +22,27 @@
       },
       {
         "fecha": "2026-12-05",
-        "temp_max": 29,
+        "temp_max": 30,
         "temp_min": 15,
+        "prob_lluvia": 29,
+        "descripcion": "Nublado",
+        "icono": "☁️"
+      },
+      {
+        "fecha": "2026-12-06",
+        "temp_max": 28,
+        "temp_min": 18,
         "prob_lluvia": 31,
         "descripcion": "Llovizna leve",
         "icono": "🌦️"
       },
       {
-        "fecha": "2026-12-06",
-        "temp_max": 30,
-        "temp_min": 17,
-        "prob_lluvia": 31,
-        "descripcion": "Llovizna moderada",
-        "icono": "🌧️"
+        "fecha": "2026-12-07",
+        "temp_max": 34,
+        "temp_min": 19,
+        "prob_lluvia": 4,
+        "descripcion": "Nublado",
+        "icono": "☁️"
       }
     ]
   },
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-03 17:58"
+    "actualizado": "2026-12-04 10:06"
   }
 }
