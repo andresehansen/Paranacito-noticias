@@ -1,5 +1,91 @@
 [
   {
+    "acontecimiento_id": "2026-12-04-despues-de-mas-de-cuatro-decadas-en-su",
+    "slug": "despues-de-mas-de-cuatro-decadas-en-su",
+    "titulo": "Después de más de cuatro décadas en su emblemática esquina, cierra la librería Papelucho",
+    "copete": "En el marco del seguimiento informativo de Villa Paranacito y el Delta de Entre Ríos, se dieron a conocer detalles sobre Después de más de cuatro décadas en su emblemática esquina, cierra la librería Papelucho.",
+    "categoria": "Comunidad",
+    "tags": [
+      "villa paranacito",
+      "delta",
+      "comunidad"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "4 de Diciembre de 2026, 20:21 hs",
+    "fecha_ultima_actualizacion": "4 de Diciembre de 2026, 20:21 hs",
+    "fecha_inicio_iso": "2026-12-04T20:21:55.675466",
+    "fecha_ultima_actualizacion_iso": "2026-12-04T20:21:55.675466",
+    "resumen_whatsapp": "📰 *Después de más de cuatro décadas en su emblemática esquina, cierra la librería Papelucho* — google.com"
+  },
+  {
+    "acontecimiento_id": "2026-11-30-alerta-meteorologica-villa-paranacito-rio-estable",
+    "slug": "alerta-meteorologica-villa-paranacito-rio-estable",
+    "titulo": "Alerta Meteorológica en el Delta: Villa Paranacito Mantiene Nivel del Río Estacionario y Sin Evacuados",
+    "copete": "A pesar de la alerta por tormentas que rige para varios departamentos de Entre Ríos, el nivel del río en Villa Paranacito se mantiene en 1,60 metros, estacionario y sin necesidad de evacuaciones.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Delta Entrerriano",
+      "Alerta Meteorológica",
+      "Nivel del Río",
+      "Islas del Ibicuy",
+      "Emergencia Hídrica"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 3,
+    "fecha_publicacion": "30 de Noviembre de 2026, 20:51 hs",
+    "fecha_ultima_actualizacion": "4 de Diciembre de 2026, 20:21 hs",
+    "fecha_inicio_iso": "2026-11-30T20:51:37.412440",
+    "fecha_ultima_actualizacion_iso": "2026-12-04T20:21:43.614546",
+    "resumen_whatsapp": "⚠️ Alerta por tormentas en Entre Ríos, pero en Villa Paranacito el río se mantiene estable a 1.60m y sin evacuados. ¡Precaución! 🌊☔"
+  },
+  {
+    "acontecimiento_id": "2026-12-04-hospital-villa-paranacito-recibe-sillas-de-ruedas",
+    "slug": "hospital-villa-paranacito-recibe-sillas-de-ruedas",
+    "titulo": "El Hospital de Villa Paranacito y vecinos del Delta reciben nuevas sillas de ruedas",
+    "copete": "Gracias a una gestión conjunta y a la participación de CILSA, instituciones sanitarias y familias de las Islas del Ibicuy recibieron elementos ortopédicos y capacitación sobre su uso.",
+    "categoria": "Salud y Educación",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Salud",
+      "CILSA",
+      "Accesibilidad"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "4 de Diciembre de 2026, 20:21 hs",
+    "fecha_ultima_actualizacion": "4 de Diciembre de 2026, 20:21 hs",
+    "fecha_inicio_iso": "2026-12-04T20:21:41.763703",
+    "fecha_ultima_actualizacion_iso": "2026-12-04T20:21:41.766947",
+    "resumen_whatsapp": "♿ Hospital y vecinos de Villa Paranacito recibieron nuevas sillas de ruedas y capacitación de CILSA para mejorar la accesibilidad en el Delta. 🏥💪"
+  },
+  {
     "acontecimiento_id": "2026-12-03-villa-paranacito-obras-infraestructura-fondos-escuelas",
     "slug": "villa-paranacito-obras-infraestructura-fondos-escuelas",
     "titulo": "Villa Paranacito avanza en gestiones clave por obras de infraestructura y fondos para escuelas en el Delta",
@@ -146,36 +232,6 @@
     "resumen_whatsapp": "UNER y UNICEF relevan datos sobre infancias en Villa Paranacito para mejorar políticas públicas. 🧒👧📚🩺 #Delta #Infancia"
   },
   {
-    "acontecimiento_id": "2026-11-30-alerta-meteorologica-villa-paranacito-rio-estable",
-    "slug": "alerta-meteorologica-villa-paranacito-rio-estable",
-    "titulo": "Alerta Meteorológica en el Delta: Villa Paranacito Mantiene Nivel del Río Estacionario y Sin Evacuados",
-    "copete": "A pesar de la alerta por tormentas que rige para varios departamentos de Entre Ríos, el nivel del río en Villa Paranacito se mantiene en 1,60 metros, estacionario y sin necesidad de evacuaciones.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Delta Entrerriano",
-      "Alerta Meteorológica",
-      "Nivel del Río",
-      "Islas del Ibicuy",
-      "Emergencia Hídrica"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": true,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 2,
-    "fecha_publicacion": "30 de Noviembre de 2026, 20:51 hs",
-    "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 20:51 hs",
-    "fecha_inicio_iso": "2026-11-30T20:51:37.412440",
-    "fecha_ultima_actualizacion_iso": "2026-11-30T20:51:37.414691",
-    "resumen_whatsapp": "⚠️ Alerta por tormentas en Entre Ríos, pero en Villa Paranacito el río se mantiene estable a 1.60m y sin evacuados. ¡Precaución! 🌊☔"
-  },
-  {
     "acontecimiento_id": "2026-11-30-rios-calma-paranacito-ibicuy-niveles-normales",
     "slug": "rios-calma-paranacito-ibicuy-niveles-normales",
     "titulo": "Ríos en Calma: Villa Paranacito e Ibicuy Reportan Niveles Normales, Lejos de la Alerta Provincial",
@@ -320,34 +376,6 @@
     "fecha_inicio_iso": "2026-11-23T00:41:55.954723",
     "fecha_ultima_actualizacion_iso": "2026-11-27T23:55:48.570428",
     "resumen_whatsapp": "🌊 Villa Paranacito y el Delta: Refuerzan defensas y asistencia ante la creciente de arroyos como Tala, Hondo y Manzores. ¡Mantente informado!"
-  },
-  {
-    "acontecimiento_id": "2026-11-26-llamado-a-concurso-instituto-superior-de-formacion-docente",
-    "slug": "llamado-a-concurso-instituto-superior-de-formacion-docente",
-    "titulo": "Llamado a Concurso – Instituto Superior de Formación Docente Continua – “ Villa Paranacito ” -ISLAS",
-    "copete": "En el marco del seguimiento informativo de Villa Paranacito y el Delta de Entre Ríos, se dieron a conocer detalles sobre Llamado a Concurso – Instituto Superior de Formación Docente Continua – “ Villa Paranacito ” -ISLAS.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "villa paranacito",
-      "delta",
-      "río y clima"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 3,
-    "fecha_publicacion": "26 de Noviembre de 2026, 00:00 hs",
-    "fecha_ultima_actualizacion": "27 de Noviembre de 2026, 23:55 hs",
-    "fecha_inicio_iso": "2026-11-26T00:00:24.430876",
-    "fecha_ultima_actualizacion_iso": "2026-11-27T23:55:41.581408",
-    "resumen_whatsapp": "📰 *Llamado a Concurso – Instituto Superior de Formación Docente Continua – “ Villa Paranacito ” -ISLAS* — google.com"
   },
   {
     "acontecimiento_id": "2026-11-27-obras-clave-delta-presupuesto-nacional",

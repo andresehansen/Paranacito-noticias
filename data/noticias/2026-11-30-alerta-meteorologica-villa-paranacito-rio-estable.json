@@ -39,6 +39,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/monitoreo-de-la-situacion-hidrica-en-entre-rios-rige-alerta-amarilla-por-tormentas/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw220Rb5U3yYnGRRJAw4MJcs",
       "fecha_consulta": "2026-11-30T20:51:37.414691"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/el-rio-no-da-tregua-en-la-costa-entrerriana-pese-a-la-calma-meteorologica/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2pgXwBke-yADJs16wN-se0",
+      "fecha_consulta": "2026-12-04T20:21:43.614546"
     }
   ],
   "cronologia_actualizaciones": [
@@ -55,16 +60,24 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Monitoreo de la situación hídrica en Entre Ríos: rige alerta amarilla por tormentas",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "20:21",
+      "fecha": "2026-12-04",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "a3a6df4b51b3646f6a594d87f3d18c570e7f0158fcc3ce027ba8054115447d71",
-    "42d92b0896e0de73c1ade81efdc27ff09328e2b930dda5c25f151038f50f6aaa"
+    "42d92b0896e0de73c1ade81efdc27ff09328e2b930dda5c25f151038f50f6aaa",
+    "ed2c6a43a4061a2de130b5b6c6ee20954903fed498589d8a765e6107cc74aa74"
   ],
   "fecha_iso": "2026-11-30T20:51:37.412440",
   "fecha_inicio_iso": "2026-11-30T20:51:37.412440",
-  "fecha_ultima_actualizacion_iso": "2026-11-30T20:51:37.414691",
+  "fecha_ultima_actualizacion_iso": "2026-12-04T20:21:43.614546",
   "fecha_publicacion": "30 de Noviembre de 2026, 20:51 hs",
-  "fecha_ultima_actualizacion": "30 de Noviembre de 2026, 20:51 hs",
+  "fecha_ultima_actualizacion": "4 de Diciembre de 2026, 20:21 hs",
   "archivo": "2026-11-30-alerta-meteorologica-villa-paranacito-rio-estable.json"
 }
