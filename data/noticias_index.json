@@ -1,5 +1,66 @@
 [
   {
+    "acontecimiento_id": "2026-12-05-operativo-sanitario-islas-villa-paranacito-blanzaco",
+    "slug": "operativo-sanitario-islas-villa-paranacito-blanzaco",
+    "titulo": "Operativo sanitario en zonas de islas de Villa Paranacito con presencia del ministro Blanzaco",
+    "copete": "El ministro de Salud de la provincia, Daniel Blanzaco, encabezó un nuevo abordaje sanitario destinado a garantizar la atención médica primaria a los pobladores y familias que residen en el Delta de Islas del Ibicuy.",
+    "categoria": "Salud y Educación",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Salud",
+      "Daniel Blanzaco",
+      "Operativo sanitario",
+      "Delta"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "5 de Diciembre de 2026, 16:50 hs",
+    "fecha_ultima_actualizacion": "5 de Diciembre de 2026, 16:50 hs",
+    "fecha_inicio_iso": "2026-12-05T16:50:10.513242",
+    "fecha_ultima_actualizacion_iso": "2026-12-05T16:50:10.515382",
+    "resumen_whatsapp": "🏥 Operativo sanitario en islas de Villa Paranacito con presencia del ministro Blanzaco para garantizar atención médica en el Delta. 🚤"
+  },
+  {
+    "acontecimiento_id": "2026-12-04-hospital-villa-paranacito-recibe-sillas-de-ruedas",
+    "slug": "hospital-villa-paranacito-recibe-sillas-de-ruedas",
+    "titulo": "El Hospital de Villa Paranacito y vecinos del Delta reciben nuevas sillas de ruedas",
+    "copete": "Gracias a una gestión conjunta y a la participación de CILSA, instituciones sanitarias y familias de las Islas del Ibicuy recibieron elementos ortopédicos y capacitación sobre su uso.",
+    "categoria": "Salud y Educación",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Salud",
+      "CILSA",
+      "Accesibilidad"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 4,
+    "fecha_publicacion": "4 de Diciembre de 2026, 20:21 hs",
+    "fecha_ultima_actualizacion": "5 de Diciembre de 2026, 16:50 hs",
+    "fecha_inicio_iso": "2026-12-04T20:21:41.763703",
+    "fecha_ultima_actualizacion_iso": "2026-12-05T16:50:06.502506",
+    "resumen_whatsapp": "♿ Hospital y vecinos de Villa Paranacito recibieron nuevas sillas de ruedas y capacitación de CILSA para mejorar la accesibilidad en el Delta. 🏥💪"
+  },
+  {
     "acontecimiento_id": "2026-12-05-operativo-sanitario-integral-islas-villa-paranacito",
     "slug": "operativo-sanitario-integral-islas-villa-paranacito",
     "titulo": "Operativo sanitario integral en las zonas de islas de Villa Paranacito para fortalecer la atención médica rural",
@@ -83,35 +144,6 @@
     "fecha_inicio_iso": "2026-11-30T20:51:37.412440",
     "fecha_ultima_actualizacion_iso": "2026-12-04T20:21:43.614546",
     "resumen_whatsapp": "⚠️ Alerta por tormentas en Entre Ríos, pero en Villa Paranacito el río se mantiene estable a 1.60m y sin evacuados. ¡Precaución! 🌊☔"
-  },
-  {
-    "acontecimiento_id": "2026-12-04-hospital-villa-paranacito-recibe-sillas-de-ruedas",
-    "slug": "hospital-villa-paranacito-recibe-sillas-de-ruedas",
-    "titulo": "El Hospital de Villa Paranacito y vecinos del Delta reciben nuevas sillas de ruedas",
-    "copete": "Gracias a una gestión conjunta y a la participación de CILSA, instituciones sanitarias y familias de las Islas del Ibicuy recibieron elementos ortopédicos y capacitación sobre su uso.",
-    "categoria": "Salud y Educación",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Salud",
-      "CILSA",
-      "Accesibilidad"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 2,
-    "fecha_publicacion": "4 de Diciembre de 2026, 20:21 hs",
-    "fecha_ultima_actualizacion": "4 de Diciembre de 2026, 20:21 hs",
-    "fecha_inicio_iso": "2026-12-04T20:21:41.763703",
-    "fecha_ultima_actualizacion_iso": "2026-12-04T20:21:41.766947",
-    "resumen_whatsapp": "♿ Hospital y vecinos de Villa Paranacito recibieron nuevas sillas de ruedas y capacitación de CILSA para mejorar la accesibilidad en el Delta. 🏥💪"
   },
   {
     "acontecimiento_id": "2026-12-03-villa-paranacito-obras-infraestructura-fondos-escuelas",

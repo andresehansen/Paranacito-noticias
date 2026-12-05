@@ -38,6 +38,16 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.senadoer.gob.ar/2026/12/instituciones-sanitarias-y-vecinos-de-entre-rios-recibieron-elementos-ortopedicos-en-salto-grande/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1Ag0kQVRH0uEl3AYCu4pOD",
       "fecha_consulta": "2026-12-04T20:21:41.766947"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aimdigital.com.ar/provinciales/instituciones-sanitarias-y-vecinos-de-entre-ros-recibieron-elementos-ortopdicos-en-salto-grande.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3iFv-ocE9yvfAxtEiehj7f",
+      "fecha_consulta": "2026-12-05T16:50:05.530651"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://7paginas.com.ar/salto-grande-entrego-40-sillas-de-ruedas-a-instituciones-sanitarias-y-vecinos-de-entre-rios/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1GqYhTZwU2ucibRKTBSm62",
+      "fecha_consulta": "2026-12-05T16:50:06.502506"
     }
   ],
   "cronologia_actualizaciones": [
@@ -54,16 +64,32 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Instituciones sanitarias y vecinos de Entre Ríos recibieron elementos ortopédicos en Salto Grande",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "16:50",
+      "fecha": "2026-12-05",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se menciona la participación de localidades adicionales como Villaguay y menciones específicas de instituciones como el Dr. Pedro Camet y El Payiri, además de cotizaciones financieras ajenas al hecho principal.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "16:50",
+      "fecha": "2026-12-05",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se especifica la cantidad exacta de sillas entregadas (40) y se detallan otras instituciones sanitarias beneficiadas en la provincia además de Villa Paranacito, como el Dr. Pedro Camet de XX de Septiembre, El Payiri de Lucas Norte, Tomás de Rocamora de Herrera y Paraguay de Las Cuevas.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "3eea820c7adb2db2c3218899cd5b36ea3f152623804cc68c3a93b50ce60c8fd2",
-    "86d8fc968f440364773cfd386c489cce7929264cacfba70bc03f9b670d0f4c98"
+    "86d8fc968f440364773cfd386c489cce7929264cacfba70bc03f9b670d0f4c98",
+    "cd8c0dbb21f88d82d362dfbdd46a89687257e63c487671c5b1a0d04ffcb7cffe",
+    "8445dcc10ad975bfac6346ba007dadd1a3a421046e1140fa50386a320d9ecdd4"
   ],
   "fecha_iso": "2026-12-04T20:21:41.763703",
   "fecha_inicio_iso": "2026-12-04T20:21:41.763703",
-  "fecha_ultima_actualizacion_iso": "2026-12-04T20:21:41.766947",
+  "fecha_ultima_actualizacion_iso": "2026-12-05T16:50:06.502506",
   "fecha_publicacion": "4 de Diciembre de 2026, 20:21 hs",
-  "fecha_ultima_actualizacion": "4 de Diciembre de 2026, 20:21 hs",
+  "fecha_ultima_actualizacion": "5 de Diciembre de 2026, 16:50 hs",
   "archivo": "2026-12-04-hospital-villa-paranacito-recibe-sillas-de-ruedas.json"
 }

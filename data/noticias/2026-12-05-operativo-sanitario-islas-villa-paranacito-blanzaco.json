@@ -1,0 +1,70 @@
+{
+  "acontecimiento_id": "2026-12-05-operativo-sanitario-islas-villa-paranacito-blanzaco",
+  "titulo": "Operativo sanitario en zonas de islas de Villa Paranacito con presencia del ministro Blanzaco",
+  "copete": "El ministro de Salud de la provincia, Daniel Blanzaco, encabezó un nuevo abordaje sanitario destinado a garantizar la atención médica primaria a los pobladores y familias que residen en el Delta de Islas del Ibicuy.",
+  "cuerpo": [
+    "En una nueva jornada destinada a fortalecer la presencia del Estado en zonas de difícil acceso, el ministro de Salud provincial, Daniel Blanzaco, participó de un operativo sanitario integral desarrollado en los arroyos y secciones de islas correspondientes a la jurisdicción de Villa Paranacito. Estas acciones forman parte de una estrategia sostenida para llevar controles médicos, vacunación y provisión de insumos esenciales directamente a los hogares isleños, sorteando las barreras geográficas propias del Delta entrerriano.",
+    "Durante el despliegue territorial, profesionales de la salud y equipos técnicos recorrieron distintos parajes fluviales para brindar atención clínica, pediátrica y ginecológica, además de actualizar los esquemas de inmunización del calendario oficial. Las autoridades sanitarias destacaron la importancia de la articulación con los efectores locales del departamento Islas del Ibicuy para detectar necesidades específicas de las familias que habitan la zona rural y ribereña.",
+    "Para los habitantes del Delta, la llegada de estos operativos representa un pilar fundamental en el acceso a la salud pública, dado que las distancias y la dependencia del transporte fluvial a menudo complican los traslados hacia el hospital cabecera en Villa Paranacito. Este tipo de intervenciones directas permite un seguimiento epidemiológico más eficaz y garantiza que la población isleña reciba controles preventivos periódicos sin necesidad de movilizarse grandes distancias.",
+    "Desde la cartera sanitaria confirmaron que se continuará trabajando en un cronograma articulado con los centros de salud locales y las juntas de gobierno para mantener la periodicidad de las recorridas fluviales. Se recomienda a los vecinos de las distintas secciones de islas mantenerse en contacto con los agentes sanitarios de la zona para conocer las fechas de las próximas visitas y las especialidades médicas disponibles en cada operativo."
+  ],
+  "resumen": "El ministro de Salud, Daniel Blanzaco, lideró un operativo sanitario en las islas de Villa Paranacito. La iniciativa busca garantizar la atención médica y la prevención a las familias del Delta.",
+  "categoria": "Salud y Educación",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Salud",
+    "Daniel Blanzaco",
+    "Operativo sanitario",
+    "Delta"
+  ],
+  "slug": "operativo-sanitario-islas-villa-paranacito-blanzaco",
+  "resumen_whatsapp": "🏥 Operativo sanitario en islas de Villa Paranacito con presencia del ministro Blanzaco para garantizar atención médica en el Delta. 🚤",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aimdigital.com.ar/provinciales/blanzaco-acompa-un-operativo-sanitario-en-zonas-de-islas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2PSnM3xlgmZ0qgLHmn12YY",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.aimdigital.com.ar/provinciales/blanzaco-acompa-un-operativo-sanitario-en-zonas-de-islas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2PSnM3xlgmZ0qgLHmn12YY",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aimdigital.com.ar/provinciales/blanzaco-acompa-un-operativo-sanitario-en-zonas-de-islas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2PSnM3xlgmZ0qgLHmn12YY",
+      "fecha_consulta": "2026-12-05T16:50:10.513242"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://ahora.com.ar/salud/blanzaco-acompano-un-operativo-sanitario-en-zonas-de-islas&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0taJPyPRBeQtd57Bz5X41F",
+      "fecha_consulta": "2026-12-05T16:50:10.515382"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "16:50",
+      "fecha": "2026-12-05",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El ministro de Salud, Daniel Blanzaco, lideró un operativo sanitario en las islas de Villa Paranacito. La iniciativa busca garantizar la atención médica y la prevención a las familias del Delta.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "16:50",
+      "fecha": "2026-12-05",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Blanzaco acompañó un operativo sanitario en zonas de islas - AHORA Entre Ríos",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "dff3011d35e417691ea54fe324081c4ce6dd52ea6cf582f2b610422711006c32",
+    "98d02cde058487236144ffb601c328faa1a1cb47452fe72fbd4ee329948799c0"
+  ],
+  "fecha_iso": "2026-12-05T16:50:10.513242",
+  "fecha_inicio_iso": "2026-12-05T16:50:10.513242",
+  "fecha_ultima_actualizacion_iso": "2026-12-05T16:50:10.515382",
+  "fecha_publicacion": "5 de Diciembre de 2026, 16:50 hs",
+  "fecha_ultima_actualizacion": "5 de Diciembre de 2026, 16:50 hs",
+  "archivo": "2026-12-05-operativo-sanitario-islas-villa-paranacito-blanzaco.json"
+}
