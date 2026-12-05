@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-05-operativo-sanitario-integral-islas-villa-paranacito",
+    "slug": "operativo-sanitario-integral-islas-villa-paranacito",
+    "titulo": "Operativo sanitario integral en las zonas de islas de Villa Paranacito para fortalecer la atención médica rural",
+    "copete": "El Ministerio de Salud llevó adelante un despliegue sanitario en zonas insulares del departamento Islas del Ibicuy, garantizando controles médicos y vacunación a los vecinos.",
+    "categoria": "Salud y Educación",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Salud",
+      "Operativo Sanitario",
+      "Delta Entrerriano"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google News (Mirador Provincial)"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "5 de Diciembre de 2026, 06:12 hs",
+    "fecha_ultima_actualizacion": "5 de Diciembre de 2026, 06:12 hs",
+    "fecha_inicio_iso": "2026-12-05T06:12:26.935925",
+    "fecha_ultima_actualizacion_iso": "2026-12-05T06:12:26.935925",
+    "resumen_whatsapp": "🏥 Operativo sanitario en islas de Villa Paranacito: atención médica y vacunación para los vecinos del Delta 🚤"
+  },
+  {
     "acontecimiento_id": "2026-12-04-despues-de-mas-de-cuatro-decadas-en-su",
     "slug": "despues-de-mas-de-cuatro-decadas-en-su",
     "titulo": "Después de más de cuatro décadas en su emblemática esquina, cierra la librería Papelucho",
