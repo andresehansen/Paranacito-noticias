@@ -1,48 +1,48 @@
 {
-  "ultima_actualizacion": "06/12/2026 01:33",
-  "timestamp_iso": "2026-12-06T01:33:42.135514",
+  "ultima_actualizacion": "06/12/2026 12:54",
+  "timestamp_iso": "2026-12-06T12:54:03.169976",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 24,
-    "sensacion_termica": 22,
-    "humedad": 43,
-    "viento_velocidad_kmh": 11,
-    "viento_direccion": "NNE",
-    "presion_hpa": 1010,
-    "descripcion": "Nublado",
-    "icono": "☁️",
+    "temperatura": 23,
+    "sensacion_termica": 26,
+    "humedad": 66,
+    "viento_velocidad_kmh": 6,
+    "viento_direccion": "N",
+    "presion_hpa": 1008,
+    "descripcion": "Parcialmente nublado",
+    "icono": "⛅",
     "pronostico_extendido": [
       {
-        "fecha": "2026-12-05",
-        "temp_max": 30,
-        "temp_min": 15,
-        "prob_lluvia": 52,
-        "descripcion": "Nublado",
-        "icono": "☁️"
-      },
-      {
         "fecha": "2026-12-06",
-        "temp_max": 30,
-        "temp_min": 17,
-        "prob_lluvia": 51,
-        "descripcion": "Chaparrones leves",
-        "icono": "🌦️"
+        "temp_max": 29,
+        "temp_min": 16,
+        "prob_lluvia": 94,
+        "descripcion": "Lluvia moderada",
+        "icono": "🌧️"
       },
       {
         "fecha": "2026-12-07",
-        "temp_max": 32,
+        "temp_max": 33,
         "temp_min": 19,
-        "prob_lluvia": 10,
-        "descripcion": "Nublado",
-        "icono": "☁️"
+        "prob_lluvia": 8,
+        "descripcion": "Llovizna leve",
+        "icono": "🌦️"
       },
       {
         "fecha": "2026-12-08",
-        "temp_max": 27,
-        "temp_min": 20,
-        "prob_lluvia": 39,
-        "descripcion": "Chaparrones moderados",
-        "icono": "🌧️"
+        "temp_max": 26,
+        "temp_min": 19,
+        "prob_lluvia": 49,
+        "descripcion": "Llovizna leve",
+        "icono": "🌦️"
+      },
+      {
+        "fecha": "2026-12-09",
+        "temp_max": 25,
+        "temp_min": 18,
+        "prob_lluvia": 92,
+        "descripcion": "Tormenta eléctrica",
+        "icono": "⚡"
       }
     ]
   },
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-06 01:33"
+    "actualizado": "2026-12-06 12:54"
   }
 }
