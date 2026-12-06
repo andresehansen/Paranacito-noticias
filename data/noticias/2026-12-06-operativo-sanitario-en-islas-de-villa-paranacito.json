@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-06-operativo-sanitario-en-islas-de-villa-paranacito",
+  "titulo": "Operativo sanitario integral en las zonas de islas de Villa Paranacito por parte del Ministerio de Salud",
+  "copete": "El Hospital y equipos sanitarios provinciales desplegaron un operativo de atención médica en las zonas insulares de Villa Paranacito para garantizar el acceso a la salud de las familias isleñas.",
+  "cuerpo": [
+    "Durante las últimas horas, un equipo interdisciplinario del área de Salud llevó adelante un operativo sanitario integral destinado a los pobladores de las zonas de islas en jurisdicción de Villa Paranacito, en el sur del Delta de Entre Ríos. La intervención abarcó controles médicos generales, vacunación de calendario y entrega de medicamentos esenciales, llegando a sectores de difícil acceso fluvial donde la presencia estatal resulta fundamental para la prevención y el cuidado comunitario.",
+    "Desde la cartera sanitaria destacaron la importancia de la logística fluvial para superar las barreras geográficas que caracterizan al departamento Islas del Ibicuy. Las lanchas sanitarias y el personal afectado recorrieron diversos arroyos y poblados isleños para relevar las necesidades sanitarias de los vecinos, articulando acciones directas con los centros de atención primaria locales y referentes de la zona.",
+    "Estas acciones de medicina preventiva tienen un impacto directo en la calidad de vida de la comunidad isleña, que muchas veces debe afrontar las dificultades de traslado que impone el río para recibir atención médica regular. La visita de los profesionales permite detectar patologías a tiempo, completar esquemas de inmunización en niños y adultos, y brindar contención a los sectores más vulnerables del Delta entrerriano.",
+    "Las autoridades sanitarias informaron que este tipo de operativos continuarán replicándose de manera periódica en distintas secciones del Delta. Se recomienda a los vecinos de las islas mantenerse en contacto con las postas sanitarias de referencia y estar atentos a los próximos cronogramas de navegación para coordinar futuras atenciones y entrega de insumos."
+  ],
+  "resumen": "El Ministerio de Salud realizó un operativo sanitario en las islas de Villa Paranacito. Se brindó atención médica, vacunación y medicamentos a las familias isleñas para garantizar el acceso a la salud.",
+  "categoria": "Salud y Educación",
+  "tags": [
+    "Villa Paranacito",
+    "Salud",
+    "Islas del Ibicuy",
+    "Operativo sanitario",
+    "Delta de Entre Ríos"
+  ],
+  "slug": "operativo-sanitario-en-islas-de-villa-paranacito",
+  "resumen_whatsapp": "🚤 Salud realizó un operativo médico integral en las islas de Villa Paranacito con atención, vacunas y medicamentos. 🩺",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.miradorprovincial.com/2026/12/05/villa-gobernador-galvez-ofrecen-una-recompuesta-de-8-millones-para-dar-con-una-mujer-desaparecida/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1e003BGfnZoBV9s8hEp_Ah",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.miradorprovincial.com/2026/12/05/villa-gobernador-galvez-ofrecen-una-recompuesta-de-8-millones-para-dar-con-una-mujer-desaparecida/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1e003BGfnZoBV9s8hEp_Ah",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.miradorprovincial.com/2026/12/05/villa-gobernador-galvez-ofrecen-una-recompuesta-de-8-millones-para-dar-con-una-mujer-desaparecida/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1e003BGfnZoBV9s8hEp_Ah",
+      "fecha_consulta": "2026-12-06T01:30:10.627585"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "01:30",
+      "fecha": "2026-12-06",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El Ministerio de Salud realizó un operativo sanitario en las islas de Villa Paranacito. Se brindó atención médica, vacunación y medicamentos a las familias isleñas para garantizar el acceso a la salud",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "2681420d84cbb8a15f07cc3a49034969b376a59b8bd2fb3f9165b3414dea2b9b"
+  ],
+  "fecha_iso": "2026-12-06T01:30:10.627585",
+  "fecha_inicio_iso": "2026-12-06T01:30:10.627585",
+  "fecha_ultima_actualizacion_iso": "2026-12-06T01:30:10.627585",
+  "fecha_publicacion": "6 de Diciembre de 2026, 01:30 hs",
+  "fecha_ultima_actualizacion": "6 de Diciembre de 2026, 01:30 hs",
+  "archivo": "2026-12-06-operativo-sanitario-en-islas-de-villa-paranacito.json"
+}

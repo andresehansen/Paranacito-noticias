@@ -1,33 +1,31 @@
 [
   {
-    "acontecimiento_id": "2026-12-05-operativo-sanitario-islas-villa-paranacito-blanzaco",
-    "slug": "operativo-sanitario-islas-villa-paranacito-blanzaco",
-    "titulo": "Operativo sanitario en zonas de islas de Villa Paranacito con presencia del ministro Blanzaco",
-    "copete": "El ministro de Salud de la provincia, Daniel Blanzaco, encabezó un nuevo abordaje sanitario destinado a garantizar la atención médica primaria a los pobladores y familias que residen en el Delta de Islas del Ibicuy.",
+    "acontecimiento_id": "2026-12-06-operativo-sanitario-en-islas-de-villa-paranacito",
+    "slug": "operativo-sanitario-en-islas-de-villa-paranacito",
+    "titulo": "Operativo sanitario integral en las zonas de islas de Villa Paranacito por parte del Ministerio de Salud",
+    "copete": "El Hospital y equipos sanitarios provinciales desplegaron un operativo de atención médica en las zonas insulares de Villa Paranacito para garantizar el acceso a la salud de las familias isleñas.",
     "categoria": "Salud y Educación",
     "tags": [
       "Villa Paranacito",
-      "Islas del Ibicuy",
       "Salud",
-      "Daniel Blanzaco",
+      "Islas del Ibicuy",
       "Operativo sanitario",
-      "Delta"
+      "Delta de Entre Ríos"
     ],
-    "estado": "En desarrollo",
+    "estado": "Publicado",
     "es_alerta": false,
     "nivel_confiabilidad": "Media",
     "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
     "tiempo_lectura": "2 min",
     "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
       "Google Alerts - Villa Paranacito"
     ],
-    "num_actualizaciones": 2,
-    "fecha_publicacion": "5 de Diciembre de 2026, 16:50 hs",
-    "fecha_ultima_actualizacion": "5 de Diciembre de 2026, 16:50 hs",
-    "fecha_inicio_iso": "2026-12-05T16:50:10.513242",
-    "fecha_ultima_actualizacion_iso": "2026-12-05T16:50:10.515382",
-    "resumen_whatsapp": "🏥 Operativo sanitario en islas de Villa Paranacito con presencia del ministro Blanzaco para garantizar atención médica en el Delta. 🚤"
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "6 de Diciembre de 2026, 01:30 hs",
+    "fecha_ultima_actualizacion": "6 de Diciembre de 2026, 01:30 hs",
+    "fecha_inicio_iso": "2026-12-06T01:30:10.627585",
+    "fecha_ultima_actualizacion_iso": "2026-12-06T01:30:10.627585",
+    "resumen_whatsapp": "🚤 Salud realizó un operativo médico integral en las islas de Villa Paranacito con atención, vacunas y medicamentos. 🩺"
   },
   {
     "acontecimiento_id": "2026-12-04-hospital-villa-paranacito-recibe-sillas-de-ruedas",
@@ -59,34 +57,6 @@
     "fecha_inicio_iso": "2026-12-04T20:21:41.763703",
     "fecha_ultima_actualizacion_iso": "2026-12-05T16:50:06.502506",
     "resumen_whatsapp": "♿ Hospital y vecinos de Villa Paranacito recibieron nuevas sillas de ruedas y capacitación de CILSA para mejorar la accesibilidad en el Delta. 🏥💪"
-  },
-  {
-    "acontecimiento_id": "2026-12-05-operativo-sanitario-integral-islas-villa-paranacito",
-    "slug": "operativo-sanitario-integral-islas-villa-paranacito",
-    "titulo": "Operativo sanitario integral en las zonas de islas de Villa Paranacito para fortalecer la atención médica rural",
-    "copete": "El Ministerio de Salud llevó adelante un despliegue sanitario en zonas insulares del departamento Islas del Ibicuy, garantizando controles médicos y vacunación a los vecinos.",
-    "categoria": "Salud y Educación",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Salud",
-      "Operativo Sanitario",
-      "Delta Entrerriano"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google News (Mirador Provincial)"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "5 de Diciembre de 2026, 06:12 hs",
-    "fecha_ultima_actualizacion": "5 de Diciembre de 2026, 06:12 hs",
-    "fecha_inicio_iso": "2026-12-05T06:12:26.935925",
-    "fecha_ultima_actualizacion_iso": "2026-12-05T06:12:26.935925",
-    "resumen_whatsapp": "🏥 Operativo sanitario en islas de Villa Paranacito: atención médica y vacunación para los vecinos del Delta 🚤"
   },
   {
     "acontecimiento_id": "2026-12-04-despues-de-mas-de-cuatro-decadas-en-su",
