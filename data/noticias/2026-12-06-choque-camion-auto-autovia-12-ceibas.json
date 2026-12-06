@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-06-choque-camion-auto-autovia-12-ceibas",
+  "titulo": "Choque entre un camión y un auto en la Autovía 12 a la altura de Ceibas moviliza a los servicios de emergencia",
+  "copete": "Un siniestro vial ocurrido en la Autovía 12, en jurisdicción del sur entrerriano, involucró a un camión y a un automóvil Honda, generando la intervención inmediata de los bomberos de la zona.",
+  "cuerpo": [
+    "En horas recientes, un nuevo siniestro vial sobre la Autovía 12, en el tramo comprendido hacia la provincia de Buenos Aires, encendió las alarmas de los servicios de emergencia de la región. El hecho, que involucró a un camión de gran porte y a un automóvil marca Honda, se produjo en un sector de intensa circulación que conecta el sur entrerriano con el territorio bonaerense.",
+    "De acuerdo con el informe preliminar brindado por el cuerpo de Bomberos Voluntarios que intervino en el lugar, el impacto provocó daños materiales significativos en ambos vehículos, con roturas de consideración en el sector frontal y lateral del automóvil. Las asistencias médicas y de seguridad vial se presentaron rápidamente en la escena para asegurar el perímetro y evaluar el estado de los involucrados.",
+    "Este tramo de la Autovía 12, estratégico para el tránsito cotidiano de vecinos de Villa Paranacito, Ceibas y todo el departamento Islas del Ibicuy que viajan hacia Gualeguaychú o Buenos Aires, vuelve a registrar un incidente que pone de relieve la necesidad de extremar las precauciones al conducir. Las demoras temporarias en la calzada afectaron la circulación vehicular durante las tareas de remoción de los rodados.",
+    "Desde las autoridades viales y los cuarteles de bomberos de la zona se reiteró el pedido a los conductores de respetar las velocidades máximas, mantener la distancia de frenado y estar atentos a las condiciones de visibilidad, especialmente en horarios nocturnos o de intensa neblina habituales en los accesos viales del sur entrerriano."
+  ],
+  "resumen": "Un choque entre un camión y un auto Honda en la Autovía 12, al sur de Entre Ríos, movilizó a los bomberos locales. El tránsito se vio afectado temporalmente y no se reportaron víctimas de gravedad.",
+  "categoria": "Comunidad",
+  "tags": [
+    "Autovía 12",
+    "Ceibas",
+    "Bomberos Voluntarios",
+    "Siniestro Vial",
+    "Islas del Ibicuy"
+  ],
+  "slug": "choque-camion-auto-autovia-12-ceibas",
+  "resumen_whatsapp": "🚨 Choque entre un camión y un auto en la Autovía 12 movilizó a bomberos en la zona de Ceibas. Precaución al transitar. 🚗💥🚛",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://ahora.com.ar/policiales/choque-entre-un-camion-y-un-auto-en-la-autovia-12-al-sur-de-entre-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3pw33mmk-p4kCzJu1lGfYH",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://ahora.com.ar/policiales/choque-entre-un-camion-y-un-auto-en-la-autovia-12-al-sur-de-entre-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3pw33mmk-p4kCzJu1lGfYH",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://ahora.com.ar/policiales/choque-entre-un-camion-y-un-auto-en-la-autovia-12-al-sur-de-entre-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3pw33mmk-p4kCzJu1lGfYH",
+      "fecha_consulta": "2026-12-06T22:38:37.741291"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "22:38",
+      "fecha": "2026-12-06",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Un choque entre un camión y un auto Honda en la Autovía 12, al sur de Entre Ríos, movilizó a los bomberos locales. El tránsito se vio afectado temporalmente y no se reportaron víctimas de gravedad.",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "6e226ad30e17cff4e83167a81c1eeae5797f98973b69e704a86e463dd7021466"
+  ],
+  "fecha_iso": "2026-12-06T22:38:37.741291",
+  "fecha_inicio_iso": "2026-12-06T22:38:37.741291",
+  "fecha_ultima_actualizacion_iso": "2026-12-06T22:38:37.741291",
+  "fecha_publicacion": "6 de Diciembre de 2026, 22:38 hs",
+  "fecha_ultima_actualizacion": "6 de Diciembre de 2026, 22:38 hs",
+  "archivo": "2026-12-06-choque-camion-auto-autovia-12-ceibas.json"
+}

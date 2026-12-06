@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-06-choque-camion-auto-autovia-12-ceibas",
+    "slug": "choque-camion-auto-autovia-12-ceibas",
+    "titulo": "Choque entre un camión y un auto en la Autovía 12 a la altura de Ceibas moviliza a los servicios de emergencia",
+    "copete": "Un siniestro vial ocurrido en la Autovía 12, en jurisdicción del sur entrerriano, involucró a un camión y a un automóvil Honda, generando la intervención inmediata de los bomberos de la zona.",
+    "categoria": "Comunidad",
+    "tags": [
+      "Autovía 12",
+      "Ceibas",
+      "Bomberos Voluntarios",
+      "Siniestro Vial",
+      "Islas del Ibicuy"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "6 de Diciembre de 2026, 22:38 hs",
+    "fecha_ultima_actualizacion": "6 de Diciembre de 2026, 22:38 hs",
+    "fecha_inicio_iso": "2026-12-06T22:38:37.741291",
+    "fecha_ultima_actualizacion_iso": "2026-12-06T22:38:37.741291",
+    "resumen_whatsapp": "🚨 Choque entre un camión y un auto en la Autovía 12 movilizó a bomberos en la zona de Ceibas. Precaución al transitar. 🚗💥🚛"
+  },
+  {
     "acontecimiento_id": "2026-12-06-operativo-sanitario-en-islas-de-villa-paranacito",
     "slug": "operativo-sanitario-en-islas-de-villa-paranacito",
     "titulo": "Operativo sanitario integral en las zonas de islas de Villa Paranacito por parte del Ministerio de Salud",
@@ -1358,36 +1386,6 @@
     "fecha_inicio_iso": "2026-10-29T04:32:51.442563",
     "fecha_ultima_actualizacion_iso": "2026-11-03T02:02:53.489802",
     "resumen_whatsapp": "🎉 Villa Paranacito será sede de La Noche de los Museos Entrerrianos 2026. ¡Gran oportunidad para mostrar la riqueza cultural y natural de nuestro Delta! 🏞️🎭"
-  },
-  {
-    "acontecimiento_id": "2026-10-30-siniestro-vial-ruta-12-villa-paranacito-camion",
-    "slug": "siniestro-vial-ruta-12-villa-paranacito-camion",
-    "titulo": "Siniestro Vial en Ruta 12 a la altura de Villa Paranacito: Camión Volcó con Carga de Plantas",
-    "copete": "Un camión que transportaba plantas desde Escobar hacia Paraná sufrió un vuelco en el kilómetro 148 de la Autovía Nacional N.º 12, en cercanías de Villa Paranacito, generando la inmediata movilización de los Bomberos Voluntarios de Ceibas.",
-    "categoria": "Sociedad",
-    "tags": [
-      "Villa Paranacito",
-      "Ruta 12",
-      "Siniestro Vial",
-      "Bomberos Ceibas",
-      "Islas del Ibicuy",
-      "Seguridad Vial"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 2,
-    "fecha_publicacion": "30 de Octubre de 2026, 20:26 hs",
-    "fecha_ultima_actualizacion": "2 de Noviembre de 2026, 17:51 hs",
-    "fecha_inicio_iso": "2026-10-30T20:26:18.956910",
-    "fecha_ultima_actualizacion_iso": "2026-11-02T17:51:05.323709",
-    "resumen_whatsapp": "🚨 Siniestro vial en Ruta 12 cerca de Villa Paranacito: Camión volcó en km 148. Bomberos de Ceibas actuaron rápido, sin heridos graves. ¡Precaución al circular! 🚧"
   },
   {
     "acontecimiento_id": "2026-10-30-planes-evacuacion-villa-paranacito-delta",
