@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://ahora.com.ar/policiales/choque-entre-un-camion-y-un-auto-en-la-autovia-12-al-sur-de-entre-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3pw33mmk-p4kCzJu1lGfYH",
       "fecha_consulta": "2026-12-06T22:38:37.741291"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://diarioelargentino.com/policiales/un-camion-y-un-auto-participaron-de-un-fuerte-choque-no-hubo-personas-lesionadas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw03nWNNHaggtzx8GawA6kGS",
+      "fecha_consulta": "2026-12-07T06:25:19.942539"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Un choque entre un camión y un auto Honda en la Autovía 12, al sur de Entre Ríos, movilizó a los bomberos locales. El tránsito se vio afectado temporalmente y no se reportaron víctimas de gravedad.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "06:25",
+      "fecha": "2026-12-07",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se detalla que el automóvil involucrado (Honda) partía desde Villa Paranacito con destino a General Pacheco y que no se registraron personas heridas.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "6e226ad30e17cff4e83167a81c1eeae5797f98973b69e704a86e463dd7021466"
+    "6e226ad30e17cff4e83167a81c1eeae5797f98973b69e704a86e463dd7021466",
+    "99477c1ecd6fcb65df91d0a8296664dc4c0bb46784535266cfa84d0591dd4c0c"
   ],
   "fecha_iso": "2026-12-06T22:38:37.741291",
   "fecha_inicio_iso": "2026-12-06T22:38:37.741291",
-  "fecha_ultima_actualizacion_iso": "2026-12-06T22:38:37.741291",
+  "fecha_ultima_actualizacion_iso": "2026-12-07T06:25:19.942539",
   "fecha_publicacion": "6 de Diciembre de 2026, 22:38 hs",
-  "fecha_ultima_actualizacion": "6 de Diciembre de 2026, 22:38 hs",
+  "fecha_ultima_actualizacion": "7 de Diciembre de 2026, 06:25 hs",
   "archivo": "2026-12-06-choque-camion-auto-autovia-12-ceibas.json"
 }
