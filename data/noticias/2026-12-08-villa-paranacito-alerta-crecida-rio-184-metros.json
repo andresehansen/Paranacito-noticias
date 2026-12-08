@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-08-villa-paranacito-alerta-crecida-rio-184-metros",
+  "titulo": "Villa Paranacito en alerta: el río marca 1.84 metros y se mantiene en creciente constante en el Delta",
+  "copete": "Ante el avance del nivel del agua que ya alcanza los 1.84 metros, las autoridades y vecinos de Villa Paranacito y la región de Islas del Ibicuy siguen de cerca la evolución hidrométrica.",
+  "cuerpo": [
+    "El sistema hidrológico del sur entrerriano registra una nueva fase de atención preventiva. En Villa Paranacito, el hidrómetro marcó en las últimas horas 1.84 metros, confirmando una tendencia sostenida en creciente que moviliza a los pobladores y a los organismos de control en todo el territorio insular del departamento Islas del Ibicuy.",
+    "Si bien el registro actual se mantiene por el momento distante de la línea de alerta y evacuación crítica, las previsiones meteorológicas y el comportamiento de las altas cuencas obligan a mantener un monitoreo constante. Defensa Civil y las delegaciones locales articulan acciones preventivas para anticiparse a cualquier eventualidad que comprometa la normalidad en la zona.",
+    "Esta dinámica de crecida impacta de manera directa en la vida cotidiana de los isleños, afectando en algunos casos los muelles de acceso, los caminos de tierra de la cuarta sección y la rutina habitual del transporte fluvial. Los productores locales y las familias que habitan los albardones ribereños deben extremar los recaudos con las amarras y el resguardo de elementos de trabajo.",
+    "Desde el Municipio de Villa Paranacito se recomienda a la comunidad mantenerse informada a través de los canales oficiales y reportar cualquier inconveniente vinculado al avance del agua. Asimismo, Prefectura Naval Argentina recuerda la importancia de navegar con precaución debido a la posible presencia de merda y objetos flotantes arrastrados por la corriente."
+  ],
+  "resumen": "El río en Villa Paranacito registró 1.84 metros y continúa en creciente. Las autoridades monitorean la situación en el Delta de Islas del Ibicuy mientras se recomienda precaución a los vecinos.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Crecida",
+    "Rio Paranacito",
+    "Defensa Civil"
+  ],
+  "slug": "villa-paranacito-alerta-crecida-rio-184-metros",
+  "resumen_whatsapp": "🌊 Crecida en Villa Paranacito: el río marca 1.84 metros y se mantiene en constante monitoreo preventivo en el Delta. ⚠️",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/crece-la-preocupacion-en-entre-rios-rige-alerta-meteorologica-y-hay-evacuados-por-la-crecida-de-los-rios/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1JUKDSHWwk40G_9JCK7ya2",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/crece-la-preocupacion-en-entre-rios-rige-alerta-meteorologica-y-hay-evacuados-por-la-crecida-de-los-rios/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1JUKDSHWwk40G_9JCK7ya2",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/crece-la-preocupacion-en-entre-rios-rige-alerta-meteorologica-y-hay-evacuados-por-la-crecida-de-los-rios/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1JUKDSHWwk40G_9JCK7ya2",
+      "fecha_consulta": "2026-12-08T23:09:44.994644"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "23:09",
+      "fecha": "2026-12-08",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El río en Villa Paranacito registró 1.84 metros y continúa en creciente. Las autoridades monitorean la situación en el Delta de Islas del Ibicuy mientras se recomienda precaución a los vecinos.",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "f386c917eb053ccc5e21094564ac99045136a9ec9767e34140183a544fba7f12"
+  ],
+  "fecha_iso": "2026-12-08T23:09:44.994644",
+  "fecha_inicio_iso": "2026-12-08T23:09:44.994644",
+  "fecha_ultima_actualizacion_iso": "2026-12-08T23:09:44.994644",
+  "fecha_publicacion": "8 de Diciembre de 2026, 23:09 hs",
+  "fecha_ultima_actualizacion": "8 de Diciembre de 2026, 23:09 hs",
+  "archivo": "2026-12-08-villa-paranacito-alerta-crecida-rio-184-metros.json"
+}

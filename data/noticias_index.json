@@ -1,16 +1,16 @@
 [
   {
-    "acontecimiento_id": "2026-12-08-fermin-tristan-propuestas-intendencia-villa-paranacito",
-    "slug": "fermin-tristan-propuestas-intendencia-villa-paranacito",
-    "titulo": "Fermín Tristán perfila propuestas hacia la intendencia de Villa Paranacito con eje en el desarrollo local",
-    "copete": "El precandidato a intendente de Villa Paranacito, Fermín Tristán, delineó sus principales ejes de trabajo en diálogo con medios provinciales, enfocándose en las necesidades productivas y comunitarias del departamento Islas del Ibicuy.",
+    "acontecimiento_id": "2026-12-08-fermin-tristan-confirmo-precandidatura-intendente-villa-paranacito",
+    "slug": "fermin-tristan-confirmo-precandidatura-intendente-villa-paranacito",
+    "titulo": "Fermín Tristán confirmó su precandidatura a intendente en Villa Paranacito con eje en el desarrollo local",
+    "copete": "El referente político local anunció sus intenciones de competir por la intendencia de Villa Paranacito, presentando los ejes principales de su plataforma de trabajo para las Islas del Ibicuy.",
     "categoria": "Comunidad",
     "tags": [
       "Villa Paranacito",
-      "Fermín Tristán",
+      "Fermin Tristan",
       "Islas del Ibicuy",
-      "Política Local",
-      "Elecciones"
+      "Elecciones",
+      "Politica Local"
     ],
     "estado": "Publicado",
     "es_alerta": false,
@@ -21,11 +21,68 @@
       "Google Alerts - Villa Paranacito"
     ],
     "num_actualizaciones": 1,
-    "fecha_publicacion": "8 de Diciembre de 2026, 09:57 hs",
-    "fecha_ultima_actualizacion": "8 de Diciembre de 2026, 09:57 hs",
-    "fecha_inicio_iso": "2026-12-08T09:57:06.657310",
-    "fecha_ultima_actualizacion_iso": "2026-12-08T09:57:06.657310",
-    "resumen_whatsapp": "🗳️ Fermín Tristán delineó sus propuestas políticas y prioridades de gestión para Villa Paranacito y el Delta. #VillaParanacito #IslasDelIbicuy"
+    "fecha_publicacion": "8 de Diciembre de 2026, 23:10 hs",
+    "fecha_ultima_actualizacion": "8 de Diciembre de 2026, 23:10 hs",
+    "fecha_inicio_iso": "2026-12-08T23:10:16.316227",
+    "fecha_ultima_actualizacion_iso": "2026-12-08T23:10:16.316227",
+    "resumen_whatsapp": "🗳️ Fermín Tristán confirmó su precandidatura a intendente en Villa Paranacito con eje en el desarrollo local y regional."
+  },
+  {
+    "acontecimiento_id": "2026-12-08-fermin-tristan-precandidato-intendente-villa-paranacito",
+    "slug": "fermin-tristan-precandidato-intendente-villa-paranacito",
+    "titulo": "Fermín Tristán lanza su precandidatura a la intendencia de Villa Paranacito por el Partido Justicialista",
+    "copete": "El dirigente local confirmó sus aspiraciones políticas de cara a las próximas elecciones, buscando representar al justicialismo en el municipio de Islas del Ibicuy.",
+    "categoria": "Comunidad",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Politica",
+      "Elecciones",
+      "Partido Justicialista",
+      "Fermin Tristan"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "8 de Diciembre de 2026, 23:09 hs",
+    "fecha_ultima_actualizacion": "8 de Diciembre de 2026, 23:09 hs",
+    "fecha_inicio_iso": "2026-12-08T23:09:58.177084",
+    "fecha_ultima_actualizacion_iso": "2026-12-08T23:09:58.177084",
+    "resumen_whatsapp": "🗳️ Fermín Tristán anunció su precandidatura a la intendencia de Villa Paranacito por el Partido Justicialista."
+  },
+  {
+    "acontecimiento_id": "2026-12-08-villa-paranacito-alerta-crecida-rio-184-metros",
+    "slug": "villa-paranacito-alerta-crecida-rio-184-metros",
+    "titulo": "Villa Paranacito en alerta: el río marca 1.84 metros y se mantiene en creciente constante en el Delta",
+    "copete": "Ante el avance del nivel del agua que ya alcanza los 1.84 metros, las autoridades y vecinos de Villa Paranacito y la región de Islas del Ibicuy siguen de cerca la evolución hidrométrica.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Crecida",
+      "Rio Paranacito",
+      "Defensa Civil"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "8 de Diciembre de 2026, 23:09 hs",
+    "fecha_ultima_actualizacion": "8 de Diciembre de 2026, 23:09 hs",
+    "fecha_inicio_iso": "2026-12-08T23:09:44.994644",
+    "fecha_ultima_actualizacion_iso": "2026-12-08T23:09:44.994644",
+    "resumen_whatsapp": "🌊 Crecida en Villa Paranacito: el río marca 1.84 metros y se mantiene en constante monitoreo preventivo en el Delta. ⚠️"
   },
   {
     "acontecimiento_id": "2026-12-07-denuncian-irregularidades-ambientales-villa-paranacito",
@@ -1764,36 +1821,6 @@
     "fecha_inicio_iso": "2026-10-23T19:53:09.581044",
     "fecha_ultima_actualizacion_iso": "2026-10-23T19:53:09.581044",
     "resumen_whatsapp": "⚠️ Villa Paranacito: Productor local Jorge Temporetti pide acción urgente para prevenir futuras inundaciones, aprendiendo de 2009. ¡Planificación clave para el Delta! 🌊🛡️"
-  },
-  {
-    "acontecimiento_id": "2026-10-23-fermin-tristan-candidato-intendente-villa-paranacito",
-    "slug": "fermin-tristan-candidato-intendente-villa-paranacito",
-    "titulo": "Fermín Tristán Oficializa su Candidatura a Intendente de Villa Paranacito",
-    "copete": "Fermín Tristán ha formalizado su postulación para la intendencia de Villa Paranacito, presentando una plataforma centrada en el desarrollo sostenible y la mejora de la calidad de vida para los vecinos del Delta.",
-    "categoria": "Sociedad",
-    "tags": [
-      "Villa Paranacito",
-      "Elecciones",
-      "Candidatura",
-      "Fermín Tristán",
-      "Delta Entrerriano",
-      "Política Local"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "23 de Octubre de 2026, 03:32 hs",
-    "fecha_ultima_actualizacion": "23 de Octubre de 2026, 03:32 hs",
-    "fecha_inicio_iso": "2026-10-23T03:32:10.046950",
-    "fecha_ultima_actualizacion_iso": "2026-10-23T03:32:10.046950",
-    "resumen_whatsapp": "🗳️ Fermín Tristán lanzó su candidatura a Intendente de Villa Paranacito. Propone desarrollo local, mejoras en servicios y atención a las necesidades del Delta. ¡Elecciones en marcha! #Paranacito"
   },
   {
     "acontecimiento_id": "2026-10-22-ley-vandalismo-rural-seguridad-delta-paranacito",
