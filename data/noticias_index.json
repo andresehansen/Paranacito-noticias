@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-08-fermin-tristan-propuestas-intendencia-villa-paranacito",
+    "slug": "fermin-tristan-propuestas-intendencia-villa-paranacito",
+    "titulo": "Fermín Tristán perfila propuestas hacia la intendencia de Villa Paranacito con eje en el desarrollo local",
+    "copete": "El precandidato a intendente de Villa Paranacito, Fermín Tristán, delineó sus principales ejes de trabajo en diálogo con medios provinciales, enfocándose en las necesidades productivas y comunitarias del departamento Islas del Ibicuy.",
+    "categoria": "Comunidad",
+    "tags": [
+      "Villa Paranacito",
+      "Fermín Tristán",
+      "Islas del Ibicuy",
+      "Política Local",
+      "Elecciones"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "8 de Diciembre de 2026, 09:57 hs",
+    "fecha_ultima_actualizacion": "8 de Diciembre de 2026, 09:57 hs",
+    "fecha_inicio_iso": "2026-12-08T09:57:06.657310",
+    "fecha_ultima_actualizacion_iso": "2026-12-08T09:57:06.657310",
+    "resumen_whatsapp": "🗳️ Fermín Tristán delineó sus propuestas políticas y prioridades de gestión para Villa Paranacito y el Delta. #VillaParanacito #IslasDelIbicuy"
+  },
+  {
     "acontecimiento_id": "2026-12-07-denuncian-irregularidades-ambientales-villa-paranacito",
     "slug": "denuncian-irregularidades-ambientales-villa-paranacito",
     "titulo": "Denuncian graves irregularidades ambientales en emprendimientos isleños de Villa Paranacito y el Delta",
