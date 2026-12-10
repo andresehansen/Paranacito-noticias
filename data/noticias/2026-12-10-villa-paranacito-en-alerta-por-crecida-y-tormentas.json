@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-10-villa-paranacito-en-alerta-por-crecida-y-tormentas",
+  "titulo": "Villa Paranacito en alerta: crece el caudal del río Paraná Guazú y el municipio monitorea la situación",
+  "copete": "Ante el pronóstico de tormentas fuertes en seis departamentos de Entre Ríos y una crecida que ubica al río en 1,84 metros, las autoridades locales activaron el seguimiento preventivo en todo el territorio insular.",
+  "cuerpo": [
+    "El Servicio Meteorológico Nacional emitió un alerta por tormentas para gran parte de la provincia de Entre Ríos, un fenómeno que impacta de manera directa en la región del Delta. En Villa Paranacito, el curso del agua registra una tendencia sostenida en aumento, alcanzando una altura de 1,84 metros, lo que encendió la atención de los vecinos y de los equipos de emergencia locales ante posibles desbordes en zonas ribereñas vulnerables.",
+    "Desde el área de Defensa Civil y las delegaciones municipales de las Islas del Ibicuy se indicó que se está realizando un monitoreo permanente de las estaciones hidrométricas de la zona. Las precipitaciones pronosticadas para las próximas horas podrían acelerar el escurrimiento de agua desde alta cuenca, complicando los caminos de tierra y los muelles de acceso en diversos arroyos isleños.",
+    "Esta situación genera preocupación en la comunidad local, especialmente entre los productores y pobladores rurales que dependen del transporte fluvial para el traslado de mercaderías, la asistencia sanitaria y el normal desarrollo de las actividades escolares. Los isleños se encuentran atentos a la evolución de las marcas hidrométricas para tomar recaudos con sus animales y bienes en las zonas más bajas.",
+    "Las autoridades recomiendan a los vecinos asegurar amarras, evitar la navegación durante los momentos de tormentas intensas y mantenerse informados a través de los canales oficiales del municipio y de Prefectura Naval Argentina. Ante cualquier emergencia, se solicita comunicarse de inmediato con los puestos de guardia locales para recibir asistencia oportuna."
+  ],
+  "resumen": "Villa Paranacito se encuentra bajo seguimiento por una crecida que lleva el río a 1,84 metros, sumado a un alerta meteorológico por tormentas en la región. Las autoridades recomiendan precaución a los isleños y monitorean los puertos y arroyos.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "crecida del rio",
+    "alerta meteorologica",
+    "defensa civil"
+  ],
+  "slug": "villa-paranacito-en-alerta-por-crecida-y-tormentas",
+  "resumen_whatsapp": "🌊⚠️ Villa Paranacito: el río alcanza 1,84 m y rige alerta por tormentas. Seguimiento preventivo en el Delta. #VillaParanacito",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://horadigital.com.ar/seis-departamentos-entrerrianos-estan-bajo-alerta-por-tormentas-y-el-miercoles-se-extendera-a-toda-la-provincia/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1l1LFQcq0FwA84_B1Rlrgq",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://horadigital.com.ar/seis-departamentos-entrerrianos-estan-bajo-alerta-por-tormentas-y-el-miercoles-se-extendera-a-toda-la-provincia/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1l1LFQcq0FwA84_B1Rlrgq",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://horadigital.com.ar/seis-departamentos-entrerrianos-estan-bajo-alerta-por-tormentas-y-el-miercoles-se-extendera-a-toda-la-provincia/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1l1LFQcq0FwA84_B1Rlrgq",
+      "fecha_consulta": "2026-12-10T02:28:09.038773"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "02:28",
+      "fecha": "2026-12-10",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito se encuentra bajo seguimiento por una crecida que lleva el río a 1,84 metros, sumado a un alerta meteorológico por tormentas en la región. Las autoridades recomiendan precaución a los",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "cebdc29091aafcdd89368a0b3c0c839f8be287041f2802a603e2a7686b062062"
+  ],
+  "fecha_iso": "2026-12-10T02:28:09.038773",
+  "fecha_inicio_iso": "2026-12-10T02:28:09.038773",
+  "fecha_ultima_actualizacion_iso": "2026-12-10T02:28:09.038773",
+  "fecha_publicacion": "10 de Diciembre de 2026, 02:28 hs",
+  "fecha_ultima_actualizacion": "10 de Diciembre de 2026, 02:28 hs",
+  "archivo": "2026-12-10-villa-paranacito-en-alerta-por-crecida-y-tormentas.json"
+}

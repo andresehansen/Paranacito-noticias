@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-10-villa-paranacito-en-alerta-por-crecida-y-tormentas",
+    "slug": "villa-paranacito-en-alerta-por-crecida-y-tormentas",
+    "titulo": "Villa Paranacito en alerta: crece el caudal del río Paraná Guazú y el municipio monitorea la situación",
+    "copete": "Ante el pronóstico de tormentas fuertes en seis departamentos de Entre Ríos y una crecida que ubica al río en 1,84 metros, las autoridades locales activaron el seguimiento preventivo en todo el territorio insular.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "crecida del rio",
+      "alerta meteorologica",
+      "defensa civil"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "10 de Diciembre de 2026, 02:28 hs",
+    "fecha_ultima_actualizacion": "10 de Diciembre de 2026, 02:28 hs",
+    "fecha_inicio_iso": "2026-12-10T02:28:09.038773",
+    "fecha_ultima_actualizacion_iso": "2026-12-10T02:28:09.038773",
+    "resumen_whatsapp": "🌊⚠️ Villa Paranacito: el río alcanza 1,84 m y rige alerta por tormentas. Seguimiento preventivo en el Delta. #VillaParanacito"
+  },
+  {
     "acontecimiento_id": "2026-12-08-fermin-tristan-confirmo-precandidatura-intendente-villa-paranacito",
     "slug": "fermin-tristan-confirmo-precandidatura-intendente-villa-paranacito",
     "titulo": "Fermín Tristán confirmó su precandidatura a intendente en Villa Paranacito con eje en el desarrollo local",
