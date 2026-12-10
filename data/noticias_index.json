@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-10-villa-paranacito-unicef-fortalecen-derechos-ninez",
+    "slug": "villa-paranacito-unicef-fortalecen-derechos-ninez",
+    "titulo": "Villa Paranacito y UNICEF fortalecen las políticas públicas para garantizar los derechos de la niñez y la adolescencia",
+    "copete": "La Municipalidad de Villa Paranacito completó con éxito un nuevo ciclo de formación en gestión pública y autodiagnóstico impulsado junto a UNICEF para optimizar la atención a los jóvenes en el Delta.",
+    "categoria": "Salud y Educación",
+    "tags": [
+      "Villa Paranacito",
+      "UNICEF",
+      "Niñez",
+      "Islas del Ibicuy",
+      "Gestion Publica"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "10 de Diciembre de 2026, 19:15 hs",
+    "fecha_ultima_actualizacion": "10 de Diciembre de 2026, 19:15 hs",
+    "fecha_inicio_iso": "2026-12-10T19:15:41.080753",
+    "fecha_ultima_actualizacion_iso": "2026-12-10T19:15:41.080753",
+    "resumen_whatsapp": "🤝 Villa Paranacito y UNICEF afianzan el trabajo conjunto por los derechos de la niñez y la adolescencia en el Delta 📊👶"
+  },
+  {
     "acontecimiento_id": "2026-12-10-villa-paranacito-en-alerta-por-crecida-y-tormentas",
     "slug": "villa-paranacito-en-alerta-por-crecida-y-tormentas",
     "titulo": "Villa Paranacito en alerta: crece el caudal del río Paraná Guazú y el municipio monitorea la situación",
