@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/81881&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw04DOLxYhg_7KTprNc8fRPs",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/81881&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw04DOLxYhg_7KTprNc8fRPs",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Media",
   "es_alerta": false,
   "requiere_revision": false,
@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/81881&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw04DOLxYhg_7KTprNc8fRPs",
       "fecha_consulta": "2026-12-10T19:15:41.080753"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aimdigital.com.ar/provinciales/entre-ros-y-unicef-fortalecen-el-trabajo-conjunto-por-los-derechos-de-la-niez.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1uwtqtCD8_20loHEs5uefZ",
+      "fecha_consulta": "2026-12-11T10:00:39.053265"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Villa Paranacito finalizó un ciclo de formación en gestión pública y autodiagnóstico junto a UNICEF. La iniciativa busca fortalecer los derechos de la niñez y optimizar las políticas sociales en el de",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "10:00",
+      "fecha": "2026-12-11",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Entre Ríos y Unicef fortalecen el trabajo conjunto por los derechos de la niñez - AIM Digital",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "b8951d5fef90297aa112fd3411df1e7a939b69a032dffb95081295c39dc66e1b"
+    "b8951d5fef90297aa112fd3411df1e7a939b69a032dffb95081295c39dc66e1b",
+    "d4ae44d9ef506fc56d49a62b61e86033f55fcb70ddd965b129b72b4b192144eb"
   ],
   "fecha_iso": "2026-12-10T19:15:41.080753",
   "fecha_inicio_iso": "2026-12-10T19:15:41.080753",
-  "fecha_ultima_actualizacion_iso": "2026-12-10T19:15:41.080753",
+  "fecha_ultima_actualizacion_iso": "2026-12-11T10:00:39.053265",
   "fecha_publicacion": "10 de Diciembre de 2026, 19:15 hs",
-  "fecha_ultima_actualizacion": "10 de Diciembre de 2026, 19:15 hs",
+  "fecha_ultima_actualizacion": "11 de Diciembre de 2026, 10:00 hs",
   "archivo": "2026-12-10-villa-paranacito-unicef-fortalecen-derechos-ninez.json"
 }

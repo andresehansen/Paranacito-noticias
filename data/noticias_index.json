@@ -12,6 +12,35 @@
       "Islas del Ibicuy",
       "Gestion Publica"
     ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "10 de Diciembre de 2026, 19:15 hs",
+    "fecha_ultima_actualizacion": "11 de Diciembre de 2026, 10:00 hs",
+    "fecha_inicio_iso": "2026-12-10T19:15:41.080753",
+    "fecha_ultima_actualizacion_iso": "2026-12-11T10:00:39.053265",
+    "resumen_whatsapp": "🤝 Villa Paranacito y UNICEF afianzan el trabajo conjunto por los derechos de la niñez y la adolescencia en el Delta 📊👶"
+  },
+  {
+    "acontecimiento_id": "2026-12-11-preocupacion-villa-paranacito-controles-ambientales",
+    "slug": "preocupacion-villa-paranacito-controles-ambientales",
+    "titulo": "Preocupación en Villa Paranacito por la falta de controles ambientales en emprendimientos de la zona sur",
+    "copete": "Vecinos y productores del departamento Islas del Ibicuy advierten sobre la necesidad urgente de fiscalización ambiental en proyectos de larga data radicados en el Delta entrerriano.",
+    "categoria": "Comunidad",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Medio Ambiente",
+      "Delta",
+      "Controles Ambientales"
+    ],
     "estado": "Publicado",
     "es_alerta": false,
     "nivel_confiabilidad": "Media",
@@ -21,11 +50,39 @@
       "Google Alerts - Villa Paranacito"
     ],
     "num_actualizaciones": 1,
-    "fecha_publicacion": "10 de Diciembre de 2026, 19:15 hs",
-    "fecha_ultima_actualizacion": "10 de Diciembre de 2026, 19:15 hs",
-    "fecha_inicio_iso": "2026-12-10T19:15:41.080753",
-    "fecha_ultima_actualizacion_iso": "2026-12-10T19:15:41.080753",
-    "resumen_whatsapp": "🤝 Villa Paranacito y UNICEF afianzan el trabajo conjunto por los derechos de la niñez y la adolescencia en el Delta 📊👶"
+    "fecha_publicacion": "11 de Diciembre de 2026, 10:00 hs",
+    "fecha_ultima_actualizacion": "11 de Diciembre de 2026, 10:00 hs",
+    "fecha_inicio_iso": "2026-12-11T10:00:39.050692",
+    "fecha_ultima_actualizacion_iso": "2026-12-11T10:00:39.050692",
+    "resumen_whatsapp": "⚠️ Reclaman mayores controles ambientales a emprendimientos en la zona de Villa Paranacito y el Delta sur. 🌿💧"
+  },
+  {
+    "acontecimiento_id": "2026-12-11-villa-paranacito-avanza-politicas-infancia-unicef",
+    "slug": "villa-paranacito-avanza-politicas-infancia-unicef",
+    "titulo": "Villa Paranacito avanza en el fortalecimiento de políticas de infancia junto a UNICEF",
+    "copete": "El municipio de Villa Paranacito y las Islas del Ibicuy participan activamente en programas orientados a garantizar los derechos de niños, niñas y adolescentes en articulación con organismos internacionales.",
+    "categoria": "Salud y Educación",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "UNICEF",
+      "Infancia",
+      "Políticas Públicas"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "11 de Diciembre de 2026, 09:59 hs",
+    "fecha_ultima_actualizacion": "11 de Diciembre de 2026, 09:59 hs",
+    "fecha_inicio_iso": "2026-12-11T09:59:41.054063",
+    "fecha_ultima_actualizacion_iso": "2026-12-11T09:59:41.054063",
+    "resumen_whatsapp": "🤝 Villa Paranacito refuerza su compromiso con la niñez y la adolescencia a través de programas de desarrollo local. 👶📘"
   },
   {
     "acontecimiento_id": "2026-12-10-villa-paranacito-en-alerta-por-crecida-y-tormentas",
@@ -139,34 +196,6 @@
     "fecha_inicio_iso": "2026-12-08T23:09:44.994644",
     "fecha_ultima_actualizacion_iso": "2026-12-08T23:09:44.994644",
     "resumen_whatsapp": "🌊 Crecida en Villa Paranacito: el río marca 1.84 metros y se mantiene en constante monitoreo preventivo en el Delta. ⚠️"
-  },
-  {
-    "acontecimiento_id": "2026-12-07-denuncian-irregularidades-ambientales-villa-paranacito",
-    "slug": "denuncian-irregularidades-ambientales-villa-paranacito",
-    "titulo": "Denuncian graves irregularidades ambientales en emprendimientos isleños de Villa Paranacito y el Delta",
-    "copete": "Vecinos y productores del departamento Islas del Ibicuy advierten sobre obras ilegales y la falta de controles efectivos en zonas sensibles del humedal.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Delta de Entre Ríos",
-      "Islas del Ibicuy",
-      "Medio Ambiente",
-      "Denuncia"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "7 de Diciembre de 2026, 21:27 hs",
-    "fecha_ultima_actualizacion": "7 de Diciembre de 2026, 21:27 hs",
-    "fecha_inicio_iso": "2026-12-07T21:27:10.587470",
-    "fecha_ultima_actualizacion_iso": "2026-12-07T21:27:10.587470",
-    "resumen_whatsapp": "🚨 Alerta en Villa Paranacito: exigen controles urgentes y frenar emprendimientos ilegales en los humedales del Delta. 🌿💧"
   },
   {
     "acontecimiento_id": "2026-12-07-villa-paranacito-pesca-deportiva-temporada-verano-weekend",
