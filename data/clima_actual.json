@@ -1,48 +1,48 @@
 {
-  "ultima_actualizacion": "11/12/2026 10:02",
-  "timestamp_iso": "2026-12-11T10:02:26.204363",
+  "ultima_actualizacion": "12/12/2026 05:10",
+  "timestamp_iso": "2026-12-12T05:10:47.246067",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
     "temperatura": 20,
-    "sensacion_termica": 21,
-    "humedad": 83,
-    "viento_velocidad_kmh": 9,
-    "viento_direccion": "E",
+    "sensacion_termica": 20,
+    "humedad": 73,
+    "viento_velocidad_kmh": 12,
+    "viento_direccion": "ENE",
     "presion_hpa": 1010,
     "descripcion": "Nublado",
     "icono": "☁️",
     "pronostico_extendido": [
       {
-        "fecha": "2026-12-11",
-        "temp_max": 27,
-        "temp_min": 18,
-        "prob_lluvia": 29,
-        "descripcion": "Nublado",
-        "icono": "☁️"
-      },
-      {
         "fecha": "2026-12-12",
-        "temp_max": 30,
-        "temp_min": 18,
-        "prob_lluvia": 12,
+        "temp_max": 31,
+        "temp_min": 20,
+        "prob_lluvia": 18,
         "descripcion": "Nublado",
         "icono": "☁️"
       },
       {
         "fecha": "2026-12-13",
-        "temp_max": 29,
-        "temp_min": 20,
-        "prob_lluvia": 22,
-        "descripcion": "Tormenta eléctrica",
-        "icono": "⚡"
+        "temp_max": 31,
+        "temp_min": 21,
+        "prob_lluvia": 31,
+        "descripcion": "Llovizna leve",
+        "icono": "🌦️"
       },
       {
         "fecha": "2026-12-14",
         "temp_max": 29,
-        "temp_min": 19,
-        "prob_lluvia": 41,
+        "temp_min": 20,
+        "prob_lluvia": 67,
         "descripcion": "Tormenta eléctrica",
         "icono": "⚡"
+      },
+      {
+        "fecha": "2026-12-15",
+        "temp_max": 28,
+        "temp_min": 17,
+        "prob_lluvia": 20,
+        "descripcion": "Mayormente despejado",
+        "icono": "🌤️"
       }
     ]
   },
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-11 10:02"
+    "actualizado": "2026-12-12 05:10"
   }
 }

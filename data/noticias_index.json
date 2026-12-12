@@ -1,5 +1,70 @@
 [
   {
+    "acontecimiento_id": "2026-12-12-firma-contrato-finalizar-viviendas-villa-paranacito",
+    "slug": "firma-contrato-finalizar-viviendas-villa-paranacito",
+    "titulo": "Firma de contrato destraba la finalización de 50 viviendas largamente esperadas en Villa Paranacito",
+    "copete": "La Municipalidad de Islas del Ibicuy confirmó la reactivación de las obras habitacionales para garantizar el acceso a la casa propia a familias de la comunidad.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Viviendas",
+      "Obras Públicas",
+      "Municipalidad"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "12 de Diciembre de 2026, 05:11 hs",
+    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 05:11 hs",
+    "fecha_inicio_iso": "2026-12-12T05:11:46.725376",
+    "fecha_ultima_actualizacion_iso": "2026-12-12T05:11:46.725376",
+    "resumen_whatsapp": "🏠 ¡Buenas noticias para Villa Paranacito! Se firmó el contrato para finalizar 50 viviendas sociales en la localidad."
+  },
+  {
+    "acontecimiento_id": "2026-12-12-firma-contrato-50-viviendas-villa-paranacito",
+    "slug": "firma-contrato-50-viviendas-villa-paranacito",
+    "titulo": "Avanza el plan habitacional: firmaron el contrato para finalizar 50 viviendas en Villa Paranacito",
+    "copete": "El Instituto Autárquico de Planeamiento y Vivienda (Iapv) concretó la rúbrica para reactivar y culminar las obras de medio centenar de soluciones habitacionales tan esperadas por las familias del departamento Islas del Ibicuy.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "IAPV",
+      "Viviendas",
+      "Islas del Ibicuy",
+      "Obras Públicas"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google News (Informe Digital)"
+    ],
+    "num_actualizaciones": 5,
+    "fecha_publicacion": "12 de Diciembre de 2026, 05:11 hs",
+    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 05:11 hs",
+    "fecha_inicio_iso": "2026-12-12T05:11:26.583414",
+    "fecha_ultima_actualizacion_iso": "2026-12-12T05:11:44.071605",
+    "resumen_whatsapp": "🏡 ¡Buenas noticias para Villa Paranacito! Firmaron el contrato para finalizar 50 viviendas del Iapv en el departamento Islas del Ibicuy. 🏗️"
+  },
+  {
     "acontecimiento_id": "2026-12-10-villa-paranacito-unicef-fortalecen-derechos-ninez",
     "slug": "villa-paranacito-unicef-fortalecen-derechos-ninez",
     "titulo": "Villa Paranacito y UNICEF fortalecen las políticas públicas para garantizar los derechos de la niñez y la adolescencia",
@@ -19,14 +84,99 @@
     "tiempo_lectura": "2 min",
     "fuentes_consultadas": [
       "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
       "Google Alerts - Villa Paranacito"
     ],
-    "num_actualizaciones": 2,
+    "num_actualizaciones": 3,
     "fecha_publicacion": "10 de Diciembre de 2026, 19:15 hs",
-    "fecha_ultima_actualizacion": "11 de Diciembre de 2026, 10:00 hs",
+    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 05:11 hs",
     "fecha_inicio_iso": "2026-12-10T19:15:41.080753",
-    "fecha_ultima_actualizacion_iso": "2026-12-11T10:00:39.053265",
+    "fecha_ultima_actualizacion_iso": "2026-12-12T05:11:44.069398",
     "resumen_whatsapp": "🤝 Villa Paranacito y UNICEF afianzan el trabajo conjunto por los derechos de la niñez y la adolescencia en el Delta 📊👶"
+  },
+  {
+    "acontecimiento_id": "2026-12-12-tesoreria-municipal-nueva-direccion-villa-paranacito",
+    "slug": "tesoreria-municipal-nueva-direccion-villa-paranacito",
+    "titulo": "Nueva dirección de la Tesorería Municipal en Villa Paranacito para mejorar la atención a los vecinos",
+    "copete": "La Municipalidad de Villa Paranacito informo el traslado de las oficinas de Tesorería a una nueva ubicación, con el objetivo de optimizar los trámites y la gestión administrativa para toda la comunidad del departamento Islas del Ibicuy.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "Municipio",
+      "Tesoreria",
+      "Islas del Ibicuy",
+      "Tramites"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "12 de Diciembre de 2026, 05:11 hs",
+    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 05:11 hs",
+    "fecha_inicio_iso": "2026-12-12T05:11:43.588342",
+    "fecha_ultima_actualizacion_iso": "2026-12-12T05:11:43.588342",
+    "resumen_whatsapp": "🏛️ La Tesorería Municipal de Villa Paranacito ya funciona en su nueva dirección para mejorar la atención a vecinos y contribuyentes. Conocé los detalles. 📍"
+  },
+  {
+    "acontecimiento_id": "2026-12-12-memoria-en-el-delta-vuelos-de-la-muerte",
+    "slug": "memoria-en-el-delta-vuelos-de-la-muerte",
+    "titulo": "Memoria en el Delta: el documental que expone los vuelos de la muerte en Villa Paranacito",
+    "copete": "Una nueva pieza audiovisual reconstruye la trágica historia de los vuelos de la muerte en la zona insular de Villa Paranacito y el Delta entrerriano durante la última dictadura cívico-militar.",
+    "categoria": "Sociedad",
+    "tags": [
+      "Villa Paranacito",
+      "Delta de Entre Ríos",
+      "Memoria Verdad y Justicia",
+      "Islas del Ibicuy",
+      "Derechos Humanos"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "12 de Diciembre de 2026, 05:11 hs",
+    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 05:11 hs",
+    "fecha_inicio_iso": "2026-12-12T05:11:37.062538",
+    "fecha_ultima_actualizacion_iso": "2026-12-12T05:11:37.062538",
+    "resumen_whatsapp": "🎞️ Documental revela detalles sobre los vuelos de la muerte en el Delta y Villa Paranacito. Memoria y justicia en las Islas del Ibicuy."
+  },
+  {
+    "acontecimiento_id": "2026-12-12-villa-paranacito-presentacion-libro-el-lugar-perfecto",
+    "slug": "villa-paranacito-presentacion-libro-el-lugar-perfecto",
+    "titulo": "Villa Paranacito conmemora la memoria histórica con la presentación del libro 'El lugar perfecto'",
+    "copete": "La comunidad de Villa Paranacito y el departamento Islas del Ibicuy se reúnen para reflexionar sobre los oscuros años de la última dictadura cívico-militar a través de la obra del periodista Fabián Magnotta.",
+    "categoria": "Turismo y Cultura",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Memoria",
+      "Dictadura",
+      "Cultura"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "12 de Diciembre de 2026, 05:11 hs",
+    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 05:11 hs",
+    "fecha_inicio_iso": "2026-12-12T05:11:21.265206",
+    "fecha_ultima_actualizacion_iso": "2026-12-12T05:11:21.265206",
+    "resumen_whatsapp": "📚 Memoria en el Delta: Villa Paranacito presenta el libro 'El lugar perfecto' este viernes. ¡Participá!"
   },
   {
     "acontecimiento_id": "2026-12-11-preocupacion-villa-paranacito-controles-ambientales",
