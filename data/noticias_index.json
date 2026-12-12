@@ -1,14 +1,14 @@
 [
   {
-    "acontecimiento_id": "2026-12-12-firma-contrato-finalizar-viviendas-villa-paranacito",
-    "slug": "firma-contrato-finalizar-viviendas-villa-paranacito",
-    "titulo": "Firma de contrato destraba la finalización de 50 viviendas largamente esperadas en Villa Paranacito",
-    "copete": "La Municipalidad de Islas del Ibicuy confirmó la reactivación de las obras habitacionales para garantizar el acceso a la casa propia a familias de la comunidad.",
+    "acontecimiento_id": "2026-12-12-firma-contrato-finalizar-50-viviendas-villa-paranacito",
+    "slug": "firma-contrato-finalizar-50-viviendas-villa-paranacito",
+    "titulo": "Firma de contrato en Villa Paranacito para reactivar y finalizar la construcción de 50 viviendas",
+    "copete": "El Municipio de Villa Paranacito confirmó la rúbrica del acuerdo administrativo que permitirá retomar los trabajos para completar medio centenar de soluciones habitacionales tan esperadas por las familias locales.",
     "categoria": "Obras y Servicios",
     "tags": [
       "Villa Paranacito",
-      "Islas del Ibicuy",
       "Viviendas",
+      "Islas del Ibicuy",
       "Obras Públicas",
       "Municipalidad"
     ],
@@ -21,48 +21,39 @@
       "Google Alerts - Villa Paranacito"
     ],
     "num_actualizaciones": 1,
-    "fecha_publicacion": "12 de Diciembre de 2026, 05:11 hs",
-    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 05:11 hs",
-    "fecha_inicio_iso": "2026-12-12T05:11:46.725376",
-    "fecha_ultima_actualizacion_iso": "2026-12-12T05:11:46.725376",
-    "resumen_whatsapp": "🏠 ¡Buenas noticias para Villa Paranacito! Se firmó el contrato para finalizar 50 viviendas sociales en la localidad."
+    "fecha_publicacion": "12 de Diciembre de 2026, 23:43 hs",
+    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 23:43 hs",
+    "fecha_inicio_iso": "2026-12-12T23:43:39.152487",
+    "fecha_ultima_actualizacion_iso": "2026-12-12T23:43:39.152487",
+    "resumen_whatsapp": "🏡 ¡Buenas noticias para el Delta! Se firmó el contrato para finalizar 50 viviendas en Villa Paranacito. Enterate de los detalles en Paranacito Noticias."
   },
   {
-    "acontecimiento_id": "2026-12-12-firma-contrato-50-viviendas-villa-paranacito",
-    "slug": "firma-contrato-50-viviendas-villa-paranacito",
-    "titulo": "Avanza el plan habitacional: firmaron el contrato para finalizar 50 viviendas en Villa Paranacito",
-    "copete": "El Instituto Autárquico de Planeamiento y Vivienda (Iapv) concretó la rúbrica para reactivar y culminar las obras de medio centenar de soluciones habitacionales tan esperadas por las familias del departamento Islas del Ibicuy.",
+    "acontecimiento_id": "2026-12-12-iapv-reactiva-50-viviendas-villa-paranacito",
+    "slug": "iapv-reactiva-50-viviendas-villa-paranacito",
+    "titulo": "El IAPV reactiva la obra de 50 viviendas en Villa Paranacito para garantizar techo propio a familias isleñas",
+    "copete": "El Instituto Autárquico de Planeamiento y Vivienda puso en marcha la finalización de un complejo habitacional largamente esperado en nuestra localidad, fortaleciendo el desarrollo urbano y social del departamento Islas del Ibicuy.",
     "categoria": "Obras y Servicios",
     "tags": [
-      "Villa Paranacito",
       "IAPV",
+      "Villa Paranacito",
       "Viviendas",
       "Islas del Ibicuy",
       "Obras Públicas"
     ],
-    "estado": "En desarrollo",
+    "estado": "Publicado",
     "es_alerta": false,
     "nivel_confiabilidad": "Media",
     "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
     "tiempo_lectura": "2 min",
     "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google News (Informe Digital)"
+      "Google Alerts - Villa Paranacito"
     ],
-    "num_actualizaciones": 5,
-    "fecha_publicacion": "12 de Diciembre de 2026, 05:11 hs",
-    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 05:11 hs",
-    "fecha_inicio_iso": "2026-12-12T05:11:26.583414",
-    "fecha_ultima_actualizacion_iso": "2026-12-12T05:11:44.071605",
-    "resumen_whatsapp": "🏡 ¡Buenas noticias para Villa Paranacito! Firmaron el contrato para finalizar 50 viviendas del Iapv en el departamento Islas del Ibicuy. 🏗️"
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "12 de Diciembre de 2026, 23:43 hs",
+    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 23:43 hs",
+    "fecha_inicio_iso": "2026-12-12T23:43:33.723794",
+    "fecha_ultima_actualizacion_iso": "2026-12-12T23:43:33.723794",
+    "resumen_whatsapp": "🏡 ¡Buenas noticias para el Delta! El IAPV reactivó la obra de 50 viviendas en Villa Paranacito para cumplir el sueño de la casa propia. 🛠️"
   },
   {
     "acontecimiento_id": "2026-12-10-villa-paranacito-unicef-fortalecen-derechos-ninez",
