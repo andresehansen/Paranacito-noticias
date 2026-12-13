@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-13-pronostico-extendido-clima-villa-paranacito",
+    "slug": "pronostico-extendido-clima-villa-paranacito",
+    "titulo": "Pronóstico extendido en Villa Paranacito: cómo afectará el clima las actividades en el Delta y la navegación",
+    "copete": "Se esperan jornadas de variabilidad climática en Villa Paranacito y la región insular, con especial atención en el comportamiento del río y los arroyos para los pobladores y productores locales.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "clima",
+      "Villa Paranacito",
+      "Delta",
+      "pronostico",
+      "navegacion"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google News (SpaceRef)"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "13 de Diciembre de 2026, 11:50 hs",
+    "fecha_ultima_actualizacion": "13 de Diciembre de 2026, 11:50 hs",
+    "fecha_inicio_iso": "2026-12-13T11:50:34.516539",
+    "fecha_ultima_actualizacion_iso": "2026-12-13T11:50:34.516539",
+    "resumen_whatsapp": "🌤️ Clima en Villa Paranacito: mirá el pronóstico por horas y su impacto en el Delta. ¡Informate acá!"
+  },
+  {
     "acontecimiento_id": "2026-12-12-firma-contrato-finalizar-50-viviendas-villa-paranacito",
     "slug": "firma-contrato-finalizar-50-viviendas-villa-paranacito",
     "titulo": "Firma de contrato en Villa Paranacito para reactivar y finalizar la construcción de 50 viviendas",

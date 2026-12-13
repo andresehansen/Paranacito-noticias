@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-13-pronostico-extendido-clima-villa-paranacito",
+  "titulo": "Pronóstico extendido en Villa Paranacito: cómo afectará el clima las actividades en el Delta y la navegación",
+  "copete": "Se esperan jornadas de variabilidad climática en Villa Paranacito y la región insular, con especial atención en el comportamiento del río y los arroyos para los pobladores y productores locales.",
+  "cuerpo": [
+    "Las condiciones meteorológicas en Villa Paranacito y el departamento Islas del Ibicuy continúan siendo un factor determinante para la dinámica diaria de la comunidad isleña. De acuerdo con los últimos reportes especializados, el seguimiento hora por hora del clima cobra vital importancia para planificar el traslado fluvial, las tareas productivas vinculadas a la forestación y la apicultura, y el normal funcionamiento de las instituciones educativas de la zona.",
+    "El monitoreo constante de los vientos y las precipitaciones permite a los vecinos y productores anticiparse a posibles crecidas o bajantes repentinas en los cursos de agua que conectan los arroyos del Delta entrerriano. Desde los organismos locales recuerdan la importancia de mantenerse informados a través de canales oficiales ante cualquier alerta de inestabilidad que pueda afectar la navegación comercial y de pasajeros.",
+    "Para los habitantes del ejido urbano y las islas, el estado del tiempo condiciona directamente servicios esenciales como el transporte lanchero y el estado de los caminos de tierra en zonas rurales y de producción ganadera. Un pronóstico preciso es la herramienta principal para que los isleños resguarden sus bienes, planifiquen sus viajes hacia la cabecera departamental y aseguren el abastecimiento en los almacenes de ramos generales.",
+    "Se recomienda a toda la comunidad de Villa Paranacito consultar regularmente las actualizaciones del pronóstico por horas y seguir las indicaciones de Prefectura Naval Argentina en cuanto a las condiciones de visibilidad y navegabilidad en los ríos Paranacito, Uruguay y canales de la región."
+  ],
+  "resumen": "Conocé el pronóstico por horas en Villa Paranacito y su impacto en la navegación y las actividades productivas del Delta. El seguimiento del clima es clave para la planificación diaria de los vecinos isleños.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "clima",
+    "Villa Paranacito",
+    "Delta",
+    "pronostico",
+    "navegacion"
+  ],
+  "slug": "pronostico-extendido-clima-villa-paranacito",
+  "resumen_whatsapp": "🌤️ Clima en Villa Paranacito: mirá el pronóstico por horas y su impacto en el Delta. ¡Informate acá!",
+  "imagen": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google News (SpaceRef)",
+  "fuente_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qYndxRWpaRXl4WktTdkMzNmMtb05BYWRqNlFZbDFXSDY5T2pwLUMzckJsX1JzbU9WajhITkt0MmNqRHNidll5eUZIRTQ3d3RweEp2eWxSN01pNEl0bWRwTmdLdEIwSTJDVm80?oc=5",
+  "url_original": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qYndxRWpaRXl4WktTdkMzNmMtb05BYWRqNlFZbDFXSDY5T2pwLUMzckJsX1JzbU9WajhITkt0MmNqRHNidll5eUZIRTQ3d3RweEp2eWxSN01pNEl0bWRwTmdLdEIwSTJDVm80?oc=5",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google News (SpaceRef)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qYndxRWpaRXl4WktTdkMzNmMtb05BYWRqNlFZbDFXSDY5T2pwLUMzckJsX1JzbU9WajhITkt0MmNqRHNidll5eUZIRTQ3d3RweEp2eWxSN01pNEl0bWRwTmdLdEIwSTJDVm80?oc=5",
+      "fecha_consulta": "2026-12-13T11:50:34.516539"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "11:50",
+      "fecha": "2026-12-13",
+      "fuente": "Google News (SpaceRef)",
+      "dato": "Conocé el pronóstico por horas en Villa Paranacito y su impacto en la navegación y las actividades productivas del Delta. El seguimiento del clima es clave para la planificación diaria de los vecinos ",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "987d42e189df902a436f2218f1ee49dcdb049e40c01dc72795d95fd6912d5f3c"
+  ],
+  "fecha_iso": "2026-12-13T11:50:34.516539",
+  "fecha_inicio_iso": "2026-12-13T11:50:34.516539",
+  "fecha_ultima_actualizacion_iso": "2026-12-13T11:50:34.516539",
+  "fecha_publicacion": "13 de Diciembre de 2026, 11:50 hs",
+  "fecha_ultima_actualizacion": "13 de Diciembre de 2026, 11:50 hs",
+  "archivo": "2026-12-13-pronostico-extendido-clima-villa-paranacito.json"
+}

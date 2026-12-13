@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=http://diarioriouruguay.com/interes-general/la-nuez-pecan-entrerriana-amplia-sus-mercados-y-fortalece-su-perfil-exportador.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3cTgRDnZiwW2PP6v3my9bT",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=http://diarioriouruguay.com/interes-general/la-nuez-pecan-entrerriana-amplia-sus-mercados-y-fortalece-su-perfil-exportador.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3cTgRDnZiwW2PP6v3my9bT",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Baja",
   "es_alerta": false,
   "requiere_revision": true,
@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=http://diarioriouruguay.com/interes-general/la-nuez-pecan-entrerriana-amplia-sus-mercados-y-fortalece-su-perfil-exportador.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3cTgRDnZiwW2PP6v3my9bT",
       "fecha_consulta": "2026-12-12T23:43:28.561998"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88411196&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1_GgfxYiaT9QwizmpgxXPQ",
+      "fecha_consulta": "2026-12-13T11:50:30.553059"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Villa Paranacito se consolida como un polo clave en la exportación de nuez pecán en Entre Ríos. El crecimiento de la actividad impulsa la economía local, el empleo y la logística regional en el Delta.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "11:50",
+      "fecha": "2026-12-13",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "La nuez pecán de Concordia consolida su perfil exportador con envíos a Europa y Asia",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "77fccfd6bdd02626bd77249ad039442e3d5fe1a5d2616a6cb6d20f01634fa405"
+    "77fccfd6bdd02626bd77249ad039442e3d5fe1a5d2616a6cb6d20f01634fa405",
+    "caf3352d1d4623b36ce11ed58aa64d4e1fcbbcc867f1caf06dda2ae095b4c297"
   ],
   "fecha_iso": "2026-12-12T23:43:28.561998",
   "fecha_inicio_iso": "2026-12-12T23:43:28.561998",
-  "fecha_ultima_actualizacion_iso": "2026-12-12T23:43:28.561998",
+  "fecha_ultima_actualizacion_iso": "2026-12-13T11:50:30.553059",
   "fecha_publicacion": "12 de Diciembre de 2026, 23:43 hs",
-  "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 23:43 hs",
+  "fecha_ultima_actualizacion": "13 de Diciembre de 2026, 11:50 hs",
   "archivo": "2026-12-12-villa-paranacito-impulsa-exportacion-nuez-pecan.json"
 }
