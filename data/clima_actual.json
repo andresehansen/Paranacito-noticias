@@ -1,46 +1,46 @@
 {
-  "ultima_actualizacion": "13/12/2026 12:45",
-  "timestamp_iso": "2026-12-13T12:45:10.855794",
+  "ultima_actualizacion": "14/12/2026 03:19",
+  "timestamp_iso": "2026-12-14T03:19:30.980095",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 24,
-    "sensacion_termica": 27,
-    "humedad": 80,
-    "viento_velocidad_kmh": 10,
-    "viento_direccion": "NE",
-    "presion_hpa": 1007,
-    "descripcion": "Llovizna leve",
-    "icono": "🌦️",
+    "temperatura": 20,
+    "sensacion_termica": 24,
+    "humedad": 100,
+    "viento_velocidad_kmh": 3,
+    "viento_direccion": "NNE",
+    "presion_hpa": 1005,
+    "descripcion": "Niebla en el Delta",
+    "icono": "🌫️",
     "pronostico_extendido": [
       {
-        "fecha": "2026-12-13",
-        "temp_max": 28,
+        "fecha": "2026-12-14",
+        "temp_max": 29,
         "temp_min": 20,
         "prob_lluvia": 71,
-        "descripcion": "Tormenta eléctrica",
-        "icono": "⚡"
-      },
-      {
-        "fecha": "2026-12-14",
-        "temp_max": 30,
-        "temp_min": 20,
-        "prob_lluvia": 45,
-        "descripcion": "Llovizna moderada",
-        "icono": "🌧️"
+        "descripcion": "Llovizna leve",
+        "icono": "🌦️"
       },
       {
         "fecha": "2026-12-15",
         "temp_max": 28,
-        "temp_min": 15,
+        "temp_min": 17,
         "prob_lluvia": 4,
-        "descripcion": "Mayormente despejado",
-        "icono": "🌤️"
+        "descripcion": "Nublado",
+        "icono": "☁️"
       },
       {
         "fecha": "2026-12-16",
         "temp_max": 30,
-        "temp_min": 16,
+        "temp_min": 17,
         "prob_lluvia": 0,
+        "descripcion": "Nublado",
+        "icono": "☁️"
+      },
+      {
+        "fecha": "2026-12-17",
+        "temp_max": 32,
+        "temp_min": 19,
+        "prob_lluvia": 13,
         "descripcion": "Nublado",
         "icono": "☁️"
       }
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-13 12:45"
+    "actualizado": "2026-12-14 03:19"
   }
 }

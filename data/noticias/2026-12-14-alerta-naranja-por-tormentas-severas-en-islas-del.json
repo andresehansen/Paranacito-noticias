@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-14-alerta-naranja-por-tormentas-severas-en-islas-del",
+  "titulo": "Alerta meteorológica naranja por tormentas severas en la región e Islas del Ibicuy",
+  "copete": "Defensa Civil y los servicios de emergencia en Villa Paranacito y el sur entrerriano se encuentran en estado de prevención ante el pronóstico de tormentas fuertes.",
+  "cuerpo": [
+    "El Servicio Meteorológico Nacional ha emitido una alerta de nivel naranja por tormentas severas que afectan a la región del sur de Entre Ríos, incluyendo al departamento Islas del Ibicuy y sus zonas de influencia fluvial. Las condiciones meteorológicas comenzaron a desmejorar durante la jornada, anticipando la llegada de precipitaciones intensas, ráfagas de viento potencialmente dañinas y fuerte actividad eléctrica que impactarán tanto en zonas urbanas como en el área insular del Delta.",
+    "Ante este escenario, las autoridades locales y los organismos de emergencia de Villa Paranacito recomiendan a la comunidad extremar las medidas de precaución, especialmente en lo que respecta a la navegación en los ríos y arroyos de la zona, así como asegurar objetos que puedan ser desplazados por el viento en los hogares y muelles.",
+    "Estas condiciones climáticas adversas representan un desafío habitual pero complejo para la vida cotidiana de los isleños, afectando temporalmente el transporte fluvial, la visibilidad en los cursos de agua y el suministro de energía eléctrica en zonas rurales y alejadas del casco urbano.",
+    "Se aconseja a los vecinos permanecer en construcciones cerradas y seguras, evitar transitar por caminos rurales anegados y mantenerse informados a través de los canales oficiales del municipio y los servicios locales de Defensa Civil ante cualquier eventualidad o necesidad de asistencia."
+  ],
+  "resumen": "El sur entrerriano y el Delta se encuentran bajo alerta naranja por tormentas severas. Autoridades recomiendan precaución en la navegación y asegurar viviendas.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Alerta Meteorológica",
+    "Tormentas",
+    "Defensa Civil"
+  ],
+  "slug": "alerta-naranja-por-tormentas-severas-en-islas-del",
+  "resumen_whatsapp": "⚠️ Alerta naranja por tormentas severas en Villa Paranacito e Islas del Ibicuy. Extremá cuidados y evitá navegar. ⛈️",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/13/123745-activan-una-alerta-naranja-por-tormentas-severas-en-gualeguaychu&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw02LiegXDHjdQ4Df-IBY1-i",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/13/123745-activan-una-alerta-naranja-por-tormentas-severas-en-gualeguaychu&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw02LiegXDHjdQ4Df-IBY1-i",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/13/123745-activan-una-alerta-naranja-por-tormentas-severas-en-gualeguaychu&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw02LiegXDHjdQ4Df-IBY1-i",
+      "fecha_consulta": "2026-12-14T03:20:14.718793"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "03:20",
+      "fecha": "2026-12-14",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El sur entrerriano y el Delta se encuentran bajo alerta naranja por tormentas severas. Autoridades recomiendan precaución en la navegación y asegurar viviendas.",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "72eb20f804cd4eb68b240791a0c41d3e8dca314e58aec7d140f82c9db0a4f641"
+  ],
+  "fecha_iso": "2026-12-14T03:20:14.718793",
+  "fecha_inicio_iso": "2026-12-14T03:20:14.718793",
+  "fecha_ultima_actualizacion_iso": "2026-12-14T03:20:14.718793",
+  "fecha_publicacion": "14 de Diciembre de 2026, 03:20 hs",
+  "fecha_ultima_actualizacion": "14 de Diciembre de 2026, 03:20 hs",
+  "archivo": "2026-12-14-alerta-naranja-por-tormentas-severas-en-islas-del.json"
+}

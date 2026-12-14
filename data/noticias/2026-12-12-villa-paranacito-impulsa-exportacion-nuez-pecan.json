@@ -38,6 +38,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88411196&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1_GgfxYiaT9QwizmpgxXPQ",
       "fecha_consulta": "2026-12-13T11:50:30.553059"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://7paginas.com.ar/la-nuez-pecan-de-concordia-llego-a-lituania-grecia-y-china-con-nuevas-exportaciones/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3_BmMN90NlSaCWlMv3uGT3",
+      "fecha_consulta": "2026-12-14T03:20:23.362414"
     }
   ],
   "cronologia_actualizaciones": [
@@ -54,16 +59,24 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "La nuez pecán de Concordia consolida su perfil exportador con envíos a Europa y Asia",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "03:20",
+      "fecha": "2026-12-14",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "La nuez pecán de Concordia llegó a Lituania, Grecia y China con nuevas exportaciones",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "77fccfd6bdd02626bd77249ad039442e3d5fe1a5d2616a6cb6d20f01634fa405",
-    "caf3352d1d4623b36ce11ed58aa64d4e1fcbbcc867f1caf06dda2ae095b4c297"
+    "caf3352d1d4623b36ce11ed58aa64d4e1fcbbcc867f1caf06dda2ae095b4c297",
+    "8b73c3f0be922e19d426a8ea3ba7c7f0c7bdb30e53c35f1792b044819953f9c0"
   ],
   "fecha_iso": "2026-12-12T23:43:28.561998",
   "fecha_inicio_iso": "2026-12-12T23:43:28.561998",
-  "fecha_ultima_actualizacion_iso": "2026-12-13T11:50:30.553059",
+  "fecha_ultima_actualizacion_iso": "2026-12-14T03:20:23.362414",
   "fecha_publicacion": "12 de Diciembre de 2026, 23:43 hs",
-  "fecha_ultima_actualizacion": "13 de Diciembre de 2026, 11:50 hs",
+  "fecha_ultima_actualizacion": "14 de Diciembre de 2026, 03:20 hs",
   "archivo": "2026-12-12-villa-paranacito-impulsa-exportacion-nuez-pecan.json"
 }
