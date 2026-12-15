@@ -1,47 +1,47 @@
 {
-  "ultima_actualizacion": "15/12/2026 04:46",
-  "timestamp_iso": "2026-12-15T04:46:03.972495",
+  "ultima_actualizacion": "15/12/2026 18:28",
+  "timestamp_iso": "2026-12-15T18:28:02.867261",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 18,
-    "sensacion_termica": 18,
-    "humedad": 81,
-    "viento_velocidad_kmh": 10,
+    "temperatura": 26,
+    "sensacion_termica": 24,
+    "humedad": 45,
+    "viento_velocidad_kmh": 19,
     "viento_direccion": "SO",
-    "presion_hpa": 1008,
-    "descripcion": "Cielo despejado",
-    "icono": "☀️",
+    "presion_hpa": 1010,
+    "descripcion": "Nublado",
+    "icono": "☁️",
     "pronostico_extendido": [
       {
         "fecha": "2026-12-15",
-        "temp_max": 27,
-        "temp_min": 16,
-        "prob_lluvia": 2,
-        "descripcion": "Nublado",
-        "icono": "☁️"
-      },
-      {
-        "fecha": "2026-12-16",
-        "temp_max": 30,
+        "temp_max": 26,
         "temp_min": 15,
         "prob_lluvia": 0,
         "descripcion": "Nublado",
         "icono": "☁️"
       },
       {
+        "fecha": "2026-12-16",
+        "temp_max": 30,
+        "temp_min": 14,
+        "prob_lluvia": 0,
+        "descripcion": "Nublado",
+        "icono": "☁️"
+      },
+      {
         "fecha": "2026-12-17",
-        "temp_max": 32,
-        "temp_min": 18,
-        "prob_lluvia": 6,
+        "temp_max": 33,
+        "temp_min": 19,
+        "prob_lluvia": 17,
         "descripcion": "Nublado",
         "icono": "☁️"
       },
       {
         "fecha": "2026-12-18",
-        "temp_max": 30,
-        "temp_min": 22,
-        "prob_lluvia": 65,
-        "descripcion": "Llovizna moderada",
+        "temp_max": 29,
+        "temp_min": 19,
+        "prob_lluvia": 66,
+        "descripcion": "Chaparrones moderados",
         "icono": "🌧️"
       }
     ]
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-15 04:46"
+    "actualizado": "2026-12-15 18:28"
   }
 }
