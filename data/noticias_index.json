@@ -1,44 +1,45 @@
 [
   {
-    "acontecimiento_id": "2026-12-16-firma-contrato-finalizar-50-viviendas-villa-paranacito",
-    "slug": "firma-contrato-finalizar-50-viviendas-villa-paranacito",
-    "titulo": "Se firmó el contrato para finalizar la construcción de 50 viviendas en Villa Paranacito",
-    "copete": "El Instituto Autárquico de Planeamiento y Vivienda (IAPV) rubricó el acuerdo para reactivar las obras habitacionales largamente esperadas por los vecinos del departamento Islas del Ibicuy.",
-    "categoria": "Obras y Servicios",
+    "acontecimiento_id": "2026-12-15-prefectura-villa-paranacito-operativo-mk8-fabrica-clandestina",
+    "slug": "prefectura-villa-paranacito-operativo-mk8-fabrica-clandestina",
+    "titulo": "Prefectura Villa Paranacito participó en el operativo 'MK8' que desbarató fábrica clandestina de tecnología de espionaje",
+    "copete": "En un despliegue coordinado por la Fiscalía Federal de Gualeguaychú, la delegación local de la Prefectura Naval Argentina intervino en los allanamientos que permitieron secuestrar inhibidores de señal, tecnología de escaneo y maquinaria vial en el marco de una causa por producción clandestina.",
+    "categoria": "Sociedad",
     "tags": [
-      "Villa Paranacito",
-      "IAPV",
-      "Viviendas",
-      "Islas del Ibicuy",
-      "Obras Públicas"
+      "Prefectura Villa Paranacito",
+      "Operativo MK8",
+      "Fiscalia Federal",
+      "Seguridad",
+      "Islas del Ibicuy"
     ],
-    "estado": "Publicado",
+    "estado": "En desarrollo",
     "es_alerta": false,
     "nivel_confiabilidad": "Media",
     "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
     "tiempo_lectura": "2 min",
     "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
       "Google Alerts - Villa Paranacito"
     ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "16 de Diciembre de 2026, 03:36 hs",
-    "fecha_ultima_actualizacion": "16 de Diciembre de 2026, 03:36 hs",
-    "fecha_inicio_iso": "2026-12-16T03:36:13.259689",
-    "fecha_ultima_actualizacion_iso": "2026-12-16T03:36:13.259689",
-    "resumen_whatsapp": "🏠 ¡Buenas noticias para el Delta! Se firmó el contrato para finalizar 50 viviendas en Villa Paranacito a través del IAPV. #VillaParanacito #Obras"
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "15 de Diciembre de 2026, 04:46 hs",
+    "fecha_ultima_actualizacion": "16 de Diciembre de 2026, 22:58 hs",
+    "fecha_inicio_iso": "2026-12-15T04:46:59.158968",
+    "fecha_ultima_actualizacion_iso": "2026-12-16T22:58:17.830208",
+    "resumen_whatsapp": "🚨 Operación MK8: Prefectura Villa Paranacito participó en el secuestro de inhibidores y tecnología de espionaje. 🚤🔍"
   },
   {
-    "acontecimiento_id": "2026-12-16-gestionan-terminacion-viviendas-pendientes-villa-paranacito",
-    "slug": "gestionan-terminacion-viviendas-pendientes-villa-paranacito",
-    "titulo": "Avanzan gestiones para destrabar y finalizar la construcción de viviendas pendientes en Villa Paranacito",
-    "copete": "Tras registrarse obras paralizadas en la región, autoridades provinciales y locales evalúan los pasos a seguir para retomar la construcción de unidades habitacionales clave para las familias isleñas.",
+    "acontecimiento_id": "2026-12-16-firma-contrato-finalizar-50-viviendas-villa-paranacito",
+    "slug": "firma-contrato-finalizar-50-viviendas-villa-paranacito",
+    "titulo": "Firma de contrato en Villa Paranacito para reactivar y finalizar 50 viviendas paralizadas",
+    "copete": "El municipio de Villa Paranacito y las autoridades provinciales rubricaron el acuerdo definitivo para destrabar las obras habitacionales tan esperadas por decenas de familias isleñas.",
     "categoria": "Obras y Servicios",
     "tags": [
       "Villa Paranacito",
-      "Viviendas",
       "Islas del Ibicuy",
-      "Obra Pública",
-      "Municipio"
+      "Viviendas",
+      "Obras Públicas",
+      "Entre Ríos"
     ],
     "estado": "Publicado",
     "es_alerta": false,
@@ -49,11 +50,11 @@
       "Google Alerts - Villa Paranacito"
     ],
     "num_actualizaciones": 1,
-    "fecha_publicacion": "16 de Diciembre de 2026, 03:36 hs",
-    "fecha_ultima_actualizacion": "16 de Diciembre de 2026, 03:36 hs",
-    "fecha_inicio_iso": "2026-12-16T03:36:06.227397",
-    "fecha_ultima_actualizacion_iso": "2026-12-16T03:36:06.227397",
-    "resumen_whatsapp": "🏡 Gestionan la reactivación y terminación de viviendas pendientes en Villa Paranacito. Enterate de los detalles."
+    "fecha_publicacion": "16 de Diciembre de 2026, 22:58 hs",
+    "fecha_ultima_actualizacion": "16 de Diciembre de 2026, 22:58 hs",
+    "fecha_inicio_iso": "2026-12-16T22:58:17.825970",
+    "fecha_ultima_actualizacion_iso": "2026-12-16T22:58:17.825970",
+    "resumen_whatsapp": "🏡 ¡Buenas noticias para el Delta! Se firmó el contrato para finalizar 50 viviendas en Villa Paranacito. Enterate de los detalles acá."
   },
   {
     "acontecimiento_id": "2026-12-15-licitan-terminacion-viviendas-villa-paranacito",
@@ -165,34 +166,6 @@
     "fecha_inicio_iso": "2026-12-15T04:47:01.876257",
     "fecha_ultima_actualizacion_iso": "2026-12-15T04:47:01.876257",
     "resumen_whatsapp": "🚨 Megaoperativo en Villa Paranacito: 33 allanamientos por contrabando fluvial en el Delta. 🚤📦"
-  },
-  {
-    "acontecimiento_id": "2026-12-15-prefectura-villa-paranacito-operativo-mk8-fabrica-clandestina",
-    "slug": "prefectura-villa-paranacito-operativo-mk8-fabrica-clandestina",
-    "titulo": "Prefectura Villa Paranacito participó en el operativo 'MK8' que desbarató fábrica clandestina de tecnología de espionaje",
-    "copete": "En un despliegue coordinado por la Fiscalía Federal de Gualeguaychú, la delegación local de la Prefectura Naval Argentina intervino en los allanamientos que permitieron secuestrar inhibidores de señal, tecnología de escaneo y maquinaria vial en el marco de una causa por producción clandestina.",
-    "categoria": "Sociedad",
-    "tags": [
-      "Prefectura Villa Paranacito",
-      "Operativo MK8",
-      "Fiscalia Federal",
-      "Seguridad",
-      "Islas del Ibicuy"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "15 de Diciembre de 2026, 04:46 hs",
-    "fecha_ultima_actualizacion": "15 de Diciembre de 2026, 04:46 hs",
-    "fecha_inicio_iso": "2026-12-15T04:46:59.158968",
-    "fecha_ultima_actualizacion_iso": "2026-12-15T04:46:59.158968",
-    "resumen_whatsapp": "🚨 Operación MK8: Prefectura Villa Paranacito participó en el secuestro de inhibidores y tecnología de espionaje. 🚤🔍"
   },
   {
     "acontecimiento_id": "2026-12-15-sobreseen-a-leonardo-schonfeld-candidato-a-fiscal-de",

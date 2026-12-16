@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/14/123775-operacion-mk8-secuestraron-inhibidores-de-celulares-un-scanner-y-hasta-maquinaria-vial&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3bSKMW5v4pz6qtLavIyKgO",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/14/123775-operacion-mk8-secuestraron-inhibidores-de-celulares-un-scanner-y-hasta-maquinaria-vial&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3bSKMW5v4pz6qtLavIyKgO",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Media",
   "es_alerta": false,
   "requiere_revision": false,
@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/14/123775-operacion-mk8-secuestraron-inhibidores-de-celulares-un-scanner-y-hasta-maquinaria-vial&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3bSKMW5v4pz6qtLavIyKgO",
       "fecha_consulta": "2026-12-15T04:46:59.158968"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://flipr.com.ar/nacionales/streaming/neuramedia/por-que-los-mercados-necesitan-ampliar-sus-horarios-de-operacion-%25F0%259F%2593%2588/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1VuwguSZxadIra3fCWJYn2",
+      "fecha_consulta": "2026-12-16T22:58:17.830208"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "La Prefectura de Villa Paranacito participó junto a la Fiscalía Federal de Gualeguaychú en la 'Operación MK8'. El operativo desbarató una fábrica clandestina en San Luis y secuestró inhibidores de cel",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:58",
+      "fecha": "2026-12-16",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Por qué los mercados necesitan ampliar sus horarios de operación - Flipr.news",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "d76fd32bd83df2df8523ab7c772a6a5c44a9a7f31ba3434499f9c12615811900"
+    "d76fd32bd83df2df8523ab7c772a6a5c44a9a7f31ba3434499f9c12615811900",
+    "33f46d32e715ede695190a95211f14adb7dc34bdeebadad176c3c2111a0bbf3b"
   ],
   "fecha_iso": "2026-12-15T04:46:59.158968",
   "fecha_inicio_iso": "2026-12-15T04:46:59.158968",
-  "fecha_ultima_actualizacion_iso": "2026-12-15T04:46:59.158968",
+  "fecha_ultima_actualizacion_iso": "2026-12-16T22:58:17.830208",
   "fecha_publicacion": "15 de Diciembre de 2026, 04:46 hs",
-  "fecha_ultima_actualizacion": "15 de Diciembre de 2026, 04:46 hs",
+  "fecha_ultima_actualizacion": "16 de Diciembre de 2026, 22:58 hs",
   "archivo": "2026-12-15-prefectura-villa-paranacito-operativo-mk8-fabrica-clandestina.json"
 }
