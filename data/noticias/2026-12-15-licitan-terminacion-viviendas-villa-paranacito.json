@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/81936&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2qvzY2B3UgATBy7zelzFTw",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/81936&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2qvzY2B3UgATBy7zelzFTw",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Media",
   "es_alerta": false,
   "requiere_revision": false,
@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/81936&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2qvzY2B3UgATBy7zelzFTw",
       "fecha_consulta": "2026-12-15T04:46:49.938041"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://informedigital.com.ar/licitaran-la-terminacion-de-60-viviendas-en-colon/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3GPh3S4B26zJ2z2I8bel6U",
+      "fecha_consulta": "2026-12-16T03:36:00.413352"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El gobierno provincial licitó la terminación de 60 viviendas que incluyen obras en Villa Paranacito. Las unidades cuentan con estar-comedor y cocina integrada, aportando una solución habitacional larg",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "03:36",
+      "fecha": "2026-12-16",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Licitarán la terminación de 60 viviendas en Colón - Informe Digital",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "5eb87db9f70128abfaf6b2df21565daa5533f43e7a004d9087d6d5926bf8f591"
+    "5eb87db9f70128abfaf6b2df21565daa5533f43e7a004d9087d6d5926bf8f591",
+    "4c0fbcb0dd147d2ed07ecc1d88a36e149d8be149bd316e81e2bd654d496e590e"
   ],
   "fecha_iso": "2026-12-15T04:46:49.938041",
   "fecha_inicio_iso": "2026-12-15T04:46:49.938041",
-  "fecha_ultima_actualizacion_iso": "2026-12-15T04:46:49.938041",
+  "fecha_ultima_actualizacion_iso": "2026-12-16T03:36:00.413352",
   "fecha_publicacion": "15 de Diciembre de 2026, 04:46 hs",
-  "fecha_ultima_actualizacion": "15 de Diciembre de 2026, 04:46 hs",
+  "fecha_ultima_actualizacion": "16 de Diciembre de 2026, 03:36 hs",
   "archivo": "2026-12-15-licitan-terminacion-viviendas-villa-paranacito.json"
 }

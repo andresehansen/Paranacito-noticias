@@ -1,5 +1,90 @@
 [
   {
+    "acontecimiento_id": "2026-12-16-firma-contrato-finalizar-50-viviendas-villa-paranacito",
+    "slug": "firma-contrato-finalizar-50-viviendas-villa-paranacito",
+    "titulo": "Se firmó el contrato para finalizar la construcción de 50 viviendas en Villa Paranacito",
+    "copete": "El Instituto Autárquico de Planeamiento y Vivienda (IAPV) rubricó el acuerdo para reactivar las obras habitacionales largamente esperadas por los vecinos del departamento Islas del Ibicuy.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "IAPV",
+      "Viviendas",
+      "Islas del Ibicuy",
+      "Obras Públicas"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "16 de Diciembre de 2026, 03:36 hs",
+    "fecha_ultima_actualizacion": "16 de Diciembre de 2026, 03:36 hs",
+    "fecha_inicio_iso": "2026-12-16T03:36:13.259689",
+    "fecha_ultima_actualizacion_iso": "2026-12-16T03:36:13.259689",
+    "resumen_whatsapp": "🏠 ¡Buenas noticias para el Delta! Se firmó el contrato para finalizar 50 viviendas en Villa Paranacito a través del IAPV. #VillaParanacito #Obras"
+  },
+  {
+    "acontecimiento_id": "2026-12-16-gestionan-terminacion-viviendas-pendientes-villa-paranacito",
+    "slug": "gestionan-terminacion-viviendas-pendientes-villa-paranacito",
+    "titulo": "Avanzan gestiones para destrabar y finalizar la construcción de viviendas pendientes en Villa Paranacito",
+    "copete": "Tras registrarse obras paralizadas en la región, autoridades provinciales y locales evalúan los pasos a seguir para retomar la construcción de unidades habitacionales clave para las familias isleñas.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "Viviendas",
+      "Islas del Ibicuy",
+      "Obra Pública",
+      "Municipio"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "16 de Diciembre de 2026, 03:36 hs",
+    "fecha_ultima_actualizacion": "16 de Diciembre de 2026, 03:36 hs",
+    "fecha_inicio_iso": "2026-12-16T03:36:06.227397",
+    "fecha_ultima_actualizacion_iso": "2026-12-16T03:36:06.227397",
+    "resumen_whatsapp": "🏡 Gestionan la reactivación y terminación de viviendas pendientes en Villa Paranacito. Enterate de los detalles."
+  },
+  {
+    "acontecimiento_id": "2026-12-15-licitan-terminacion-viviendas-villa-paranacito",
+    "slug": "licitan-terminacion-viviendas-villa-paranacito",
+    "titulo": "Avanza el plan habitacional: licitan la terminación de viviendas en Villa Paranacito y otras localidades entrerrianas",
+    "copete": "El gobierno provincial anunció la licitación para finalizar la construcción de 60 unidades habitacionales, una medida clave para dar respuesta al déficit habitacional en Villa Paranacito y la región.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "viviendas",
+      "Islas del Ibicuy",
+      "Gobierno de Entre Ríos",
+      "obra pública"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "15 de Diciembre de 2026, 04:46 hs",
+    "fecha_ultima_actualizacion": "16 de Diciembre de 2026, 03:36 hs",
+    "fecha_inicio_iso": "2026-12-15T04:46:49.938041",
+    "fecha_ultima_actualizacion_iso": "2026-12-16T03:36:00.413352",
+    "resumen_whatsapp": "🏠 ¡Buenas noticias para el sur entrerriano! Licitan la terminación de viviendas en Villa Paranacito para dar respuesta al déficit habitacional."
+  },
+  {
     "acontecimiento_id": "2026-12-15-segui-muller-y-schonhals-por-alternativas-para-acceder",
     "slug": "segui-muller-y-schonhals-por-alternativas-para-acceder",
     "titulo": "Seguí: Müller y Schönhals por alternativas para acceder a la vivienda propia",
@@ -136,34 +221,6 @@
     "fecha_inicio_iso": "2026-12-15T04:46:53.991315",
     "fecha_ultima_actualizacion_iso": "2026-12-15T04:46:53.991315",
     "resumen_whatsapp": "⚖️ Sobreseen a Leonardo Schonfeld, candidato a fiscal para Villa Paranacito, destrabando gestiones clave para la justicia en Islas del Ibicuy."
-  },
-  {
-    "acontecimiento_id": "2026-12-15-licitan-terminacion-viviendas-villa-paranacito",
-    "slug": "licitan-terminacion-viviendas-villa-paranacito",
-    "titulo": "Avanza el plan habitacional: licitan la terminación de viviendas en Villa Paranacito y otras localidades entrerrianas",
-    "copete": "El gobierno provincial anunció la licitación para finalizar la construcción de 60 unidades habitacionales, una medida clave para dar respuesta al déficit habitacional en Villa Paranacito y la región.",
-    "categoria": "Obras y Servicios",
-    "tags": [
-      "Villa Paranacito",
-      "viviendas",
-      "Islas del Ibicuy",
-      "Gobierno de Entre Ríos",
-      "obra pública"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "15 de Diciembre de 2026, 04:46 hs",
-    "fecha_ultima_actualizacion": "15 de Diciembre de 2026, 04:46 hs",
-    "fecha_inicio_iso": "2026-12-15T04:46:49.938041",
-    "fecha_ultima_actualizacion_iso": "2026-12-15T04:46:49.938041",
-    "resumen_whatsapp": "🏠 ¡Buenas noticias para el sur entrerriano! Licitan la terminación de viviendas en Villa Paranacito para dar respuesta al déficit habitacional."
   },
   {
     "acontecimiento_id": "2026-12-15-entrega-de-escrituras-viviendas-villa-paranacito",
@@ -305,34 +362,6 @@
     "resumen_whatsapp": "🏀 Jóvenes deportistas de Villa Paranacito brillan en la escena deportiva provincial y llevan el orgullo isleño a lo más alto. ¡Conocé los detalles!"
   },
   {
-    "acontecimiento_id": "2026-12-14-villa-paranacito-firma-contrato-finalizar-50-viviendas",
-    "slug": "villa-paranacito-firma-contrato-finalizar-50-viviendas",
-    "titulo": "Villa Paranacito avanza en su plan habitacional: se firmó el contrato para finalizar 50 viviendas",
-    "copete": "La Municipalidad de Villa Paranacito confirmó la firma del acuerdo oficial que permitirá destrabar y concluir la construcción de medio centenar de soluciones habitacionales tan esperadas por las familias isleñas.",
-    "categoria": "Obras y Servicios",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Viviendas",
-      "Obras Públicas",
-      "Comunidad"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "14 de Diciembre de 2026, 03:20 hs",
-    "fecha_ultima_actualizacion": "14 de Diciembre de 2026, 03:20 hs",
-    "fecha_inicio_iso": "2026-12-14T03:20:23.359432",
-    "fecha_ultima_actualizacion_iso": "2026-12-14T03:20:23.359432",
-    "resumen_whatsapp": "🏡 ¡Buenas noticias para el Delta! Se firmó el contrato para finalizar 50 viviendas en Villa Paranacito. Enterate de los detalles."
-  },
-  {
     "acontecimiento_id": "2026-12-14-organismos-ddhh-piden-revisar-acta-municipal-villa-paranacito",
     "slug": "organismos-ddhh-piden-revisar-acta-municipal-villa-paranacito",
     "titulo": "Organismos de DD.HH. cuestionan el acta municipal dirigida a Madres de Plaza de Mayo en Villa Paranacito",
@@ -415,34 +444,6 @@
     "fecha_inicio_iso": "2026-12-13T11:50:34.516539",
     "fecha_ultima_actualizacion_iso": "2026-12-13T11:50:34.516539",
     "resumen_whatsapp": "🌤️ Clima en Villa Paranacito: mirá el pronóstico por horas y su impacto en el Delta. ¡Informate acá!"
-  },
-  {
-    "acontecimiento_id": "2026-12-12-iapv-reactiva-50-viviendas-villa-paranacito",
-    "slug": "iapv-reactiva-50-viviendas-villa-paranacito",
-    "titulo": "El IAPV reactiva la obra de 50 viviendas en Villa Paranacito para garantizar techo propio a familias isleñas",
-    "copete": "El Instituto Autárquico de Planeamiento y Vivienda puso en marcha la finalización de un complejo habitacional largamente esperado en nuestra localidad, fortaleciendo el desarrollo urbano y social del departamento Islas del Ibicuy.",
-    "categoria": "Obras y Servicios",
-    "tags": [
-      "IAPV",
-      "Villa Paranacito",
-      "Viviendas",
-      "Islas del Ibicuy",
-      "Obras Públicas"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "12 de Diciembre de 2026, 23:43 hs",
-    "fecha_ultima_actualizacion": "12 de Diciembre de 2026, 23:43 hs",
-    "fecha_inicio_iso": "2026-12-12T23:43:33.723794",
-    "fecha_ultima_actualizacion_iso": "2026-12-12T23:43:33.723794",
-    "resumen_whatsapp": "🏡 ¡Buenas noticias para el Delta! El IAPV reactivó la obra de 50 viviendas en Villa Paranacito para cumplir el sueño de la casa propia. 🛠️"
   },
   {
     "acontecimiento_id": "2026-12-10-villa-paranacito-unicef-fortalecen-derechos-ninez",
@@ -873,34 +874,6 @@
     "fecha_inicio_iso": "2026-11-30T20:51:37.412440",
     "fecha_ultima_actualizacion_iso": "2026-12-04T20:21:43.614546",
     "resumen_whatsapp": "⚠️ Alerta por tormentas en Entre Ríos, pero en Villa Paranacito el río se mantiene estable a 1.60m y sin evacuados. ¡Precaución! 🌊☔"
-  },
-  {
-    "acontecimiento_id": "2026-12-03-villa-paranacito-obras-infraestructura-fondos-escuelas",
-    "slug": "villa-paranacito-obras-infraestructura-fondos-escuelas",
-    "titulo": "Villa Paranacito avanza en gestiones clave por obras de infraestructura y fondos para escuelas en el Delta",
-    "copete": "Autoridades locales y provinciales evalúan el impacto de los nuevos créditos internacionales destinados a mejorar la infraestructura vial y educativa en Villa Paranacito y el departamento Islas del Ibicuy.",
-    "categoria": "Obras y Servicios",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Infraestructura",
-      "Educación",
-      "Delta de Entre Ríos"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "3 de Diciembre de 2026, 17:53 hs",
-    "fecha_ultima_actualizacion": "3 de Diciembre de 2026, 17:53 hs",
-    "fecha_inicio_iso": "2026-12-03T17:53:09.101840",
-    "fecha_ultima_actualizacion_iso": "2026-12-03T17:53:09.101840",
-    "resumen_whatsapp": "🏫 Gestiones clave para mejorar caminos, puentes y escuelas en Villa Paranacito y el Delta. ¡Enterate de los detalles! 📍"
   },
   {
     "acontecimiento_id": "2026-12-02-villa-paranacito-incluida-en-plan-de-saneamiento-rio",
