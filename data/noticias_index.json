@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-17-firma-contrato-finalizar-50-viviendas-villa-paranacito",
+    "slug": "firma-contrato-finalizar-50-viviendas-villa-paranacito",
+    "titulo": "Firma de contrato para finalizar 50 viviendas en Villa Paranacito y reactivar el plan habitacional",
+    "copete": "El gobierno provincial rubricó la documentación necesaria para retomar y culminar medio centenar de soluciones habitacionales largamente esperadas por las familias isleñas de Villa Paranacito.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "Viviendas",
+      "Islas del Ibicuy",
+      "Obras Públicas",
+      "Gobierno de Entre Ríos"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "17 de Diciembre de 2026, 04:46 hs",
+    "fecha_ultima_actualizacion": "17 de Diciembre de 2026, 04:46 hs",
+    "fecha_inicio_iso": "2026-12-17T04:46:01.176996",
+    "fecha_ultima_actualizacion_iso": "2026-12-17T04:46:01.176996",
+    "resumen_whatsapp": "🏡 ¡Buenas noticias! Se firmó el contrato para finalizar 50 viviendas en Villa Paranacito. Enterate de los detalles acá."
+  },
+  {
     "acontecimiento_id": "2026-12-15-prefectura-villa-paranacito-operativo-mk8-fabrica-clandestina",
     "slug": "prefectura-villa-paranacito-operativo-mk8-fabrica-clandestina",
     "titulo": "Prefectura Villa Paranacito participó en el operativo 'MK8' que desbarató fábrica clandestina de tecnología de espionaje",
@@ -27,34 +55,6 @@
     "fecha_inicio_iso": "2026-12-15T04:46:59.158968",
     "fecha_ultima_actualizacion_iso": "2026-12-16T22:58:17.830208",
     "resumen_whatsapp": "🚨 Operación MK8: Prefectura Villa Paranacito participó en el secuestro de inhibidores y tecnología de espionaje. 🚤🔍"
-  },
-  {
-    "acontecimiento_id": "2026-12-16-firma-contrato-finalizar-50-viviendas-villa-paranacito",
-    "slug": "firma-contrato-finalizar-50-viviendas-villa-paranacito",
-    "titulo": "Firma de contrato en Villa Paranacito para reactivar y finalizar 50 viviendas paralizadas",
-    "copete": "El municipio de Villa Paranacito y las autoridades provinciales rubricaron el acuerdo definitivo para destrabar las obras habitacionales tan esperadas por decenas de familias isleñas.",
-    "categoria": "Obras y Servicios",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Viviendas",
-      "Obras Públicas",
-      "Entre Ríos"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "16 de Diciembre de 2026, 22:58 hs",
-    "fecha_ultima_actualizacion": "16 de Diciembre de 2026, 22:58 hs",
-    "fecha_inicio_iso": "2026-12-16T22:58:17.825970",
-    "fecha_ultima_actualizacion_iso": "2026-12-16T22:58:17.825970",
-    "resumen_whatsapp": "🏡 ¡Buenas noticias para el Delta! Se firmó el contrato para finalizar 50 viviendas en Villa Paranacito. Enterate de los detalles acá."
   },
   {
     "acontecimiento_id": "2026-12-15-licitan-terminacion-viviendas-villa-paranacito",
