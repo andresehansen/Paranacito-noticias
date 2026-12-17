@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-17-pique-de-la-semana-pesca-dorados-villa-paranacito",
+    "slug": "pique-de-la-semana-pesca-dorados-villa-paranacito",
+    "titulo": "El pique de la semana en Villa Paranacito: excelente temporada para la pesca deportiva de dorados en el Delta",
+    "copete": "Pescadores locales y visitantes disfrutan de una gran actividad en los Ríos y arroyos de Villa Paranacito, consolidando al Delta como uno de los destinos preferidos de la región para la pesca deportiva.",
+    "categoria": "Turismo y Cultura",
+    "tags": [
+      "Villa Paranacito",
+      "Pesca Deportiva",
+      "Dorados",
+      "Delta de Entre Ríos",
+      "Turismo Isleño"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "17 de Diciembre de 2026, 14:53 hs",
+    "fecha_ultima_actualizacion": "17 de Diciembre de 2026, 14:53 hs",
+    "fecha_inicio_iso": "2026-12-17T14:53:57.124632",
+    "fecha_ultima_actualizacion_iso": "2026-12-17T14:53:57.124632",
+    "resumen_whatsapp": "🎣 Excelente temporada de pesca de dorados en los ríos de Villa Paranacito. ¡Conocé los detalles del pique en el Delta!"
+  },
+  {
     "acontecimiento_id": "2026-12-17-firma-contrato-finalizar-50-viviendas-villa-paranacito",
     "slug": "firma-contrato-finalizar-50-viviendas-villa-paranacito",
     "titulo": "Firma de contrato para finalizar 50 viviendas en Villa Paranacito y reactivar el plan habitacional",
@@ -2445,36 +2473,6 @@
     "fecha_inicio_iso": "2026-10-22T13:40:04.238425",
     "fecha_ultima_actualizacion_iso": "2026-10-22T13:40:04.238425",
     "resumen_whatsapp": "🚨 Villa Paranacito en alerta por crecida: Casa del Gobernador Frigerio y producción de nuez pecán en riesgo. ¡Precaución para todos los vecinos!"
-  },
-  {
-    "acontecimiento_id": "2026-10-22-excelente-pique-delta-villa-paranacito",
-    "slug": "excelente-pique-delta-villa-paranacito",
-    "titulo": "Excelente Pique en el Delta de Villa Paranacito: La Temporada Promete para Pescadores y Turismo",
-    "copete": "Pescadores y aficionados de Villa Paranacito y la región celebran un momento óptimo para la pesca deportiva, con variadas especies y condiciones favorables en los arroyos y ríos del Delta entrerriano.",
-    "categoria": "Turismo y Cultura",
-    "tags": [
-      "pesca",
-      "Villa Paranacito",
-      "Delta",
-      "turismo",
-      "río",
-      "deportes",
-      "Nicolás Tersi Poneff"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "22 de Octubre de 2026, 04:08 hs",
-    "fecha_ultima_actualizacion": "22 de Octubre de 2026, 04:08 hs",
-    "fecha_inicio_iso": "2026-10-22T04:08:44.819280",
-    "fecha_ultima_actualizacion_iso": "2026-10-22T04:08:44.819280",
-    "resumen_whatsapp": "🎣 ¡Excelente pique en Villa Paranacito! Dorados y surubíes abundan en el Delta, impulsando el turismo local. ¡A pescar con responsabilidad! 🚤"
   },
   {
     "acontecimiento_id": "2026-10-21-carrozas-nauticas-villa-paranacito-suspendidas-el-nino",
