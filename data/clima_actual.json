@@ -1,44 +1,44 @@
 {
-  "ultima_actualizacion": "17/12/2026 14:58",
-  "timestamp_iso": "2026-12-17T14:58:28.177864",
+  "ultima_actualizacion": "17/12/2026 20:18",
+  "timestamp_iso": "2026-12-17T20:18:33.421292",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 30,
+    "temperatura": 25,
     "sensacion_termica": 30,
-    "humedad": 48,
-    "viento_velocidad_kmh": 15,
-    "viento_direccion": "NO",
-    "presion_hpa": 1008,
+    "humedad": 82,
+    "viento_velocidad_kmh": 6,
+    "viento_direccion": "S",
+    "presion_hpa": 1004,
     "descripcion": "Nublado",
     "icono": "☁️",
     "pronostico_extendido": [
       {
         "fecha": "2026-12-17",
-        "temp_max": 31,
+        "temp_max": 32,
         "temp_min": 20,
-        "prob_lluvia": 31,
-        "descripcion": "Nublado",
-        "icono": "☁️"
-      },
-      {
-        "fecha": "2026-12-18",
-        "temp_max": 30,
-        "temp_min": 20,
-        "prob_lluvia": 84,
+        "prob_lluvia": 43,
         "descripcion": "Llovizna intensa",
         "icono": "🌧️"
       },
       {
-        "fecha": "2026-12-19",
-        "temp_max": 31,
+        "fecha": "2026-12-18",
+        "temp_max": 30,
         "temp_min": 19,
-        "prob_lluvia": 4,
+        "prob_lluvia": 84,
+        "descripcion": "Llovizna moderada",
+        "icono": "🌧️"
+      },
+      {
+        "fecha": "2026-12-19",
+        "temp_max": 30,
+        "temp_min": 19,
+        "prob_lluvia": 2,
         "descripcion": "Nublado",
         "icono": "☁️"
       },
       {
         "fecha": "2026-12-20",
-        "temp_max": 32,
+        "temp_max": 33,
         "temp_min": 22,
         "prob_lluvia": 7,
         "descripcion": "Nublado",
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-17 14:58"
+    "actualizado": "2026-12-17 20:18"
   }
 }
