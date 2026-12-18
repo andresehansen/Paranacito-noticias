@@ -22,14 +22,79 @@
       "Google Alerts - Villa Paranacito",
       "Google Alerts - Villa Paranacito",
       "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
       "Google Alerts - Villa Paranacito"
     ],
-    "num_actualizaciones": 5,
+    "num_actualizaciones": 12,
     "fecha_publicacion": "18 de Diciembre de 2026, 04:02 hs",
-    "fecha_ultima_actualizacion": "18 de Diciembre de 2026, 04:02 hs",
+    "fecha_ultima_actualizacion": "18 de Diciembre de 2026, 20:20 hs",
     "fecha_inicio_iso": "2026-12-18T04:02:31.970654",
-    "fecha_ultima_actualizacion_iso": "2026-12-18T04:02:39.671362",
+    "fecha_ultima_actualizacion_iso": "2026-12-18T20:20:12.176276",
     "resumen_whatsapp": "🚧 ¡Buenas noticias para Villa Paranacito! Destinan fondos internacionales para mejorar caminos y la conectividad vial en el Delta. 🛣️"
+  },
+  {
+    "acontecimiento_id": "2026-12-18-villa-paranacito-alerta-por-crecida-de-rios-en",
+    "slug": "villa-paranacito-alerta-por-crecida-de-rios-en",
+    "titulo": "Villa Paranacito en alerta: el Delta entrerriano se prepara ante un nuevo ciclo de aguas altas en los ríos",
+    "copete": "Ante el pronóstico de un verano marcado por la crecida de los grandes ríos, las autoridades y los pobladores de Villa Paranacito y las Islas del Ibicuy refuerzan el monitoreo hidrológico y las medidas de prevención.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Delta Entrerriano",
+      "Crecida del Río",
+      "Islas del Ibicuy",
+      "Clima"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "18 de Diciembre de 2026, 20:20 hs",
+    "fecha_ultima_actualizacion": "18 de Diciembre de 2026, 20:20 hs",
+    "fecha_inicio_iso": "2026-12-18T20:20:09.985329",
+    "fecha_ultima_actualizacion_iso": "2026-12-18T20:20:09.985329",
+    "resumen_whatsapp": "🌊 Alerta en Villa Paranacito: monitorean el nivel de los ríos ante nuevas crecidas en el Delta. 🛶"
+  },
+  {
+    "acontecimiento_id": "2026-12-18-pesca-deportiva-dorados-el-chinchudo-villa-paranacito",
+    "slug": "pesca-deportiva-dorados-el-chinchudo-villa-paranacito",
+    "titulo": "Pesca deportiva en Villa Paranacito: excelente pique de grandes dorados en la zona de El Chinchudo y el río Gutiérrez",
+    "copete": "Una reciente recorrida por los arroyos y correderas del Delta entrerriano confirmó la presencia de ejemplares de gran porte, consolidando a Villa Paranacito como uno de los destinos preferidos por los amantes de la pesca con devolución.",
+    "categoria": "Turismo y Cultura",
+    "tags": [
+      "Villa Paranacito",
+      "El Chinchudo",
+      "rio Gutierrez",
+      "Delta del Parana",
+      "pesca deportiva",
+      "dorados"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "18 de Diciembre de 2026, 20:20 hs",
+    "fecha_ultima_actualizacion": "18 de Diciembre de 2026, 20:20 hs",
+    "fecha_inicio_iso": "2026-12-18T20:20:03.457070",
+    "fecha_ultima_actualizacion_iso": "2026-12-18T20:20:03.457070",
+    "resumen_whatsapp": "🎣 ¡Excelente pique de grandes dorados en El Chinchudo y el río Gutiérrez! Conocé los detalles de la pesca deportiva en Villa Paranacito. 🌊"
   },
   {
     "acontecimiento_id": "2026-12-18-villa-paranacito-capacitacion-boleta-unica-papel",
@@ -88,34 +153,6 @@
     "fecha_inicio_iso": "2026-12-18T04:02:36.169279",
     "fecha_ultima_actualizacion_iso": "2026-12-18T04:02:36.169279",
     "resumen_whatsapp": "🗳️ Jóvenes de Villa Paranacito se preparan para votar: realizaron simulacros y capacitaciones sobre la Boleta Única en el departamento Islas del Ibicuy."
-  },
-  {
-    "acontecimiento_id": "2026-12-17-pique-de-la-semana-pesca-dorados-villa-paranacito",
-    "slug": "pique-de-la-semana-pesca-dorados-villa-paranacito",
-    "titulo": "El pique de la semana en Villa Paranacito: excelente temporada para la pesca deportiva de dorados en el Delta",
-    "copete": "Pescadores locales y visitantes disfrutan de una gran actividad en los Ríos y arroyos de Villa Paranacito, consolidando al Delta como uno de los destinos preferidos de la región para la pesca deportiva.",
-    "categoria": "Turismo y Cultura",
-    "tags": [
-      "Villa Paranacito",
-      "Pesca Deportiva",
-      "Dorados",
-      "Delta de Entre Ríos",
-      "Turismo Isleño"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "17 de Diciembre de 2026, 14:53 hs",
-    "fecha_ultima_actualizacion": "17 de Diciembre de 2026, 14:53 hs",
-    "fecha_inicio_iso": "2026-12-17T14:53:57.124632",
-    "fecha_ultima_actualizacion_iso": "2026-12-17T14:53:57.124632",
-    "resumen_whatsapp": "🎣 Excelente temporada de pesca de dorados en los ríos de Villa Paranacito. ¡Conocé los detalles del pique en el Delta!"
   },
   {
     "acontecimiento_id": "2026-12-17-firma-contrato-finalizar-50-viviendas-villa-paranacito",

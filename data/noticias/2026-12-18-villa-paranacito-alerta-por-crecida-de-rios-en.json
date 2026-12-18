@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-18-villa-paranacito-alerta-por-crecida-de-rios-en",
+  "titulo": "Villa Paranacito en alerta: el Delta entrerriano se prepara ante un nuevo ciclo de aguas altas en los ríos",
+  "copete": "Ante el pronóstico de un verano marcado por la crecida de los grandes ríos, las autoridades y los pobladores de Villa Paranacito y las Islas del Ibicuy refuerzan el monitoreo hidrológico y las medidas de prevención.",
+  "cuerpo": [
+    "El escenario hidrológico en la cuenca del Delta entrerriano vuelve a encender las señales de alerta para los vecinos y productores de Villa Paranacito. De acuerdo con los informes recientes sobre el comportamiento de los grandes ríos, la región se enfrenta a un verano caracterizado por aguas altas y posibles nuevas crecidas que ya comenzaron a transformar el paisaje cotidiano de los arroyos y riachos insulares.",
+    "Si bien el fenómeno responde a variaciones estacionales y aportes de las altas cuencas, las instituciones locales y los referentes comunales mantienen un seguimiento estricto de las alturas hidrométricas. La dinámica del río requiere una evaluación permanente para anticiparse a cualquier inconveniente que pueda afectar la normalidad en la zona urbana y en las áreas rurales del sur entrerriano.",
+    "Para los habitantes del Delta, convivir con las oscilaciones del nivel del agua es una constante, pero cada ciclo de crecida impacta de manera directa en la conectividad fluvial, los caminos rurales y las actividades productivas tradicionales de la región. El transporte de pasajeros, la asistencia a las escuelas isleñas y el traslado de insumos se ven modificados, exigiendo una adaptación logística tanto de los pobladores como de las prestatarias de servicios.",
+    "Desde el Municipio de Villa Paranacito y los organismos de emergencia se recomienda a los vecinos mantenerse informados a través de los canales oficiales y tomar precauciones en las zonas ribereñas más bajas. Asimismo, se recuerda la importancia de asegurar amarras, proteger ganado y elementos de valor, y reportar cualquier situación de emergencia a las autoridades locales de Prefectura y Defensa Civil."
+  ],
+  "resumen": "Villa Paranacito y el Delta entrerriano monitorean con atención la crecida de los grandes ríos prevista para este verano. Las autoridades recomiendan tomar precauciones ante el impacto en la dinámica fluvial y las zonas ribereñas.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Delta Entrerriano",
+    "Crecida del Río",
+    "Islas del Ibicuy",
+    "Clima"
+  ],
+  "slug": "villa-paranacito-alerta-por-crecida-de-rios-en",
+  "resumen_whatsapp": "🌊 Alerta en Villa Paranacito: monitorean el nivel de los ríos ante nuevas crecidas en el Delta. 🛶",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.campoenaccion.com/actualidad/los-grandes-rnos-vuelven-a-subir-entre-rnos-enfrenta-un-verano-de-aguas-altas-y-nuevas-crecidas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1W5ElOH2n6LHMmcARtDmgt",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.campoenaccion.com/actualidad/los-grandes-rnos-vuelven-a-subir-entre-rnos-enfrenta-un-verano-de-aguas-altas-y-nuevas-crecidas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1W5ElOH2n6LHMmcARtDmgt",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.campoenaccion.com/actualidad/los-grandes-rnos-vuelven-a-subir-entre-rnos-enfrenta-un-verano-de-aguas-altas-y-nuevas-crecidas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1W5ElOH2n6LHMmcARtDmgt",
+      "fecha_consulta": "2026-12-18T20:20:09.985329"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "20:20",
+      "fecha": "2026-12-18",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito y el Delta entrerriano monitorean con atención la crecida de los grandes ríos prevista para este verano. Las autoridades recomiendan tomar precauciones ante el impacto en la dinámica ",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "8116849d976194d7a63f51a1bfc3b852173c9447229add44c6ec229ce073a086"
+  ],
+  "fecha_iso": "2026-12-18T20:20:09.985329",
+  "fecha_inicio_iso": "2026-12-18T20:20:09.985329",
+  "fecha_ultima_actualizacion_iso": "2026-12-18T20:20:09.985329",
+  "fecha_publicacion": "18 de Diciembre de 2026, 20:20 hs",
+  "fecha_ultima_actualizacion": "18 de Diciembre de 2026, 20:20 hs",
+  "archivo": "2026-12-18-villa-paranacito-alerta-por-crecida-de-rios-en.json"
+}
