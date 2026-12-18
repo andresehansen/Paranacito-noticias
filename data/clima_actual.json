@@ -1,14 +1,14 @@
 {
-  "ultima_actualizacion": "18/12/2026 04:47",
-  "timestamp_iso": "2026-12-18T04:47:36.999782",
+  "ultima_actualizacion": "18/12/2026 14:41",
+  "timestamp_iso": "2026-12-18T14:41:52.997772",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 20,
-    "sensacion_termica": 24,
-    "humedad": 98,
-    "viento_velocidad_kmh": 3,
-    "viento_direccion": "ESE",
-    "presion_hpa": 1005,
+    "temperatura": 28,
+    "sensacion_termica": 34,
+    "humedad": 63,
+    "viento_velocidad_kmh": 5,
+    "viento_direccion": "E",
+    "presion_hpa": 1007,
     "descripcion": "Nublado",
     "icono": "☁️",
     "pronostico_extendido": [
@@ -16,15 +16,15 @@
         "fecha": "2026-12-18",
         "temp_max": 31,
         "temp_min": 19,
-        "prob_lluvia": 94,
-        "descripcion": "Chaparrones leves",
-        "icono": "🌦️"
+        "prob_lluvia": 86,
+        "descripcion": "Llovizna moderada",
+        "icono": "🌧️"
       },
       {
         "fecha": "2026-12-19",
-        "temp_max": 31,
+        "temp_max": 32,
         "temp_min": 19,
-        "prob_lluvia": 5,
+        "prob_lluvia": 9,
         "descripcion": "Nublado",
         "icono": "☁️"
       },
@@ -32,17 +32,17 @@
         "fecha": "2026-12-20",
         "temp_max": 31,
         "temp_min": 23,
-        "prob_lluvia": 22,
-        "descripcion": "Llovizna leve",
-        "icono": "🌦️"
+        "prob_lluvia": 24,
+        "descripcion": "Tormenta eléctrica",
+        "icono": "⚡"
       },
       {
         "fecha": "2026-12-21",
-        "temp_max": 32,
-        "temp_min": 21,
-        "prob_lluvia": 47,
-        "descripcion": "Tormenta eléctrica",
-        "icono": "⚡"
+        "temp_max": 34,
+        "temp_min": 22,
+        "prob_lluvia": 73,
+        "descripcion": "Chaparrones moderados",
+        "icono": "🌧️"
       }
     ]
   },
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-18 04:47"
+    "actualizado": "2026-12-18 14:41"
   }
 }
