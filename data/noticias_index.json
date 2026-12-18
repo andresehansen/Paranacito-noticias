@@ -1,5 +1,95 @@
 [
   {
+    "acontecimiento_id": "2026-12-18-villa-paranacito-obras-viales-credito-internacional",
+    "slug": "villa-paranacito-obras-viales-credito-internacional",
+    "titulo": "Villa Paranacito recibirá fondos clave para infraestructura vial tras la aprobación de un crédito internacional",
+    "copete": "El gobierno provincial confirmó la asignación de recursos provenientes de un financiamiento de 27,5 millones de dólares destinados a mejorar los caminos y accesos en el departamento Islas del Ibicuy.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Obras viales",
+      "Caminos",
+      "Infraestructura"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 5,
+    "fecha_publicacion": "18 de Diciembre de 2026, 04:02 hs",
+    "fecha_ultima_actualizacion": "18 de Diciembre de 2026, 04:02 hs",
+    "fecha_inicio_iso": "2026-12-18T04:02:31.970654",
+    "fecha_ultima_actualizacion_iso": "2026-12-18T04:02:39.671362",
+    "resumen_whatsapp": "🚧 ¡Buenas noticias para Villa Paranacito! Destinan fondos internacionales para mejorar caminos y la conectividad vial en el Delta. 🛣️"
+  },
+  {
+    "acontecimiento_id": "2026-12-18-villa-paranacito-capacitacion-boleta-unica-papel",
+    "slug": "villa-paranacito-capacitacion-boleta-unica-papel",
+    "titulo": "Villa Paranacito fue sede de las capacitaciones sobre la Boleta Única de Papel en el departamento Islas del Ibicuy",
+    "copete": "Con la participación de autoridades locales y vecinos de Villa Paranacito, se llevaron adelante jornadas de formación sobre el nuevo sistema electoral que se implementará en la provincia.",
+    "categoria": "Comunidad",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Boleta Única de Papel",
+      "Elecciones",
+      "Entre Ríos"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 3,
+    "fecha_publicacion": "18 de Diciembre de 2026, 04:02 hs",
+    "fecha_ultima_actualizacion": "18 de Diciembre de 2026, 04:02 hs",
+    "fecha_inicio_iso": "2026-12-18T04:02:22.641267",
+    "fecha_ultima_actualizacion_iso": "2026-12-18T04:02:36.173958",
+    "resumen_whatsapp": "🗳️ Villa Paranacito avanza en la capacitación sobre la Boleta Única de Papel con participación regional. ¡Enterate de los detalles! 👇"
+  },
+  {
+    "acontecimiento_id": "2026-12-18-jovenes-villa-paranacito-capacitacion-boleta-unica",
+    "slug": "jovenes-villa-paranacito-capacitacion-boleta-unica",
+    "titulo": "Jóvenes de Villa Paranacito ensayaron el uso de la Boleta Única en histórica jornada de capacitación",
+    "copete": "Estudiantes y vecinos de Villa Paranacito participaron de talleres prácticos para familiarizarse con el sistema de votación de cara a las próximas elecciones provinciales.",
+    "categoria": "Comunidad",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Elecciones",
+      "Boleta Única",
+      "Juventud"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "18 de Diciembre de 2026, 04:02 hs",
+    "fecha_ultima_actualizacion": "18 de Diciembre de 2026, 04:02 hs",
+    "fecha_inicio_iso": "2026-12-18T04:02:36.169279",
+    "fecha_ultima_actualizacion_iso": "2026-12-18T04:02:36.169279",
+    "resumen_whatsapp": "🗳️ Jóvenes de Villa Paranacito se preparan para votar: realizaron simulacros y capacitaciones sobre la Boleta Única en el departamento Islas del Ibicuy."
+  },
+  {
     "acontecimiento_id": "2026-12-17-pique-de-la-semana-pesca-dorados-villa-paranacito",
     "slug": "pique-de-la-semana-pesca-dorados-villa-paranacito",
     "titulo": "El pique de la semana en Villa Paranacito: excelente temporada para la pesca deportiva de dorados en el Delta",
