@@ -1,6 +1,6 @@
 {
-  "ultima_actualizacion": "19/12/2026 22:47",
-  "timestamp_iso": "2026-12-19T22:47:16.504716",
+  "ultima_actualizacion": "19/12/2026 22:52",
+  "timestamp_iso": "2026-12-19T22:52:25.906506",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
     "temperatura": 26,
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-19 22:47"
+    "actualizado": "2026-12-19 22:52"
   }
 }
