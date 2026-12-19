@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-19-grave-accidente-moto-camioneta-villa-paranacito",
+    "slug": "grave-accidente-moto-camioneta-villa-paranacito",
+    "titulo": "Grave accidente en Villa Paranacito: un motociclista de 21 años resultó herido tras colisionar con una camioneta",
+    "copete": "Un joven domiciliado en Ubajay sufrió lesiones de consideración tras protagonizar un violento choque contra una camioneta en el ejido de Villa Paranacito.",
+    "categoria": "Sociedad",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Accidente vial",
+      "Seguridad Vial",
+      "Policiales"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "19 de Diciembre de 2026, 22:47 hs",
+    "fecha_ultima_actualizacion": "19 de Diciembre de 2026, 22:47 hs",
+    "fecha_inicio_iso": "2026-12-19T22:47:45.823203",
+    "fecha_ultima_actualizacion_iso": "2026-12-19T22:47:45.823203",
+    "resumen_whatsapp": "🚨 Grave accidente en Villa Paranacito: un motociclista resultó herido tras colisionar con una camioneta. 🚑"
+  },
+  {
     "acontecimiento_id": "2026-12-19-villa-paranacito-proyecta-2027-crecimiento-obras",
     "slug": "villa-paranacito-proyecta-2027-crecimiento-obras",
     "titulo": "Villa Paranacito proyecta un 2027 de crecimiento institucional y obras clave para la comunidad",
