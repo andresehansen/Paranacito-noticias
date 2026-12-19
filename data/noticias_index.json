@@ -1,33 +1,31 @@
 [
   {
-    "acontecimiento_id": "2026-12-19-tristan-balance-2026-proyeccion-2027-villa-paranacito",
-    "slug": "tristan-balance-2026-proyeccion-2027-villa-paranacito",
-    "titulo": "Fermín Tristán realizó un balance de gestión y proyecta un 2027 con fuerte impronta para el desarrollo de Villa Paranacito",
-    "copete": "El referente político repasó el trabajo territorial realizado durante el año y delineó los ejes fundamentales para consolidar el crecimiento del municipio y las Islas del Ibicuy.",
+    "acontecimiento_id": "2026-12-19-villa-paranacito-proyecta-2027-crecimiento-obras",
+    "slug": "villa-paranacito-proyecta-2027-crecimiento-obras",
+    "titulo": "Villa Paranacito proyecta un 2027 de crecimiento institucional y obras clave para la comunidad",
+    "copete": "El municipio de Villa Paranacito realizó un balance de gestión del año 2026 y trazó los ejes estratégicos y obras prioritarias proyectadas para todo el territorio de Islas del Ibicuy de cara al 2027.",
     "categoria": "Comunidad",
     "tags": [
       "Villa Paranacito",
       "Islas del Ibicuy",
-      "Fermín Tristán",
-      "Política Local",
-      "Desarrollo Comunitaria"
+      "Gestión Municipal",
+      "Obras 2027",
+      "Comunidad"
     ],
-    "estado": "En desarrollo",
+    "estado": "Publicado",
     "es_alerta": false,
     "nivel_confiabilidad": "Media",
     "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
     "tiempo_lectura": "2 min",
     "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google News (laGacetaOnline)"
+      "Google Alerts - Villa Paranacito"
     ],
-    "num_actualizaciones": 3,
-    "fecha_publicacion": "19 de Diciembre de 2026, 03:58 hs",
-    "fecha_ultima_actualizacion": "19 de Diciembre de 2026, 03:58 hs",
-    "fecha_inicio_iso": "2026-12-19T03:58:44.141933",
-    "fecha_ultima_actualizacion_iso": "2026-12-19T03:58:49.836597",
-    "resumen_whatsapp": "📊 Fermín Tristán repasó el trabajo anual en Villa Paranacito y delineó los proyectos clave para el 2027 en el Delta. 🌿"
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "19 de Diciembre de 2026, 09:56 hs",
+    "fecha_ultima_actualizacion": "19 de Diciembre de 2026, 09:56 hs",
+    "fecha_inicio_iso": "2026-12-19T09:56:44.326352",
+    "fecha_ultima_actualizacion_iso": "2026-12-19T09:56:44.326352",
+    "resumen_whatsapp": "📊 Villa Paranacito hizo su balance de gestión y ya proyecta los objetivos y obras clave para el 2027 en todo el Delta. 🚀"
   },
   {
     "acontecimiento_id": "2026-12-19-proyecto-institucionalizar-carrozas-estudiantiles-villa-paranacito",

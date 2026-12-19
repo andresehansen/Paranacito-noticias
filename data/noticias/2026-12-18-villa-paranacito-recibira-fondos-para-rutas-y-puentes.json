@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.eldiario.com.ar/2026/12/17/entre-rios-firmo-un-credito-del-bcie-por-us-275-millones-para-rutas-y-puentes/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3agq8dnUQb2nJywc4XwqHw",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.eldiario.com.ar/2026/12/17/entre-rios-firmo-un-credito-del-bcie-por-us-275-millones-para-rutas-y-puentes/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3agq8dnUQb2nJywc4XwqHw",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Baja",
   "es_alerta": false,
   "requiere_revision": true,
@@ -33,6 +33,16 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.eldiario.com.ar/2026/12/17/entre-rios-firmo-un-credito-del-bcie-por-us-275-millones-para-rutas-y-puentes/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3agq8dnUQb2nJywc4XwqHw",
       "fecha_consulta": "2026-12-18T20:20:07.199266"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elheraldo.com.ar/noticias/politica/frigerio-obtuvo-un-credito-de-us-275-millones-para-obras-viales-en-entre-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0FT0jr4Ig0sWYWEp9qe5is",
+      "fecha_consulta": "2026-12-19T09:56:38.152110"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88452818&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3zqxJpEsTNnfAVNphqTpgu",
+      "fecha_consulta": "2026-12-19T09:56:44.330281"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +52,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El Gobierno de Entre Ríos concretó un préstamo de 27,5 millones de dólares con el BCIE para financiar obras viales en Villa Paranacito y el sur provincial. La inversión mejorará la conectividad terres",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "09:56",
+      "fecha": "2026-12-19",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Frigerio obtuvo un crédito de US$ 27,5 millones para obras viales en Entre Ríos",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "7e6fdca66cdee032c15da9100df2b2b9ffa76efde379e64db7a30a1433b1f4ff"
+    "7e6fdca66cdee032c15da9100df2b2b9ffa76efde379e64db7a30a1433b1f4ff",
+    "8efac2bddaf1964819ed343837b16a6d072b501ede3f9767e810c228c347cbd7"
   ],
   "fecha_iso": "2026-12-18T20:20:07.199266",
   "fecha_inicio_iso": "2026-12-18T20:20:07.199266",
-  "fecha_ultima_actualizacion_iso": "2026-12-18T20:20:07.199266",
+  "fecha_ultima_actualizacion_iso": "2026-12-19T09:56:38.152110",
   "fecha_publicacion": "18 de Diciembre de 2026, 20:20 hs",
-  "fecha_ultima_actualizacion": "18 de Diciembre de 2026, 20:20 hs",
+  "fecha_ultima_actualizacion": "19 de Diciembre de 2026, 09:56 hs",
   "archivo": "2026-12-18-villa-paranacito-recibira-fondos-para-rutas-y-puentes.json"
 }
