@@ -12,19 +12,20 @@
       "Obras 2027",
       "Comunidad"
     ],
-    "estado": "Publicado",
+    "estado": "En desarrollo",
     "es_alerta": false,
     "nivel_confiabilidad": "Media",
     "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
     "tiempo_lectura": "2 min",
     "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
+      "Google Alerts - Villa Paranacito",
+      "Google News (www.examedia.com.ar)"
     ],
-    "num_actualizaciones": 1,
+    "num_actualizaciones": 2,
     "fecha_publicacion": "19 de Diciembre de 2026, 09:56 hs",
-    "fecha_ultima_actualizacion": "19 de Diciembre de 2026, 09:56 hs",
+    "fecha_ultima_actualizacion": "19 de Diciembre de 2026, 13:57 hs",
     "fecha_inicio_iso": "2026-12-19T09:56:44.326352",
-    "fecha_ultima_actualizacion_iso": "2026-12-19T09:56:44.326352",
+    "fecha_ultima_actualizacion_iso": "2026-12-19T13:57:44.686211",
     "resumen_whatsapp": "📊 Villa Paranacito hizo su balance de gestión y ya proyecta los objetivos y obras clave para el 2027 en todo el Delta. 🚀"
   },
   {
