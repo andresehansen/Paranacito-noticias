@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-19-registro-de-lluvias-en-villa-paranacito-acumulados-escasos",
+  "titulo": "Registro de lluvias en Villa Paranacito: acumulados escasos tras las últimas precipitaciones en la región",
+  "copete": "Villa Paranacito registró apenas un milímetro de lluvia según los primeros datos oficiales, marcando un escenario de escasa humedad en comparación con otras zonas del sur del país.",
+  "cuerpo": [
+    "Las recientes mediciones meteorológicas en Villa Paranacito y la región insular del sur entrerriano arrojaron un registro de tan solo un milímetro de precipitación. Mientras que en otras provincias como Córdoba y Santa Fe se reportaron acumulados que superaron los 100 milímetros, el Delta del Ibicuy experimentó lluvias muy modestas que apenas alcanzaron para mitigar el polvo en los caminos.",
+    "Desde el ámbito productivo local, los productores y pobladores isleños señalaron que este nivel de agua caída resulta insuficiente para revertir las condiciones de sequía superficial que afectan a algunas pasturas y zonas de cultivo en las islas. La escasez de lluvias continuas mantiene la atención puesta en los niveles de los arroyos y ríos de la zona.",
+    "Para los habitantes de Villa Paranacito y los parajes del Delta, este comportamiento dispar del clima incide directamente en las actividades cotidianas, especialmente en la navegación por los riachos y el estado de los caminos de tierra en la primer sección de islas, donde se aguardan mayores aportes de agua para la recomposición de los humedales.",
+    "Las autoridades locales recomiendan a la comunidad mantenerse informada a través de los canales oficiales del municipio y los servicios de pronóstico zonal ante la posible llegada de nuevos frentes de tormenta durante las próximas semanas que puedan traer alivio a la región."
+  ],
+  "resumen": "Villa Paranacito registró apenas un milímetro de lluvia en las últimas mediciones, quedando al margen de los grandes acumulados registrados en otras regiones del país. Este escaso registro genera preocupación en el sector productivo local debido a la necesidad de humedad en los suelos isleños.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "clima",
+    "lluvias",
+    "Delta de Entre Ríos",
+    "Islas del Ibicuy"
+  ],
+  "slug": "registro-de-lluvias-en-villa-paranacito-acumulados-escasos",
+  "resumen_whatsapp": "🌧️ Villa Paranacito registró apenas 1 mm de lluvia, quedando por debajo de los grandes acumulados nacionales.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://tn.com.ar/campo/2026/12/18/lluvias-en-el-campo-en-el-sur-de-santa-fe-y-en-cordoba-se-superaron-los-100-milimetros/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2quOz302RaLoC2ajQ9gYkF",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://tn.com.ar/campo/2026/12/18/lluvias-en-el-campo-en-el-sur-de-santa-fe-y-en-cordoba-se-superaron-los-100-milimetros/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2quOz302RaLoC2ajQ9gYkF",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://tn.com.ar/campo/2026/12/18/lluvias-en-el-campo-en-el-sur-de-santa-fe-y-en-cordoba-se-superaron-los-100-milimetros/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2quOz302RaLoC2ajQ9gYkF",
+      "fecha_consulta": "2026-12-19T03:58:46.678286"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "03:58",
+      "fecha": "2026-12-19",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito registró apenas un milímetro de lluvia en las últimas mediciones, quedando al margen de los grandes acumulados registrados en otras regiones del país. Este escaso registro genera preo",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "071cce714a9844a9e7a056b16315f6cc06bcbbc6a3747c85484f4609fcb384d2"
+  ],
+  "fecha_iso": "2026-12-19T03:58:46.678286",
+  "fecha_inicio_iso": "2026-12-19T03:58:46.678286",
+  "fecha_ultima_actualizacion_iso": "2026-12-19T03:58:46.678286",
+  "fecha_publicacion": "19 de Diciembre de 2026, 03:58 hs",
+  "fecha_ultima_actualizacion": "19 de Diciembre de 2026, 03:58 hs",
+  "archivo": "2026-12-19-registro-de-lluvias-en-villa-paranacito-acumulados-escasos.json"
+}
