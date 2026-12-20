@@ -1,5 +1,34 @@
 [
   {
+    "acontecimiento_id": "2026-12-20-vecino-de-villa-paranacito-herido-en-choque-en",
+    "slug": "vecino-de-villa-paranacito-herido-en-choque-en",
+    "titulo": "Grave accidente en rutas entrerrianas: un vecino de Villa Paranacito protagonizó una colisión en moto",
+    "copete": "Un hombre oriundo de Villa Paranacito resultó con lesiones de consideración tras protagonizar un siniestro vial en la zona de Ubajay, generando preocupación en la comunidad del sur entrerriano.",
+    "categoria": "Comunidad",
+    "tags": [
+      "Villa Paranacito",
+      "Ubajay",
+      "accidentes",
+      "Islas del Ibicuy",
+      "siniestro vial"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "20 de Diciembre de 2026, 14:13 hs",
+    "fecha_ultima_actualizacion": "20 de Diciembre de 2026, 19:53 hs",
+    "fecha_inicio_iso": "2026-12-20T14:13:10.371396",
+    "fecha_ultima_actualizacion_iso": "2026-12-20T19:53:05.088909",
+    "resumen_whatsapp": "🚨 Un vecino de Villa Paranacito sufrió heridas graves en un choque en Ubajay. #VillaParanacito #Transito"
+  },
+  {
     "acontecimiento_id": "2026-12-20-senador-mendez-recorrio-obras-en-villa-paranacito",
     "slug": "senador-mendez-recorrio-obras-en-villa-paranacito",
     "titulo": "El senador departamental Hernán Méndez recorrió obras y mantuvo una agenda institucional en Villa Paranacito",
@@ -26,34 +55,6 @@
     "fecha_inicio_iso": "2026-12-20T14:13:14.327319",
     "fecha_ultima_actualizacion_iso": "2026-12-20T14:13:14.327319",
     "resumen_whatsapp": "🏛️ El senador Hernán Méndez recorrió obras y mantuvo una agenda institucional en Villa Paranacito y las Islas del Ibicuy."
-  },
-  {
-    "acontecimiento_id": "2026-12-20-vecino-de-villa-paranacito-herido-en-choque-en",
-    "slug": "vecino-de-villa-paranacito-herido-en-choque-en",
-    "titulo": "Grave accidente en rutas entrerrianas: un vecino de Villa Paranacito protagonizó una colisión en moto",
-    "copete": "Un hombre oriundo de Villa Paranacito resultó con lesiones de consideración tras protagonizar un siniestro vial en la zona de Ubajay, generando preocupación en la comunidad del sur entrerriano.",
-    "categoria": "Comunidad",
-    "tags": [
-      "Villa Paranacito",
-      "Ubajay",
-      "accidentes",
-      "Islas del Ibicuy",
-      "siniestro vial"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "20 de Diciembre de 2026, 14:13 hs",
-    "fecha_ultima_actualizacion": "20 de Diciembre de 2026, 14:13 hs",
-    "fecha_inicio_iso": "2026-12-20T14:13:10.371396",
-    "fecha_ultima_actualizacion_iso": "2026-12-20T14:13:10.371396",
-    "resumen_whatsapp": "🚨 Un vecino de Villa Paranacito sufrió heridas graves en un choque en Ubajay. #VillaParanacito #Transito"
   },
   {
     "acontecimiento_id": "2026-12-19-villa-paranacito-proyecta-2027-crecimiento-obras",

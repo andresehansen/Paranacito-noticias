@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lapiramide.net/noticias/2026/12/19/369841-colision-en-ubajay-un-motociclista-sufrio-lesiones-graves&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0q7EHqZlK5HZlJ-k4mUsIJ",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.lapiramide.net/noticias/2026/12/19/369841-colision-en-ubajay-un-motociclista-sufrio-lesiones-graves&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0q7EHqZlK5HZlJ-k4mUsIJ",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Media",
   "es_alerta": false,
   "requiere_revision": false,
@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lapiramide.net/noticias/2026/12/19/369841-colision-en-ubajay-un-motociclista-sufrio-lesiones-graves&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0q7EHqZlK5HZlJ-k4mUsIJ",
       "fecha_consulta": "2026-12-20T14:13:10.371396"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.eldiario.com.ar/2026/12/20/ubajay-un-joven-de-21-anos-grave-tras-chocar-su-moto-con-una-hilux/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3fp0TliTVYAHd2nLqewkNg",
+      "fecha_consulta": "2026-12-20T19:53:05.088909"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Un vecino de Villa Paranacito sufrió heridas graves tras chocar su moto contra una camioneta en Ubajay. El hecho genera conmoción en el sur entrerriano mientras se aguarda el parte médico oficial.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "19:53",
+      "fecha": "2026-12-20",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Ubajay: un joven de 21 años, grave tras chocar su moto con una Hilux - El Diario Paraná",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "c6a498072eecff2043ce6ee0742631ef83114eabbd144d23678fc93040e67dd8"
+    "c6a498072eecff2043ce6ee0742631ef83114eabbd144d23678fc93040e67dd8",
+    "a050a8be2619edd236d789aa33156ad1bc37663f6a1a96d4a43ea522479f7e6e"
   ],
   "fecha_iso": "2026-12-20T14:13:10.371396",
   "fecha_inicio_iso": "2026-12-20T14:13:10.371396",
-  "fecha_ultima_actualizacion_iso": "2026-12-20T14:13:10.371396",
+  "fecha_ultima_actualizacion_iso": "2026-12-20T19:53:05.088909",
   "fecha_publicacion": "20 de Diciembre de 2026, 14:13 hs",
-  "fecha_ultima_actualizacion": "20 de Diciembre de 2026, 14:13 hs",
+  "fecha_ultima_actualizacion": "20 de Diciembre de 2026, 19:53 hs",
   "archivo": "2026-12-20-vecino-de-villa-paranacito-herido-en-choque-en.json"
 }
