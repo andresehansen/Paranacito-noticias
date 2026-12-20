@@ -1,40 +1,40 @@
 {
-  "ultima_actualizacion": "20/12/2026 04:28",
-  "timestamp_iso": "2026-12-20T04:28:04.284936",
+  "ultima_actualizacion": "20/12/2026 09:55",
+  "timestamp_iso": "2026-12-20T09:55:51.037089",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 24,
+    "temperatura": 22,
     "sensacion_termica": 26,
-    "humedad": 73,
-    "viento_velocidad_kmh": 10,
-    "viento_direccion": "E",
-    "presion_hpa": 1010,
-    "descripcion": "Nublado",
-    "icono": "☁️",
+    "humedad": 89,
+    "viento_velocidad_kmh": 6,
+    "viento_direccion": "ENE",
+    "presion_hpa": 1011,
+    "descripcion": "Cielo despejado",
+    "icono": "☀️",
     "pronostico_extendido": [
       {
         "fecha": "2026-12-20",
         "temp_max": 32,
-        "temp_min": 22,
+        "temp_min": 21,
         "prob_lluvia": 16,
-        "descripcion": "Nublado",
-        "icono": "☁️"
+        "descripcion": "Llovizna leve",
+        "icono": "🌦️"
       },
       {
         "fecha": "2026-12-21",
         "temp_max": 35,
         "temp_min": 23,
         "prob_lluvia": 76,
-        "descripcion": "Tormenta eléctrica",
-        "icono": "⚡"
+        "descripcion": "Chaparrones leves",
+        "icono": "🌦️"
       },
       {
         "fecha": "2026-12-22",
         "temp_max": 31,
         "temp_min": 22,
         "prob_lluvia": 88,
-        "descripcion": "Tormenta eléctrica",
-        "icono": "⚡"
+        "descripcion": "Tormenta con granizo",
+        "icono": "⛈️"
       },
       {
         "fecha": "2026-12-23",
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-20 04:28"
+    "actualizado": "2026-12-20 09:55"
   }
 }
