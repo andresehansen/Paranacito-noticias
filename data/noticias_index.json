@@ -19,14 +19,43 @@
     "tiempo_lectura": "2 min",
     "fuentes_consultadas": [
       "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
       "Google Alerts - Villa Paranacito"
     ],
-    "num_actualizaciones": 2,
+    "num_actualizaciones": 3,
     "fecha_publicacion": "20 de Diciembre de 2026, 14:13 hs",
-    "fecha_ultima_actualizacion": "20 de Diciembre de 2026, 19:53 hs",
+    "fecha_ultima_actualizacion": "21 de Diciembre de 2026, 17:37 hs",
     "fecha_inicio_iso": "2026-12-20T14:13:10.371396",
-    "fecha_ultima_actualizacion_iso": "2026-12-20T19:53:05.088909",
+    "fecha_ultima_actualizacion_iso": "2026-12-21T17:37:13.748040",
     "resumen_whatsapp": "🚨 Un vecino de Villa Paranacito sufrió heridas graves en un choque en Ubajay. #VillaParanacito #Transito"
+  },
+  {
+    "acontecimiento_id": "2026-12-21-villa-paranacito-financiamiento-bcie-obras-viales",
+    "slug": "villa-paranacito-financiamiento-bcie-obras-viales",
+    "titulo": "Villa Paranacito recibirá financiamiento internacional para obras estratégicas tras acuerdo provincial",
+    "copete": "El Gobierno de Entre Ríos concretó la firma de un préstamo internacional con el BCIE que permitirá ejecutar obras viales y de infraestructura largamente esperadas en el departamento Islas del Ibicuy.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Obras Públicas",
+      "BCIE",
+      "Entre Ríos"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "21 de Diciembre de 2026, 17:37 hs",
+    "fecha_ultima_actualizacion": "21 de Diciembre de 2026, 17:37 hs",
+    "fecha_inicio_iso": "2026-12-21T17:37:13.745537",
+    "fecha_ultima_actualizacion_iso": "2026-12-21T17:37:13.745537",
+    "resumen_whatsapp": "🏗️ ¡Atención Villa Paranacito! Confirmaron financiamiento internacional para obras viales clave en el Delta 📍"
   },
   {
     "acontecimiento_id": "2026-12-20-senador-mendez-recorrio-obras-en-villa-paranacito",
@@ -140,46 +169,6 @@
     "fecha_inicio_iso": "2026-12-19T03:58:46.678286",
     "fecha_ultima_actualizacion_iso": "2026-12-19T03:58:46.678286",
     "resumen_whatsapp": "🌧️ Villa Paranacito registró apenas 1 mm de lluvia, quedando por debajo de los grandes acumulados nacionales."
-  },
-  {
-    "acontecimiento_id": "2026-12-18-villa-paranacito-obras-viales-credito-internacional",
-    "slug": "villa-paranacito-obras-viales-credito-internacional",
-    "titulo": "Villa Paranacito recibirá fondos clave para infraestructura vial tras la aprobación de un crédito internacional",
-    "copete": "El gobierno provincial confirmó la asignación de recursos provenientes de un financiamiento de 27,5 millones de dólares destinados a mejorar los caminos y accesos en el departamento Islas del Ibicuy.",
-    "categoria": "Obras y Servicios",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Obras viales",
-      "Caminos",
-      "Infraestructura"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 12,
-    "fecha_publicacion": "18 de Diciembre de 2026, 04:02 hs",
-    "fecha_ultima_actualizacion": "18 de Diciembre de 2026, 20:20 hs",
-    "fecha_inicio_iso": "2026-12-18T04:02:31.970654",
-    "fecha_ultima_actualizacion_iso": "2026-12-18T20:20:12.176276",
-    "resumen_whatsapp": "🚧 ¡Buenas noticias para Villa Paranacito! Destinan fondos internacionales para mejorar caminos y la conectividad vial en el Delta. 🛣️"
   },
   {
     "acontecimiento_id": "2026-12-18-villa-paranacito-alerta-por-crecida-de-rios-en",

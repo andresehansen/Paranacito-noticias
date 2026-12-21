@@ -1,48 +1,48 @@
 {
-  "ultima_actualizacion": "21/12/2026 04:53",
-  "timestamp_iso": "2026-12-21T04:53:55.961847",
+  "ultima_actualizacion": "21/12/2026 17:36",
+  "timestamp_iso": "2026-12-21T17:36:30.047290",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 22,
-    "sensacion_termica": 25,
-    "humedad": 84,
-    "viento_velocidad_kmh": 7,
-    "viento_direccion": "ENE",
-    "presion_hpa": 1011,
-    "descripcion": "Parcialmente nublado",
-    "icono": "⛅",
+    "temperatura": 33,
+    "sensacion_termica": 39,
+    "humedad": 55,
+    "viento_velocidad_kmh": 12,
+    "viento_direccion": "NNO",
+    "presion_hpa": 1006,
+    "descripcion": "Nublado",
+    "icono": "☁️",
     "pronostico_extendido": [
       {
         "fecha": "2026-12-21",
         "temp_max": 34,
-        "temp_min": 22,
-        "prob_lluvia": 86,
+        "temp_min": 23,
+        "prob_lluvia": 90,
         "descripcion": "Tormenta eléctrica",
         "icono": "⚡"
       },
       {
         "fecha": "2026-12-22",
-        "temp_max": 32,
-        "temp_min": 23,
-        "prob_lluvia": 82,
-        "descripcion": "Tormenta eléctrica",
-        "icono": "⚡"
-      },
-      {
-        "fecha": "2026-12-23",
-        "temp_max": 29,
+        "temp_max": 28,
         "temp_min": 22,
-        "prob_lluvia": 85,
+        "prob_lluvia": 86,
         "descripcion": "Tormenta con granizo",
         "icono": "⛈️"
       },
       {
+        "fecha": "2026-12-23",
+        "temp_max": 30,
+        "temp_min": 21,
+        "prob_lluvia": 80,
+        "descripcion": "Chaparrones leves",
+        "icono": "🌦️"
+      },
+      {
         "fecha": "2026-12-24",
-        "temp_max": 33,
-        "temp_min": 23,
-        "prob_lluvia": 55,
-        "descripcion": "Llovizna moderada",
-        "icono": "🌧️"
+        "temp_max": 32,
+        "temp_min": 22,
+        "prob_lluvia": 67,
+        "descripcion": "Tormenta con granizo",
+        "icono": "⛈️"
       }
     ]
   },
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-21 04:53"
+    "actualizado": "2026-12-21 17:36"
   }
 }

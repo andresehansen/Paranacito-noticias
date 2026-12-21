@@ -38,6 +38,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.eldiario.com.ar/2026/12/20/ubajay-un-joven-de-21-anos-grave-tras-chocar-su-moto-con-una-hilux/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3fp0TliTVYAHd2nLqewkNg",
       "fecha_consulta": "2026-12-20T19:53:05.088909"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88466435&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0tIOVsZJBiSKXJ2FBheqCT",
+      "fecha_consulta": "2026-12-21T17:37:13.748040"
     }
   ],
   "cronologia_actualizaciones": [
@@ -54,16 +59,24 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Ubajay: un joven de 21 años, grave tras chocar su moto con una Hilux - El Diario Paraná",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "17:37",
+      "fecha": "2026-12-21",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Motociclista grave tras chocar contra una camioneta en Ubajay - Examedia",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "c6a498072eecff2043ce6ee0742631ef83114eabbd144d23678fc93040e67dd8",
-    "a050a8be2619edd236d789aa33156ad1bc37663f6a1a96d4a43ea522479f7e6e"
+    "a050a8be2619edd236d789aa33156ad1bc37663f6a1a96d4a43ea522479f7e6e",
+    "9024b9d1bfd274d906779227fdd65c131dd9747fecfdd07d5d3d0fdfa5b42865"
   ],
   "fecha_iso": "2026-12-20T14:13:10.371396",
   "fecha_inicio_iso": "2026-12-20T14:13:10.371396",
-  "fecha_ultima_actualizacion_iso": "2026-12-20T19:53:05.088909",
+  "fecha_ultima_actualizacion_iso": "2026-12-21T17:37:13.748040",
   "fecha_publicacion": "20 de Diciembre de 2026, 14:13 hs",
-  "fecha_ultima_actualizacion": "20 de Diciembre de 2026, 19:53 hs",
+  "fecha_ultima_actualizacion": "21 de Diciembre de 2026, 17:37 hs",
   "archivo": "2026-12-20-vecino-de-villa-paranacito-herido-en-choque-en.json"
 }
