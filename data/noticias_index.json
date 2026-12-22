@@ -1,5 +1,33 @@
 [
   {
+    "acontecimiento_id": "2026-12-22-impacto-debate-cabotaje-congreso-villa-paranacito",
+    "slug": "impacto-debate-cabotaje-congreso-villa-paranacito",
+    "titulo": "Impacto del debate sobre cabotaje en el Congreso para la logística fluvial de Villa Paranacito",
+    "copete": "El debate legislativo en torno a la apertura del cabotaje genera expectativas en Villa Paranacito y el Delta de Entre Ríos por su posible impacto en los costos del transporte fluvial.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Cabotaje fluvial",
+      "Transporte por agua",
+      "Economia isleña"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "22 de Diciembre de 2026, 18:47 hs",
+    "fecha_ultima_actualizacion": "22 de Diciembre de 2026, 18:47 hs",
+    "fecha_inicio_iso": "2026-12-22T18:47:57.938053",
+    "fecha_ultima_actualizacion_iso": "2026-12-22T18:47:57.938053",
+    "resumen_whatsapp": "🚤 Analizan en Villa Paranacito el impacto del debate sobre cabotaje fluvial en el Congreso y su efecto en los costos logísticos del Delta."
+  },
+  {
     "acontecimiento_id": "2026-12-20-vecino-de-villa-paranacito-herido-en-choque-en",
     "slug": "vecino-de-villa-paranacito-herido-en-choque-en",
     "titulo": "Grave accidente en rutas entrerrianas: un vecino de Villa Paranacito protagonizó una colisión en moto",
