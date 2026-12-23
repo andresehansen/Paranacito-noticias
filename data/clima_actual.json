@@ -1,48 +1,48 @@
 {
-  "ultima_actualizacion": "23/12/2026 00:15",
-  "timestamp_iso": "2026-12-23T00:15:15.774807",
+  "ultima_actualizacion": "23/12/2026 11:11",
+  "timestamp_iso": "2026-12-23T11:11:21.428045",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 24,
-    "sensacion_termica": 28,
-    "humedad": 99,
-    "viento_velocidad_kmh": 10,
-    "viento_direccion": "S",
-    "presion_hpa": 1005,
-    "descripcion": "Chaparrones leves",
-    "icono": "🌦️",
+    "temperatura": 22,
+    "sensacion_termica": 26,
+    "humedad": 96,
+    "viento_velocidad_kmh": 7,
+    "viento_direccion": "N",
+    "presion_hpa": 1003,
+    "descripcion": "Tormenta eléctrica",
+    "icono": "⚡",
     "pronostico_extendido": [
       {
-        "fecha": "2026-12-22",
-        "temp_max": 32,
-        "temp_min": 23,
-        "prob_lluvia": 98,
+        "fecha": "2026-12-23",
+        "temp_max": 28,
+        "temp_min": 21,
+        "prob_lluvia": 77,
         "descripcion": "Tormenta con granizo",
         "icono": "⛈️"
       },
       {
-        "fecha": "2026-12-23",
-        "temp_max": 30,
+        "fecha": "2026-12-24",
+        "temp_max": 31,
         "temp_min": 22,
-        "prob_lluvia": 84,
+        "prob_lluvia": 73,
         "descripcion": "Tormenta eléctrica",
         "icono": "⚡"
       },
       {
-        "fecha": "2026-12-24",
-        "temp_max": 32,
-        "temp_min": 23,
-        "prob_lluvia": 65,
-        "descripcion": "Tormenta con granizo",
-        "icono": "⛈️"
+        "fecha": "2026-12-25",
+        "temp_max": 28,
+        "temp_min": 21,
+        "prob_lluvia": 81,
+        "descripcion": "Tormenta eléctrica",
+        "icono": "⚡"
       },
       {
-        "fecha": "2026-12-25",
-        "temp_max": 26,
-        "temp_min": 22,
-        "prob_lluvia": 71,
-        "descripcion": "Tormenta con granizo",
-        "icono": "⛈️"
+        "fecha": "2026-12-26",
+        "temp_max": 29,
+        "temp_min": 18,
+        "prob_lluvia": 41,
+        "descripcion": "Mayormente despejado",
+        "icono": "🌤️"
       }
     ]
   },
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-23 00:15"
+    "actualizado": "2026-12-23 11:11"
   }
 }
