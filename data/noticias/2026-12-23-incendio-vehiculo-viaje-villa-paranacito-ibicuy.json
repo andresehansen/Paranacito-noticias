@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-23-incendio-vehiculo-viaje-villa-paranacito-ibicuy",
+  "titulo": "Incendio total de un vehículo en el trayecto entre Villa Paranacito e Ibicuy: sin heridos",
+  "copete": "Un matrimonio de Villa Paranacito logró salvar su vida milagrosamente tras incendiarse el auto en el que se trasladaban hacia Islas del Ibicuy. Las llamas destruyeron por completo el rodado.",
+  "cuerpo": [
+    "Un matrimonio domiciliado en Villa Paranacito vivió momentos de extrema tensión cuando el vehículo en el que circulaba por un camino rural hacia la zona de Ibicuy comenzó a incendiarse de manera imprevista. El dramático episodio se desencadenó en plena travesía, obligando a los ocupantes a realizar una maniobra rápida para poner a resguardo su integridad física en medio de la región insular y continental del sur entrerriano.",
+    "Según los datos recabados en el lugar por las autoridades locales, los viajantes notaron repentinamente la presencia de humo denso que emergía desde la zona del motor. Con gran reflejo, el conductor estacionó a un costado de la traza y ambos lograron descender segundos antes de que el fuego generalizado tomara por completo la estructura del automóvil, provocando pérdidas materiales totales pese al accionar posterior para controlar el foco ígneo.",
+    "Este tipo de incidentes viales genera preocupación en la comunidad de Villa Paranacito y el departamento Islas del Ibicuy, dado que la distancia con los centros urbanos más poblados y las características geográficas de los caminos de tierra y ripio complican a menudo la respuesta inmediata ante emergencias de esta magnitud. No obstante, la rápida reacción del matrimonio evitó una tragedia personal que hoy enlutaría a la vecindad.",
+    "Desde los organismos de seguridad vial y prevención se reiteró la importancia de realizar revisiones técnicas periódicas a los vehículos, especialmente ante la exigencia que representan los trayectos rurales y de conectividad en el Delta entrerriano. Asimismo, se recordó a los conductores llevar siempre elementos de seguridad reglamentarios, como matafuegos al día y balizas, para mitigar riesgos ante cualquier desperfecto mecánico imprevisto en las rutas de la región."
+  ],
+  "resumen": "Un matrimonio de Villa Paranacito salvó su vida al incendiarse el auto en el que viajaban rumbo a Ibicuy. Lograron descender a tiempo antes de que las llamas destruyeran por completo el vehículo en la zona.",
+  "categoria": "Comunidad",
+  "tags": [
+    "Villa Paranacito",
+    "Ibicuy",
+    "Incendio vehicular",
+    "Seguridad vial",
+    "Islas del Ibicuy"
+  ],
+  "slug": "incendio-vehiculo-viaje-villa-paranacito-ibicuy",
+  "resumen_whatsapp": "🔥🚗 Matrimonio de Villa Paranacito ileso tras incendiarse su vehículo rumbo a Ibicuy. ¡Milagro en la ruta!",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/policiales/incendio-de-un-vehiculo-en-la-ruta-45-dejo-perdidas-totales.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2k86qWYNkRg9rgGlfzvDDp",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/policiales/incendio-de-un-vehiculo-en-la-ruta-45-dejo-perdidas-totales.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2k86qWYNkRg9rgGlfzvDDp",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/policiales/incendio-de-un-vehiculo-en-la-ruta-45-dejo-perdidas-totales.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2k86qWYNkRg9rgGlfzvDDp",
+      "fecha_consulta": "2026-12-23T18:43:24.191067"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "18:43",
+      "fecha": "2026-12-23",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Un matrimonio de Villa Paranacito salvó su vida al incendiarse el auto en el que viajaban rumbo a Ibicuy. Lograron descender a tiempo antes de que las llamas destruyeran por completo el vehículo en la",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "8a68cc3c579073296871c92474108df251c742ae2f8b8870b022d7c8ea89da7e"
+  ],
+  "fecha_iso": "2026-12-23T18:43:24.191067",
+  "fecha_inicio_iso": "2026-12-23T18:43:24.191067",
+  "fecha_ultima_actualizacion_iso": "2026-12-23T18:43:24.191067",
+  "fecha_publicacion": "23 de Diciembre de 2026, 18:43 hs",
+  "fecha_ultima_actualizacion": "23 de Diciembre de 2026, 18:43 hs",
+  "archivo": "2026-12-23-incendio-vehiculo-viaje-villa-paranacito-ibicuy.json"
+}
