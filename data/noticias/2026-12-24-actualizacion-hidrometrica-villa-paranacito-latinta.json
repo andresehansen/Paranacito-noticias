@@ -1,0 +1,57 @@
+{
+  "acontecimiento_id": "2026-12-24-actualizacion-hidrometrica-villa-paranacito-latinta",
+  "titulo": "Actualización hidrométrica: Monitoreo constante del nivel del río en Villa Paranacito y la zona de Latinta",
+  "copete": "Prefectura Naval y Defensa Civil mantienen el seguimiento de las alturas hidrométricas en los cursos de agua que afectan directamente a los pobladores y productores del Delta de Islas del Ibicuy.",
+  "cuerpo": [
+    "Las mediciones de la altura de los ríos en la zona de Latinta y los principales arroyos de Villa Paranacito cobran vital importancia por estos días para la comunidad del sur entrerriano. El monitoreo hidrométrico permanente permite anticiparse a las variaciones en el régimen fluvial, un factor determinante para la navegación comercial, el transporte escolar y la vida cotidiana de las familias isleñas.",
+    "Autoridades locales y referentes de la zona insular recuerdan la importancia de mantenerse informados a través de los canales oficiales de Prefectura Naval Argentina y el Municipio de Villa Paranacito. Las oscilaciones en el caudal, influenciadas por las sudestadas y el régimen de lluvias en altos paranás, impactan de manera directa en los muelles, bajadas de lanchas y caminos rurales del departamento Islas del Ibicuy.",
+    "Para los productores forestales, apícolas y ganaderos del Delta entrerriano, conocer con precisión el estado hidrométrico resulta indispensable para planificar las tareas de traslado de hacienda, la cosecha y el movimiento de insumos por agua. Asimismo, los pobladores que dependen de las embarcaciones de pasajeros y carga deben extremar las precauciones ante posibles bajantes o repuntes repentinos.",
+    "Se recomienda a los vecinos y navegantes consultar los reportes diarios antes de zarpar y reportar cualquier emergencia a los números de guardia locales. El municipio continúa reforzando las tareas de asistencia y prevención en articulación con las juntas de gobierno y los parajes más vulnerables de la región."
+  ],
+  "resumen": "Monitoreo constante de la altura del río en Villa Paranacito y Latinta. Autoridades piden precaución a isleños y productores ante las variaciones hidrométricas en el Delta.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Latinta",
+    "Islas del Ibicuy",
+    "Delta",
+    "Altura del Rio",
+    "Prefectura"
+  ],
+  "slug": "actualizacion-hidrometrica-villa-paranacito-latinta",
+  "resumen_whatsapp": "🌊 Reporte de altura del río en Villa Paranacito y Latinta: mirá las recomendaciones para isleños y navegantes. 🚤",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google News (Agrofy News)",
+  "fuente_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04dDNjajlrbzI2dU96MVFoMG9BREM3dnIzVzQ2VWpROXZuOHU1Y2V6M1BpLXUtbml0T1RJWUsyREl1TDAxU3o5MDNLOTdlUmVwOTUtbkRRRk10aHJzOUxZX3c1UGJGZWRuRERWMElYMA?oc=5",
+  "url_original": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04dDNjajlrbzI2dU96MVFoMG9BREM3dnIzVzQ2VWpROXZuOHU1Y2V6M1BpLXUtbml0T1RJWUsyREl1TDAxU3o5MDNLOTdlUmVwOTUtbkRRRk10aHJzOUxZX3c1UGJGZWRuRERWMElYMA?oc=5",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google News (Agrofy News)",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04dDNjajlrbzI2dU96MVFoMG9BREM3dnIzVzQ2VWpROXZuOHU1Y2V6M1BpLXUtbml0T1RJWUsyREl1TDAxU3o5MDNLOTdlUmVwOTUtbkRRRk10aHJzOUxZX3c1UGJGZWRuRERWMElYMA?oc=5",
+      "fecha_consulta": "2026-12-24T11:16:57.727389"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "11:16",
+      "fecha": "2026-12-24",
+      "fuente": "Google News (Agrofy News)",
+      "dato": "Monitoreo constante de la altura del río en Villa Paranacito y Latinta. Autoridades piden precaución a isleños y productores ante las variaciones hidrométricas en el Delta.",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "9c58560b324bb34dafccc745f4a35ff7971f04d332f164666f40babb7deaf211"
+  ],
+  "fecha_iso": "2026-12-24T11:16:57.727389",
+  "fecha_inicio_iso": "2026-12-24T11:16:57.727389",
+  "fecha_ultima_actualizacion_iso": "2026-12-24T11:16:57.727389",
+  "fecha_publicacion": "24 de Diciembre de 2026, 11:16 hs",
+  "fecha_ultima_actualizacion": "24 de Diciembre de 2026, 11:16 hs",
+  "archivo": "2026-12-24-actualizacion-hidrometrica-villa-paranacito-latinta.json"
+}

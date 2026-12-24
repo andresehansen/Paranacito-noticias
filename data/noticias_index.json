@@ -1,5 +1,62 @@
 [
   {
+    "acontecimiento_id": "2026-12-24-actualizacion-hidrometrica-villa-paranacito-latinta",
+    "slug": "actualizacion-hidrometrica-villa-paranacito-latinta",
+    "titulo": "Actualización hidrométrica: Monitoreo constante del nivel del río en Villa Paranacito y la zona de Latinta",
+    "copete": "Prefectura Naval y Defensa Civil mantienen el seguimiento de las alturas hidrométricas en los cursos de agua que afectan directamente a los pobladores y productores del Delta de Islas del Ibicuy.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Latinta",
+      "Islas del Ibicuy",
+      "Delta",
+      "Altura del Rio",
+      "Prefectura"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google News (Agrofy News)"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "24 de Diciembre de 2026, 11:16 hs",
+    "fecha_ultima_actualizacion": "24 de Diciembre de 2026, 11:16 hs",
+    "fecha_inicio_iso": "2026-12-24T11:16:57.727389",
+    "fecha_ultima_actualizacion_iso": "2026-12-24T11:16:57.727389",
+    "resumen_whatsapp": "🌊 Reporte de altura del río en Villa Paranacito y Latinta: mirá las recomendaciones para isleños y navegantes. 🚤"
+  },
+  {
+    "acontecimiento_id": "2026-12-24-defensas-contra-inundaciones-villa-paranacito-agenda",
+    "slug": "defensas-contra-inundaciones-villa-paranacito-agenda",
+    "titulo": "Avanzan los proyectos de defensas contra inundaciones para Villa Paranacito en la agenda nacional",
+    "copete": "En medio de los debates políticos recientes que interpelan a la provincia, se confirmó que las obras de defensa contra inundaciones para Villa Paranacito continúan dentro de los proyectos prioritarios de infraestructura.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "Defensas",
+      "Islas del Ibicuy",
+      "Obras Públicas",
+      "Delta de Entre Ríos"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "24 de Diciembre de 2026, 11:16 hs",
+    "fecha_ultima_actualizacion": "24 de Diciembre de 2026, 11:16 hs",
+    "fecha_inicio_iso": "2026-12-24T11:16:54.757674",
+    "fecha_ultima_actualizacion_iso": "2026-12-24T11:16:54.757674",
+    "resumen_whatsapp": "🌊 Urgente para el Delta: ratifican la importancia de las obras de defensas contra inundaciones en Villa Paranacito."
+  },
+  {
     "acontecimiento_id": "2026-12-23-fermin-tristan-balance-2026-proyeccion-2027-villa-paranacito",
     "slug": "fermin-tristan-balance-2026-proyeccion-2027-villa-paranacito",
     "titulo": "Fermín Tristán traza un balance de gestión y proyecta un 2027 de desarrollo para Villa Paranacito",
