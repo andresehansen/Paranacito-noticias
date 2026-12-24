@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/82104&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3L9BUsVM-EXsWHFB6lch3A",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/82104&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3L9BUsVM-EXsWHFB6lch3A",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Media",
   "es_alerta": false,
   "requiere_revision": false,
@@ -33,6 +33,16 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/82104&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3L9BUsVM-EXsWHFB6lch3A",
       "fecha_consulta": "2026-12-23T18:43:16.456289"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88486991&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2VEPUhGhbfF-sucmicr8E8",
+      "fecha_consulta": "2026-12-24T15:27:32.414579"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88484272&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw04yYgpFpRUNylAXpoVsiG_",
+      "fecha_consulta": "2026-12-24T15:27:39.362504"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +52,31 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "La obra social provincial reforzó la atención odontológica en Villa Paranacito y el departamento Islas del Ibicuy con un plantel de 60 profesionales activos. La medida busca mejorar el acceso a la sal",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "15:27",
+      "fecha": "2026-12-24",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se menciona que la OSER (Obra Social de Entre Ríos) está trabajando para extender la atención a Santa Elena, Rosario del Tala y prevé activar consultorios propios en General Ramírez.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "15:27",
+      "fecha": "2026-12-24",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se menciona la ampliación de la cartilla a nivel provincial e incluye nuevas localidades como Santa Elena y Rosario del Tala, además de Villa Paranacito.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "1eb54dabc8f2fede3caa6c2c57d0327ccc31ce1fa2e11366281b37299fd10b49"
+    "1eb54dabc8f2fede3caa6c2c57d0327ccc31ce1fa2e11366281b37299fd10b49",
+    "0251237639b9dea9606d9336ae84a70ab5b471e4b3e640b32aeb02fa73df2e3c",
+    "5386f053efe501608dc9958178ec61eb01745045b078e77fe8a9ece27fc5304b"
   ],
   "fecha_iso": "2026-12-23T18:43:16.456289",
   "fecha_inicio_iso": "2026-12-23T18:43:16.456289",
-  "fecha_ultima_actualizacion_iso": "2026-12-23T18:43:16.456289",
+  "fecha_ultima_actualizacion_iso": "2026-12-24T15:27:39.362504",
   "fecha_publicacion": "23 de Diciembre de 2026, 18:43 hs",
-  "fecha_ultima_actualizacion": "23 de Diciembre de 2026, 18:43 hs",
+  "fecha_ultima_actualizacion": "24 de Diciembre de 2026, 15:27 hs",
   "archivo": "2026-12-23-obra-social-refuerza-atencion-odontologica-villa-paranacito.json"
 }

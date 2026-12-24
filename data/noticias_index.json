@@ -1,5 +1,35 @@
 [
   {
+    "acontecimiento_id": "2026-12-23-obra-social-refuerza-atencion-odontologica-villa-paranacito",
+    "slug": "obra-social-refuerza-atencion-odontologica-villa-paranacito",
+    "titulo": "La obra social provincial refuerza la atención odontológica en Villa Paranacito con 60 profesionales activos",
+    "copete": "La prestadora de salud implementa mejoras en el servicio odontológico para los afiliados del departamento Islas del Ibicuy, garantizando mayor cobertura territorial en la zona.",
+    "categoria": "Salud y Educación",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Salud",
+      "Odontología",
+      "Obra Social"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 3,
+    "fecha_publicacion": "23 de Diciembre de 2026, 18:43 hs",
+    "fecha_ultima_actualizacion": "24 de Diciembre de 2026, 15:27 hs",
+    "fecha_inicio_iso": "2026-12-23T18:43:16.456289",
+    "fecha_ultima_actualizacion_iso": "2026-12-24T15:27:39.362504",
+    "resumen_whatsapp": "🦷 Refuerzan la atención odontológica en Villa Paranacito con 60 profesionales activos para beneficiar a los afiliados isleños. 🏥"
+  },
+  {
     "acontecimiento_id": "2026-12-24-actualizacion-hidrometrica-villa-paranacito-latinta",
     "slug": "actualizacion-hidrometrica-villa-paranacito-latinta",
     "titulo": "Actualización hidrométrica: Monitoreo constante del nivel del río en Villa Paranacito y la zona de Latinta",
@@ -113,34 +143,6 @@
     "fecha_inicio_iso": "2026-12-23T18:43:24.191067",
     "fecha_ultima_actualizacion_iso": "2026-12-23T18:43:24.191067",
     "resumen_whatsapp": "🔥🚗 Matrimonio de Villa Paranacito ileso tras incendiarse su vehículo rumbo a Ibicuy. ¡Milagro en la ruta!"
-  },
-  {
-    "acontecimiento_id": "2026-12-23-obra-social-refuerza-atencion-odontologica-villa-paranacito",
-    "slug": "obra-social-refuerza-atencion-odontologica-villa-paranacito",
-    "titulo": "La obra social provincial refuerza la atención odontológica en Villa Paranacito con 60 profesionales activos",
-    "copete": "La prestadora de salud implementa mejoras en el servicio odontológico para los afiliados del departamento Islas del Ibicuy, garantizando mayor cobertura territorial en la zona.",
-    "categoria": "Salud y Educación",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Salud",
-      "Odontología",
-      "Obra Social"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "23 de Diciembre de 2026, 18:43 hs",
-    "fecha_ultima_actualizacion": "23 de Diciembre de 2026, 18:43 hs",
-    "fecha_inicio_iso": "2026-12-23T18:43:16.456289",
-    "fecha_ultima_actualizacion_iso": "2026-12-23T18:43:16.456289",
-    "resumen_whatsapp": "🦷 Refuerzan la atención odontológica en Villa Paranacito con 60 profesionales activos para beneficiar a los afiliados isleños. 🏥"
   },
   {
     "acontecimiento_id": "2026-12-22-impacto-debate-cabotaje-congreso-villa-paranacito",
