@@ -1,48 +1,48 @@
 {
-  "ultima_actualizacion": "25/12/2026 05:46",
-  "timestamp_iso": "2026-12-25T05:46:01.210279",
+  "ultima_actualizacion": "25/12/2026 15:28",
+  "timestamp_iso": "2026-12-25T15:28:59.799125",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 23,
-    "sensacion_termica": 27,
-    "humedad": 93,
-    "viento_velocidad_kmh": 8,
+    "temperatura": 30,
+    "sensacion_termica": 33,
+    "humedad": 67,
+    "viento_velocidad_kmh": 21,
     "viento_direccion": "NE",
-    "presion_hpa": 1007,
-    "descripcion": "Cielo despejado",
-    "icono": "☀️",
+    "presion_hpa": 1003,
+    "descripcion": "Llovizna leve",
+    "icono": "🌦️",
     "pronostico_extendido": [
       {
         "fecha": "2026-12-25",
         "temp_max": 30,
         "temp_min": 22,
         "prob_lluvia": 97,
-        "descripcion": "Tormenta con granizo",
-        "icono": "⛈️"
+        "descripcion": "Tormenta eléctrica",
+        "icono": "⚡"
       },
       {
         "fecha": "2026-12-26",
-        "temp_max": 28,
+        "temp_max": 29,
         "temp_min": 18,
-        "prob_lluvia": 86,
-        "descripcion": "Chaparrones leves",
+        "prob_lluvia": 84,
+        "descripcion": "Llovizna leve",
         "icono": "🌦️"
       },
       {
         "fecha": "2026-12-27",
         "temp_max": 29,
-        "temp_min": 16,
+        "temp_min": 17,
         "prob_lluvia": 0,
-        "descripcion": "Parcialmente nublado",
-        "icono": "⛅"
+        "descripcion": "Mayormente despejado",
+        "icono": "🌤️"
       },
       {
         "fecha": "2026-12-28",
         "temp_max": 28,
-        "temp_min": 16,
-        "prob_lluvia": 0,
-        "descripcion": "Cielo despejado",
-        "icono": "☀️"
+        "temp_min": 17,
+        "prob_lluvia": 2,
+        "descripcion": "Mayormente despejado",
+        "icono": "🌤️"
       }
     ]
   },
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-25 05:46"
+    "actualizado": "2026-12-25 15:28"
   }
 }

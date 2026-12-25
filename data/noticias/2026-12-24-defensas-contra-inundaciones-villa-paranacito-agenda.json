@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88488569&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1gGyfA9yQaIbIYa6j4prBX",
       "fecha_consulta": "2026-12-24T11:16:54.757674"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://entremediosweb.com/bordet-reclamo-a-nacion-las-obras-de-entre-rios-que-figuran-en-el-acuerdo-de-2024/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3rKSxPruMZ-1ThJqPcHPKE",
+      "fecha_consulta": "2026-12-25T15:29:36.169361"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Las obras de defensas contra inundaciones para Villa Paranacito se mantienen en la agenda de proyectos prioritarios. Su concreción es vital para la seguridad urbana y el desarrollo productivo de todo ",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "15:29",
+      "fecha": "2026-12-25",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El exgobernador Bordet reclamó formalmente a Nación por estas obras, mencionando específicamente un acuerdo firmado en el año 2024 que las respaldaría.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "36fb0d12c7a9721ff2deca0a3b1f1d3d9822348cbad72fed4d7b13adf2bba566"
+    "36fb0d12c7a9721ff2deca0a3b1f1d3d9822348cbad72fed4d7b13adf2bba566",
+    "7f8814aa10cfe67c0a08fe9b48c9963023f4fb4d7fbddde4360acca7d51d0fd0"
   ],
   "fecha_iso": "2026-12-24T11:16:54.757674",
   "fecha_inicio_iso": "2026-12-24T11:16:54.757674",
-  "fecha_ultima_actualizacion_iso": "2026-12-24T11:16:54.757674",
+  "fecha_ultima_actualizacion_iso": "2026-12-25T15:29:36.169361",
   "fecha_publicacion": "24 de Diciembre de 2026, 11:16 hs",
-  "fecha_ultima_actualizacion": "24 de Diciembre de 2026, 11:16 hs",
+  "fecha_ultima_actualizacion": "25 de Diciembre de 2026, 15:29 hs",
   "archivo": "2026-12-24-defensas-contra-inundaciones-villa-paranacito-agenda.json"
 }

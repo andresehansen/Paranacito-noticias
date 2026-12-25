@@ -1,0 +1,55 @@
+{
+  "acontecimiento_id": "2026-12-25-alerta-meteorologica-villa-paranacito-tormentas-delta",
+  "titulo": "Alerta meteorológica en Villa Paranacito y el sur de Entre Ríos: recomendaciones ante el pronóstico de tormentas",
+  "copete": "El Servicio Meteorológico Nacional emitió advertencias para la región del Delta e Islas del Ibicuy, instando a los vecinos a extremar las medidas de precaución ante la posible llegada de fenómenos severos.",
+  "cuerpo": [
+    "Villa Paranacito y toda la región del sur entrerriano se encuentran bajo estrecha vigilancia meteorológica tras la emisión de avisos por parte de los organismos de control del clima. Aunque los reportes oficiales varían por franjas horarias y zonas, la inestabilidad atmosférica se hace sentir en el Delta, con una alta probabilidad de precipitaciones y ráfagas de viento que podrían afectar la normal circulación fluvial y terrestre en el departamento Islas del Ibicuy.",
+    "Desde Defensa Civil y las autoridades locales se monitorea de manera constante la evolución del frente de tormenta para anticiparse a cualquier inconveniente. Los especialistas recuerdan que las características geográficas de nuestra zona insular y ribereña demandan una atención especial frente a fenómenos meteorológicos adversos, dado que la crecida repentina de arroyos o la intensidad del viento impactan de forma directa en los muelles y amarras.",
+    "Para los habitantes de las islas y los pobladores urbanos de Villa Paranacito, estas alertas implican revisar el estado de las amarras, asegurar objetos sueltos en los patios y muelles, y prever demoras en el transporte fluvial de pasajeros y cargas. Asimismo, se solicita a los productores y trabajadores de la zona rural y apícola tomar los recaudos necesarios para proteger sus bienes y herramientas de trabajo ante posibles descargas eléctricas.",
+    "Se recomienda a la comunidad mantenerse informada exclusivamente a través de los canales oficiales del municipio, Prefectura Naval Argentina y el Servicio Meteorológico Nacional. Ante cualquier emergencia náutica o terrestre, los vecinos pueden comunicarse con los números de guardia locales para recibir asistencia inmediata por parte de las fuerzas vivas de la región."
+  ],
+  "resumen": "El sur de Entre Ríos y Villa Paranacito se mantienen bajo alerta por inestabilidad climática. Autoridades locales recomiendan asegurar amarras y extremar cuidados ante posibles tormentas severas en el Delta.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Alerta Meteorológica",
+    "Islas del Ibicuy",
+    "Clima Delta"
+  ],
+  "slug": "alerta-meteorologica-villa-paranacito-tormentas-delta",
+  "resumen_whatsapp": "⚠️ Alerta climática en Villa Paranacito y el Delta: recomendaciones y cuidados ante el pronóstico de tormentas 🌧️",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.datoposta.com/alerta-amarilla-por-tormentas-en-mercedes-y-la-region/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw02SvNSHsqr9ra1z8-Y-Xp6",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.datoposta.com/alerta-amarilla-por-tormentas-en-mercedes-y-la-region/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw02SvNSHsqr9ra1z8-Y-Xp6",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.datoposta.com/alerta-amarilla-por-tormentas-en-mercedes-y-la-region/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw02SvNSHsqr9ra1z8-Y-Xp6",
+      "fecha_consulta": "2026-12-25T15:29:35.188545"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "15:29",
+      "fecha": "2026-12-25",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El sur de Entre Ríos y Villa Paranacito se mantienen bajo alerta por inestabilidad climática. Autoridades locales recomiendan asegurar amarras y extremar cuidados ante posibles tormentas severas en el",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "9361be2c420b53b5825805102ed27b2c7370de6ef6ad7a0e5cb6801a8e566c18"
+  ],
+  "fecha_iso": "2026-12-25T15:29:35.188545",
+  "fecha_inicio_iso": "2026-12-25T15:29:35.188545",
+  "fecha_ultima_actualizacion_iso": "2026-12-25T15:29:35.188545",
+  "fecha_publicacion": "25 de Diciembre de 2026, 15:29 hs",
+  "fecha_ultima_actualizacion": "25 de Diciembre de 2026, 15:29 hs",
+  "archivo": "2026-12-25-alerta-meteorologica-villa-paranacito-tormentas-delta.json"
+}

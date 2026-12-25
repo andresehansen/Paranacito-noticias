@@ -1,5 +1,61 @@
 [
   {
+    "acontecimiento_id": "2026-12-24-defensas-contra-inundaciones-villa-paranacito-agenda",
+    "slug": "defensas-contra-inundaciones-villa-paranacito-agenda",
+    "titulo": "Avanzan los proyectos de defensas contra inundaciones para Villa Paranacito en la agenda nacional",
+    "copete": "En medio de los debates políticos recientes que interpelan a la provincia, se confirmó que las obras de defensa contra inundaciones para Villa Paranacito continúan dentro de los proyectos prioritarios de infraestructura.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "Defensas",
+      "Islas del Ibicuy",
+      "Obras Públicas",
+      "Delta de Entre Ríos"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "24 de Diciembre de 2026, 11:16 hs",
+    "fecha_ultima_actualizacion": "25 de Diciembre de 2026, 15:29 hs",
+    "fecha_inicio_iso": "2026-12-24T11:16:54.757674",
+    "fecha_ultima_actualizacion_iso": "2026-12-25T15:29:36.169361",
+    "resumen_whatsapp": "🌊 Urgente para el Delta: ratifican la importancia de las obras de defensas contra inundaciones en Villa Paranacito."
+  },
+  {
+    "acontecimiento_id": "2026-12-25-alerta-meteorologica-villa-paranacito-tormentas-delta",
+    "slug": "alerta-meteorologica-villa-paranacito-tormentas-delta",
+    "titulo": "Alerta meteorológica en Villa Paranacito y el sur de Entre Ríos: recomendaciones ante el pronóstico de tormentas",
+    "copete": "El Servicio Meteorológico Nacional emitió advertencias para la región del Delta e Islas del Ibicuy, instando a los vecinos a extremar las medidas de precaución ante la posible llegada de fenómenos severos.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Alerta Meteorológica",
+      "Islas del Ibicuy",
+      "Clima Delta"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "25 de Diciembre de 2026, 15:29 hs",
+    "fecha_ultima_actualizacion": "25 de Diciembre de 2026, 15:29 hs",
+    "fecha_inicio_iso": "2026-12-25T15:29:35.188545",
+    "fecha_ultima_actualizacion_iso": "2026-12-25T15:29:35.188545",
+    "resumen_whatsapp": "⚠️ Alerta climática en Villa Paranacito y el Delta: recomendaciones y cuidados ante el pronóstico de tormentas 🌧️"
+  },
+  {
     "acontecimiento_id": "2026-12-23-obra-social-refuerza-atencion-odontologica-villa-paranacito",
     "slug": "obra-social-refuerza-atencion-odontologica-villa-paranacito",
     "titulo": "La obra social provincial refuerza la atención odontológica en Villa Paranacito con 60 profesionales activos",
@@ -57,34 +113,6 @@
     "fecha_inicio_iso": "2026-12-24T11:16:57.727389",
     "fecha_ultima_actualizacion_iso": "2026-12-24T11:16:57.727389",
     "resumen_whatsapp": "🌊 Reporte de altura del río en Villa Paranacito y Latinta: mirá las recomendaciones para isleños y navegantes. 🚤"
-  },
-  {
-    "acontecimiento_id": "2026-12-24-defensas-contra-inundaciones-villa-paranacito-agenda",
-    "slug": "defensas-contra-inundaciones-villa-paranacito-agenda",
-    "titulo": "Avanzan los proyectos de defensas contra inundaciones para Villa Paranacito en la agenda nacional",
-    "copete": "En medio de los debates políticos recientes que interpelan a la provincia, se confirmó que las obras de defensa contra inundaciones para Villa Paranacito continúan dentro de los proyectos prioritarios de infraestructura.",
-    "categoria": "Obras y Servicios",
-    "tags": [
-      "Villa Paranacito",
-      "Defensas",
-      "Islas del Ibicuy",
-      "Obras Públicas",
-      "Delta de Entre Ríos"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "24 de Diciembre de 2026, 11:16 hs",
-    "fecha_ultima_actualizacion": "24 de Diciembre de 2026, 11:16 hs",
-    "fecha_inicio_iso": "2026-12-24T11:16:54.757674",
-    "fecha_ultima_actualizacion_iso": "2026-12-24T11:16:54.757674",
-    "resumen_whatsapp": "🌊 Urgente para el Delta: ratifican la importancia de las obras de defensas contra inundaciones en Villa Paranacito."
   },
   {
     "acontecimiento_id": "2026-12-23-fermin-tristan-balance-2026-proyeccion-2027-villa-paranacito",
