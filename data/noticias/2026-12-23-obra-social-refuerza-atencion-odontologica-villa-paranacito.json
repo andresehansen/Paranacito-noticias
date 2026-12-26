@@ -43,6 +43,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88484272&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw04yYgpFpRUNylAXpoVsiG_",
       "fecha_consulta": "2026-12-24T15:27:39.362504"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88498641&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1_xb_DeSQ0zcK3Ei0-tS0l",
+      "fecha_consulta": "2026-12-26T23:26:32.654888"
     }
   ],
   "cronologia_actualizaciones": [
@@ -66,17 +71,25 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Se menciona la ampliación de la cartilla a nivel provincial e incluye nuevas localidades como Santa Elena y Rosario del Tala, además de Villa Paranacito.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "23:26",
+      "fecha": "2026-12-26",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se menciona que la ampliación de la atención odontológica con los 60 profesionales también se implementa en otras localidades como Santa Elena y Rosario del Tala, además de Villa Paranacito.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "1eb54dabc8f2fede3caa6c2c57d0327ccc31ce1fa2e11366281b37299fd10b49",
     "0251237639b9dea9606d9336ae84a70ab5b471e4b3e640b32aeb02fa73df2e3c",
-    "5386f053efe501608dc9958178ec61eb01745045b078e77fe8a9ece27fc5304b"
+    "5386f053efe501608dc9958178ec61eb01745045b078e77fe8a9ece27fc5304b",
+    "8c492a3ebc53b0a5f927f5ce09fd7ebed2bfd0d270ed2472165e960cb9008be8"
   ],
   "fecha_iso": "2026-12-23T18:43:16.456289",
   "fecha_inicio_iso": "2026-12-23T18:43:16.456289",
-  "fecha_ultima_actualizacion_iso": "2026-12-24T15:27:39.362504",
+  "fecha_ultima_actualizacion_iso": "2026-12-26T23:26:32.654888",
   "fecha_publicacion": "23 de Diciembre de 2026, 18:43 hs",
-  "fecha_ultima_actualizacion": "24 de Diciembre de 2026, 15:27 hs",
+  "fecha_ultima_actualizacion": "26 de Diciembre de 2026, 23:26 hs",
   "archivo": "2026-12-23-obra-social-refuerza-atencion-odontologica-villa-paranacito.json"
 }
