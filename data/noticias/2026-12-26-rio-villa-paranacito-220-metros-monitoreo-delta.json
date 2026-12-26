@@ -1,0 +1,69 @@
+{
+  "acontecimiento_id": "2026-12-26-rio-villa-paranacito-220-metros-monitoreo-delta",
+  "titulo": "El río en Villa Paranacito alcanza los 2,20 metros y se mantiene bajo estricto monitoreo en el Delta",
+  "copete": "El registro actual en Villa Paranacito marca una tendencia estacionaria a solo diez centímetros del nivel de alerta, mientras Prefectura y el municipio siguen de cerca la evolución hidrométrica en los ríos de las Islas del Ibicuy.",
+  "cuerpo": [
+    "La situación hidrométrica en Villa Paranacito genera atención en toda la comunidad del sur entrerriano, luego de que el hidrómetro local marcara un registro de 2,20 metros. Si bien el comportamiento actual del río muestra una tendencia estacionaria, el nivel se encuentra a tan solo diez centímetros de alcanzar la marca de alerta establecida para la zona, un umbral clave para la dinámica cotidiana del Delta.",
+    "Desde las áreas locales de defensa civil y las fuerzas de seguridad con asiento en el departamento Islas del Ibicuy se indicó que se mantiene un monitoreo constante sobre los arroyos y cursos de agua tributarios. Las mediciones se actualizan de manera permanente para anticipar cualquier variabilidad que pueda registrarse debido al ingreso de caudal desde las altas cuencas y la influencia de los vientos del sudeste en la desembocadura.",
+    "Para los vecinos, productores y docentes que transitan diariamente por los ríos y caminos isleños, este escenario obliga a extremar las precauciones en el transporte fluvial y en el resguardo de bienes en zonas bajas. La altura del río impacta directamente en las rutinas de las escuelas isleñas, el traslado de hacienda y el normal abastecimiento de los pobladores que habitan los distintos arroyos de la jurisdicción.",
+    "Las autoridades municipales y los organismos de emergencia recomiendan a la población mantenerse informada a través de los canales oficiales de Paranacito Noticias y evitar la difusión de versiones no chequeadas. Asimismo, recuerdan que ante cualquier eventualidad o necesidad de asistencia en las islas, se encuentran habilitadas las vías de comunicación habituales con Defensa Civil y la Prefectura Naval Argentina."
+  ],
+  "resumen": "El río en Villa Paranacito registró una altura de 2,20 metros con tendencia estacionaria, ubicándose a diez centímetros del nivel de alerta. Prefectura y el municipio mantienen un monitoreo permanente para garantizar la seguridad en todo el Delta.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Crecida del rio",
+    "Islas del Ibicuy",
+    "Prefectura",
+    "Delta de Entre Rios"
+  ],
+  "slug": "rio-villa-paranacito-220-metros-monitoreo-delta",
+  "resumen_whatsapp": "🌊 Villa Paranacito: el río registró 2,20 metros y está a 10 cm del nivel de alerta. Monitoreo constante en el Delta 📊",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/sociedad/crecida-de-los-rios-en-entre-rios-tres-ciudades-superaron-el-nivel-de-evacuacion.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1U9F73QiVg3FIuDRCHrAax",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/sociedad/crecida-de-los-rios-en-entre-rios-tres-ciudades-superaron-el-nivel-de-evacuacion.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1U9F73QiVg3FIuDRCHrAax",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Baja",
+  "es_alerta": false,
+  "requiere_revision": true,
+  "publicado": false,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/sociedad/crecida-de-los-rios-en-entre-rios-tres-ciudades-superaron-el-nivel-de-evacuacion.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1U9F73QiVg3FIuDRCHrAax",
+      "fecha_consulta": "2026-12-26T19:56:51.064951"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://entremediosweb.com/crecida-de-los-rios-en-entre-rios-parana-diamante-y-victoria-superaron-el-nivel-de-evacuacion/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw23hvAXO9DrZ3BCxE9UOCJ6",
+      "fecha_consulta": "2026-12-26T19:56:51.706820"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "19:56",
+      "fecha": "2026-12-26",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El río en Villa Paranacito registró una altura de 2,20 metros con tendencia estacionaria, ubicándose a diez centímetros del nivel de alerta. Prefectura y el municipio mantienen un monitoreo permanente",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "19:56",
+      "fecha": "2026-12-26",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Menciona que otros ríos en Entre Ríos (Paraná, Diamante, Victoria) superaron el nivel de evacuación y que hay subas en los ríos Gualeguay y Gualeguaychú.",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "65ec50fd5a05111f51f42c02b9eec4f38e39a971a495fa10444bc7b52abdfad2",
+    "2c108c222d62214fd66250a994565bd662208be9ec5537bffaac00e3deb822d5"
+  ],
+  "fecha_iso": "2026-12-26T19:56:51.064951",
+  "fecha_inicio_iso": "2026-12-26T19:56:51.064951",
+  "fecha_ultima_actualizacion_iso": "2026-12-26T19:56:51.706820",
+  "fecha_publicacion": "26 de Diciembre de 2026, 19:56 hs",
+  "fecha_ultima_actualizacion": "26 de Diciembre de 2026, 19:56 hs",
+  "archivo": "2026-12-26-rio-villa-paranacito-220-metros-monitoreo-delta.json"
+}

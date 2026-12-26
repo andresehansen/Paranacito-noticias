@@ -1104,34 +1104,6 @@
     "resumen_whatsapp": "🗳️ Fermín Tristán anunció su precandidatura a la intendencia de Villa Paranacito por el Partido Justicialista."
   },
   {
-    "acontecimiento_id": "2026-12-08-villa-paranacito-alerta-crecida-rio-184-metros",
-    "slug": "villa-paranacito-alerta-crecida-rio-184-metros",
-    "titulo": "Villa Paranacito en alerta: el río marca 1.84 metros y se mantiene en creciente constante en el Delta",
-    "copete": "Ante el avance del nivel del agua que ya alcanza los 1.84 metros, las autoridades y vecinos de Villa Paranacito y la región de Islas del Ibicuy siguen de cerca la evolución hidrométrica.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Crecida",
-      "Rio Paranacito",
-      "Defensa Civil"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "8 de Diciembre de 2026, 23:09 hs",
-    "fecha_ultima_actualizacion": "8 de Diciembre de 2026, 23:09 hs",
-    "fecha_inicio_iso": "2026-12-08T23:09:44.994644",
-    "fecha_ultima_actualizacion_iso": "2026-12-08T23:09:44.994644",
-    "resumen_whatsapp": "🌊 Crecida en Villa Paranacito: el río marca 1.84 metros y se mantiene en constante monitoreo preventivo en el Delta. ⚠️"
-  },
-  {
     "acontecimiento_id": "2026-12-07-villa-paranacito-pesca-deportiva-temporada-verano-weekend",
     "slug": "villa-paranacito-pesca-deportiva-temporada-verano-weekend",
     "titulo": "Villa Paranacito se posiciona como destino clave para la pesca deportiva en la temporada estival",
