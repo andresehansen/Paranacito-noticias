@@ -1,21 +1,21 @@
 {
-  "ultima_actualizacion": "27/12/2026 05:07",
-  "timestamp_iso": "2026-12-27T05:07:12.805289",
+  "ultima_actualizacion": "27/12/2026 15:05",
+  "timestamp_iso": "2026-12-27T15:05:12.785149",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 17,
-    "sensacion_termica": 18,
-    "humedad": 83,
-    "viento_velocidad_kmh": 7,
-    "viento_direccion": "SO",
-    "presion_hpa": 1014,
+    "temperatura": 26,
+    "sensacion_termica": 29,
+    "humedad": 38,
+    "viento_velocidad_kmh": 6,
+    "viento_direccion": "SSO",
+    "presion_hpa": 1018,
     "descripcion": "Cielo despejado",
     "icono": "☀️",
     "pronostico_extendido": [
       {
         "fecha": "2026-12-27",
         "temp_max": 28,
-        "temp_min": 17,
+        "temp_min": 18,
         "prob_lluvia": 0,
         "descripcion": "Cielo despejado",
         "icono": "☀️"
@@ -24,25 +24,25 @@
         "fecha": "2026-12-28",
         "temp_max": 29,
         "temp_min": 16,
-        "prob_lluvia": 0,
-        "descripcion": "Mayormente despejado",
-        "icono": "🌤️"
+        "prob_lluvia": 4,
+        "descripcion": "Nublado",
+        "icono": "☁️"
       },
       {
         "fecha": "2026-12-29",
-        "temp_max": 30,
+        "temp_max": 31,
         "temp_min": 18,
-        "prob_lluvia": 4,
-        "descripcion": "Cielo despejado",
-        "icono": "☀️"
+        "prob_lluvia": 0,
+        "descripcion": "Parcialmente nublado",
+        "icono": "⛅"
       },
       {
         "fecha": "2026-12-30",
-        "temp_max": 30,
-        "temp_min": 16,
-        "prob_lluvia": 57,
-        "descripcion": "Tormenta eléctrica",
-        "icono": "⚡"
+        "temp_max": 27,
+        "temp_min": 17,
+        "prob_lluvia": 48,
+        "descripcion": "Chaparrones leves",
+        "icono": "🌦️"
       }
     ]
   },
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2026-12-27 05:07"
+    "actualizado": "2026-12-27 15:05"
   }
 }
