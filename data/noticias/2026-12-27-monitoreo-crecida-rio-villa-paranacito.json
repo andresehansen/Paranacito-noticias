@@ -1,0 +1,69 @@
+{
+  "acontecimiento_id": "2026-12-27-monitoreo-crecida-rio-villa-paranacito",
+  "titulo": "Monitoreo fluvial en Villa Paranacito: el río marca 2,35 metros ante la crecida que afecta a la provincia",
+  "copete": "Mientras el río Uruguay registra niveles críticos en el norte entrerriano, las autoridades locales de Villa Paranacito y el Delta de las Islas del Ibicuy mantienen un estrecho seguimiento de la altura del agua y el impacto en las zonas bajas.",
+  "cuerpo": [
+    "La situación hidrológica en la provincia de Entre Ríos genera atención en las comunidades ribereñas, donde se registran numerosas familias evacuadas en distintos puntos del territorio provincial, especialmente en la cuenca del río Uruguay, como en Concordia, donde el caudal superó los 12 metros. En el sur entrerriano, la situación en Villa Paranacito y los diferentes arroyos del Delta de las Islas del Ibicuy es monitoreada de cerca por los equipos de emergencia municipales y provinciales ante la oscilación constante de los cursos de agua.",
+    "Desde el Comité de Emergencia local informaron que el hidrómetro marcó en las últimas horas los 2,35 metros en Villa Paranacito, un registro que, si bien se encuentra dentro de los parámetros habituales de variabilidad estacional del Delta, demanda un estado de alerta preventivo debido a las crecidas que se reportan aguas arriba y el comportamiento de los vientos en el Río de la Plata.",
+    "Para los vecinos isleños y productores de la región, la dinámica fluvial es un factor determinante en la vida cotidiana, afectando desde la transitabilidad de los muelles y caminos rurales hasta el normal funcionamiento del transporte fluvial y las actividades productivas características de nuestra zona.",
+    "Se recomienda a los pobladores de las zonas insulares y ribereñas más vulnerables asegurar las amarras de las embarcaciones, elevar elementos de valor y mantenerse informados a través de los canales oficiales del Municipio de Villa Paranacito y Defensa Civil ante cualquier eventualidad climática o repunte repentino."
+  ],
+  "resumen": "Villa Paranacito registra una altura de 2,35 metros en el marco de la crecida que afecta a diversos puntos de la provincia de Entre Ríos. Las autoridades locales mantienen el monitoreo preventivo y recomiendan precaución a los vecinos de las zonas ribereñas.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "crecida",
+    "río",
+    "Delta"
+  ],
+  "slug": "monitoreo-crecida-rio-villa-paranacito",
+  "resumen_whatsapp": "🌊 Villa Paranacito en 2,35 metros: monitorean la crecida del río en el Delta. Mantenete informado y precavido. 🚤",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/27/124857-crecida-en-entre-rios-al-menos-62-personas-evacuadas-y-decenas-de-familias-fuera-de-sus-casas&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3bvzUojAgYWnNz7goGm30a",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/27/124857-crecida-en-entre-rios-al-menos-62-personas-evacuadas-y-decenas-de-familias-fuera-de-sus-casas&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3bvzUojAgYWnNz7goGm30a",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/27/124857-crecida-en-entre-rios-al-menos-62-personas-evacuadas-y-decenas-de-familias-fuera-de-sus-casas&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3bvzUojAgYWnNz7goGm30a",
+      "fecha_consulta": "2026-12-27T20:23:23.129787"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aimdigital.com.ar/provinciales/alerta-por-crecidas-en-entre-ros-hay-evacuados-familias-autoevacuadas-y-84-personas-aisladas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3ksGI32XHAQk0nNpQ3IQR2",
+      "fecha_consulta": "2026-12-27T20:23:24.945341"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "20:23",
+      "fecha": "2026-12-27",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito registra una altura de 2,35 metros en el marco de la crecida que afecta a diversos puntos de la provincia de Entre Ríos. Las autoridades locales mantienen el monitoreo preventivo y re",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "20:23",
+      "fecha": "2026-12-27",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se detalla que la localidad superó el nivel de alerta, establecido en 2,30 metros, y que el agua continúa creciendo.",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "9c66cac339c5ec0b6a7aa39bdd237faa7a1f2e3205bfab2d37076ecde59ab8c3",
+    "2191d3eaa4a05ffe709ca70dc58f7d98a1514b0cac8aa7b63fbe0ff8efd1adde"
+  ],
+  "fecha_iso": "2026-12-27T20:23:23.129787",
+  "fecha_inicio_iso": "2026-12-27T20:23:23.129787",
+  "fecha_ultima_actualizacion_iso": "2026-12-27T20:23:24.945341",
+  "fecha_publicacion": "27 de Diciembre de 2026, 20:23 hs",
+  "fecha_ultima_actualizacion": "27 de Diciembre de 2026, 20:23 hs",
+  "archivo": "2026-12-27-monitoreo-crecida-rio-villa-paranacito.json"
+}

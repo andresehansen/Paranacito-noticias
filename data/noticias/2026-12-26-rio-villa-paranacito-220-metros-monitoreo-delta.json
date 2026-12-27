@@ -38,6 +38,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://entremediosweb.com/crecida-de-los-rios-en-entre-rios-parana-diamante-y-victoria-superaron-el-nivel-de-evacuacion/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw23hvAXO9DrZ3BCxE9UOCJ6",
       "fecha_consulta": "2026-12-26T19:56:51.706820"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88501271&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1gCL_NbpnXA8eOxhbC4kc5",
+      "fecha_consulta": "2026-12-27T20:23:24.947227"
     }
   ],
   "cronologia_actualizaciones": [
@@ -54,16 +59,24 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Menciona que otros ríos en Entre Ríos (Paraná, Diamante, Victoria) superaron el nivel de evacuación y que hay subas en los ríos Gualeguay y Gualeguaychú.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "20:23",
+      "fecha": "2026-12-27",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Crecida de los ríos: Tres ciudades de Entre Ríos superaron el nivel de evacuación - GualeDigital",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "65ec50fd5a05111f51f42c02b9eec4f38e39a971a495fa10444bc7b52abdfad2",
-    "2c108c222d62214fd66250a994565bd662208be9ec5537bffaac00e3deb822d5"
+    "2c108c222d62214fd66250a994565bd662208be9ec5537bffaac00e3deb822d5",
+    "433ad443b400ace95d7db70a1326eb732d98a32d27189fa2fc8afd54882ea72c"
   ],
   "fecha_iso": "2026-12-26T19:56:51.064951",
   "fecha_inicio_iso": "2026-12-26T19:56:51.064951",
-  "fecha_ultima_actualizacion_iso": "2026-12-26T19:56:51.706820",
+  "fecha_ultima_actualizacion_iso": "2026-12-27T20:23:24.947227",
   "fecha_publicacion": "26 de Diciembre de 2026, 19:56 hs",
-  "fecha_ultima_actualizacion": "26 de Diciembre de 2026, 19:56 hs",
+  "fecha_ultima_actualizacion": "27 de Diciembre de 2026, 20:23 hs",
   "archivo": "2026-12-26-rio-villa-paranacito-220-metros-monitoreo-delta.json"
 }

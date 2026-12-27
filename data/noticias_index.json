@@ -1,5 +1,34 @@
 [
   {
+    "acontecimiento_id": "2026-12-27-monitoreo-crecida-rio-villa-paranacito",
+    "slug": "monitoreo-crecida-rio-villa-paranacito",
+    "titulo": "Monitoreo fluvial en Villa Paranacito: el río marca 2,35 metros ante la crecida que afecta a la provincia",
+    "copete": "Mientras el río Uruguay registra niveles críticos en el norte entrerriano, las autoridades locales de Villa Paranacito y el Delta de las Islas del Ibicuy mantienen un estrecho seguimiento de la altura del agua y el impacto en las zonas bajas.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "crecida",
+      "río",
+      "Delta"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "27 de Diciembre de 2026, 20:23 hs",
+    "fecha_ultima_actualizacion": "27 de Diciembre de 2026, 20:23 hs",
+    "fecha_inicio_iso": "2026-12-27T20:23:23.129787",
+    "fecha_ultima_actualizacion_iso": "2026-12-27T20:23:24.945341",
+    "resumen_whatsapp": "🌊 Villa Paranacito en 2,35 metros: monitorean la crecida del río en el Delta. Mantenete informado y precavido. 🚤"
+  },
+  {
     "acontecimiento_id": "2026-12-23-obra-social-refuerza-atencion-odontologica-villa-paranacito",
     "slug": "obra-social-refuerza-atencion-odontologica-villa-paranacito",
     "titulo": "La obra social provincial refuerza la atención odontológica en Villa Paranacito con 60 profesionales activos",
@@ -3392,37 +3421,6 @@
     "fecha_inicio_iso": "2026-10-14T16:37:38.266274",
     "fecha_ultima_actualizacion_iso": "2026-10-14T16:37:38.266274",
     "resumen_whatsapp": "🚨 Auto incendiado en Ruta 45 cerca de Villa Paranacito. Conductor ileso. ¡Atención a la prevención vehicular! 🔥🚗💨"
-  },
-  {
-    "acontecimiento_id": "2026-10-09-villa-paranacito-alerta-crecida-rio-uruguay",
-    "slug": "villa-paranacito-alerta-crecida-rio-uruguay",
-    "titulo": "Villa Paranacito en Alerta: Monitoreo Constante ante la Crecida del Río Uruguay y su Impacto en el Delta",
-    "copete": "Las autoridades de Villa Paranacito mantienen un seguimiento exhaustivo del nivel del río Uruguay, ante la crecida que ya provoca evacuaciones en otras localidades, para prevenir posibles afectaciones en la región del Delta.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "crecida rio uruguay",
-      "villa paranacito",
-      "delta entrerriano",
-      "alerta hidrica",
-      "islas del ibicuy",
-      "defensa civil"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": true,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 3,
-    "fecha_publicacion": "9 de Octubre de 2026, 20:35 hs",
-    "fecha_ultima_actualizacion": "13 de Octubre de 2026, 23:37 hs",
-    "fecha_inicio_iso": "2026-10-09T20:35:54.477385",
-    "fecha_ultima_actualizacion_iso": "2026-10-13T23:37:08.305714",
-    "resumen_whatsapp": "🚨 Villa Paranacito en alerta por crecida del Río Uruguay. Monitoreo constante en el Delta. ¡Precaución vecinos! 🌊"
   },
   {
     "acontecimiento_id": "2026-10-13-leve-bajante-rio-uruguay-villa-paranacito",
