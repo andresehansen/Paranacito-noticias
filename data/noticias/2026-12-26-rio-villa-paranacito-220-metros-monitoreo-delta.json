@@ -43,6 +43,16 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88501271&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1gCL_NbpnXA8eOxhbC4kc5",
       "fecha_consulta": "2026-12-27T20:23:24.947227"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://cuestionentrerriana.com.ar/el-gobierno-de-entre-rios-contiene-a-familias-evacuados-y-monitorea-clima-como-rios/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2kZYAochNkQ0Ub9102M8j8",
+      "fecha_consulta": "2026-12-28T18:35:58.198878"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lapiramide.net/noticias/2026/12/28/370872-entre-rios-mantiene-la-situacion-meteorologica-verde-pero-continua-el-monitoreo-por-la-creciente-de-los-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3u_rFz4gp3HDpTOqP-_eEI",
+      "fecha_consulta": "2026-12-28T18:36:28.548364"
     }
   ],
   "cronologia_actualizaciones": [
@@ -66,17 +76,33 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Crecida de los ríos: Tres ciudades de Entre Ríos superaron el nivel de evacuación - GualeDigital",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "18:35",
+      "fecha": "2026-12-28",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Situación meteorológica en Entre Ríos: el informe - Cuestión Entrerriana",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "18:36",
+      "fecha": "2026-12-28",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo cable actualiza la altura del río a 2,52 metros con tendencia en crecimiento, acercándose al nivel de evacuación de 2,60 metros (superando el dato anterior de 2,20 metros y la alerta).",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "65ec50fd5a05111f51f42c02b9eec4f38e39a971a495fa10444bc7b52abdfad2",
     "2c108c222d62214fd66250a994565bd662208be9ec5537bffaac00e3deb822d5",
-    "433ad443b400ace95d7db70a1326eb732d98a32d27189fa2fc8afd54882ea72c"
+    "433ad443b400ace95d7db70a1326eb732d98a32d27189fa2fc8afd54882ea72c",
+    "b26c9abed23c5aec0250984b6d2044524fd182ffa5fd8ad9de5c4cb0329e68e8",
+    "1257ca2bda40906e491a69324ae223ba5c0b393f2224e445fbcd7fc26b4f3a3e"
   ],
   "fecha_iso": "2026-12-26T19:56:51.064951",
   "fecha_inicio_iso": "2026-12-26T19:56:51.064951",
-  "fecha_ultima_actualizacion_iso": "2026-12-27T20:23:24.947227",
+  "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:28.548364",
   "fecha_publicacion": "26 de Diciembre de 2026, 19:56 hs",
-  "fecha_ultima_actualizacion": "27 de Diciembre de 2026, 20:23 hs",
+  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
   "archivo": "2026-12-26-rio-villa-paranacito-220-metros-monitoreo-delta.json"
 }

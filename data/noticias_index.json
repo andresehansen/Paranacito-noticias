@@ -1,5 +1,118 @@
 [
   {
+    "acontecimiento_id": "2026-12-28-alerta-meteorologica-tormentas-fuertes-villa-paranacito",
+    "slug": "alerta-meteorologica-tormentas-fuertes-villa-paranacito",
+    "titulo": "Alerta meteorológica en Villa Paranacito y el Delta: prevén tormentas fuertes, ráfagas y posible caída de granizo",
+    "copete": "El Servicio Meteorológico Nacional emitió un aviso por precipitaciones intensas que afectarán a Villa Paranacito y la región de Islas del Ibicuy durante la tarde.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Alerta Meteorológica",
+      "Defensa Civil",
+      "Delta Entrerriano"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
+    "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+    "fecha_inicio_iso": "2026-12-28T18:36:36.762840",
+    "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:36.762840",
+    "resumen_whatsapp": "⚠️ Alerta en Villa Paranacito y el Delta por tormentas fuertes, ráfagas y posible granizo. ¡Precaución en el río! 🚤💨"
+  },
+  {
+    "acontecimiento_id": "2026-12-28-villa-paranacito-a-15-cm-de-la-cota",
+    "slug": "villa-paranacito-a-15-cm-de-la-cota",
+    "titulo": "Villa Paranacito en alerta: el río Uruguay se encuentra a solo 15 centímetros de alcanzar la cota de evacuación",
+    "copete": "Ante la crecida sostenida que afecta a la región litoral, las autoridades locales de Villa Paranacito monitorean de cerca el avance del agua, que ya se posiciona muy cerca de los niveles críticos para la comunidad isleña.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Crecida del Río",
+      "Defensa Civil",
+      "Islas del Ibicuy",
+      "Alerta Hidrológica"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "28 de Diciembre de 2026, 04:55 hs",
+    "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+    "fecha_inicio_iso": "2026-12-28T04:55:24.224076",
+    "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:29.200484",
+    "resumen_whatsapp": "🚨 Villa Paranacito está a solo 15 cm de la cota de evacuación: Defensa Civil monitorea la crecida del río en el Delta. 🌊"
+  },
+  {
+    "acontecimiento_id": "2026-12-28-monitoreo-creciente-villa-paranacito-sin-evacuados",
+    "slug": "monitoreo-creciente-villa-paranacito-sin-evacuados",
+    "titulo": "Monitoreo fluvial en Villa Paranacito: el último reporte oficial confirma que no hay familias evacuadas por la creciente en Islas del Ibicuy",
+    "copete": "A pesar de la crecida de los ríos en la región, las autoridades locales confirmaron que Villa Paranacito y el departamento Islas del Ibicuy se encuentran sin registros de pobladores desplazados, mientras se mantiene un seguimiento constante.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "creciente",
+      "Delta",
+      "Emergencia"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
+    "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+    "fecha_inicio_iso": "2026-12-28T18:36:13.299097",
+    "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:13.299097",
+    "resumen_whatsapp": "🌊 Monitoreo en Villa Paranacito: sin familias evacuadas por la creciente en el departamento Islas del Ibicuy. Seguimiento preventivo oficial."
+  },
+  {
+    "acontecimiento_id": "2026-12-28-villa-paranacito-altura-rio-estable-crecida",
+    "slug": "villa-paranacito-altura-rio-estable-crecida",
+    "titulo": "Villa Paranacito se mantiene en 2,25 metros de altura de forma estable frente a la crecida en la región",
+    "copete": "Mientras varias localidades entrerrianas superan el nivel de evacuación por las crecidas, el hidrómetro local en Villa Paranacito registra 2,25 metros con comportamiento estable.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Crecida",
+      "Altura del Rio",
+      "Prefectura"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
+    "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+    "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
+    "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:05.697449",
+    "resumen_whatsapp": "🌊 Villa Paranacito se mantiene estable en 2,25 metros frente a las crecidas regionales. Monitoreo constante en el Delta."
+  },
+  {
     "acontecimiento_id": "2026-12-27-monitoreo-crecida-rio-villa-paranacito",
     "slug": "monitoreo-crecida-rio-villa-paranacito",
     "titulo": "Monitoreo fluvial en Villa Paranacito: el río marca 2,35 metros ante la crecida que afecta a la provincia",
@@ -56,34 +169,6 @@
     "fecha_inicio_iso": "2026-12-28T04:55:27.670601",
     "fecha_ultima_actualizacion_iso": "2026-12-28T04:55:27.670601",
     "resumen_whatsapp": "🚤 Reporte de pesca y río alto en Villa Paranacito: piden máxima prudencia al navegar por los arroyos del Delta. 🌊"
-  },
-  {
-    "acontecimiento_id": "2026-12-28-villa-paranacito-a-15-cm-de-la-cota",
-    "slug": "villa-paranacito-a-15-cm-de-la-cota",
-    "titulo": "Villa Paranacito en alerta: el río Uruguay se encuentra a solo 15 centímetros de alcanzar la cota de evacuación",
-    "copete": "Ante la crecida sostenida que afecta a la región litoral, las autoridades locales de Villa Paranacito monitorean de cerca el avance del agua, que ya se posiciona muy cerca de los niveles críticos para la comunidad isleña.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Crecida del Río",
-      "Defensa Civil",
-      "Islas del Ibicuy",
-      "Alerta Hidrológica"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": true,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "28 de Diciembre de 2026, 04:55 hs",
-    "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 04:55 hs",
-    "fecha_inicio_iso": "2026-12-28T04:55:24.224076",
-    "fecha_ultima_actualizacion_iso": "2026-12-28T04:55:24.224076",
-    "resumen_whatsapp": "🚨 Villa Paranacito está a solo 15 cm de la cota de evacuación: Defensa Civil monitorea la crecida del río en el Delta. 🌊"
   },
   {
     "acontecimiento_id": "2026-12-23-obra-social-refuerza-atencion-odontologica-villa-paranacito",
@@ -144,33 +229,6 @@
     "fecha_inicio_iso": "2026-12-24T11:16:54.757674",
     "fecha_ultima_actualizacion_iso": "2026-12-25T15:29:36.169361",
     "resumen_whatsapp": "🌊 Urgente para el Delta: ratifican la importancia de las obras de defensas contra inundaciones en Villa Paranacito."
-  },
-  {
-    "acontecimiento_id": "2026-12-25-alerta-meteorologica-villa-paranacito-tormentas-delta",
-    "slug": "alerta-meteorologica-villa-paranacito-tormentas-delta",
-    "titulo": "Alerta meteorológica en Villa Paranacito y el sur de Entre Ríos: recomendaciones ante el pronóstico de tormentas",
-    "copete": "El Servicio Meteorológico Nacional emitió advertencias para la región del Delta e Islas del Ibicuy, instando a los vecinos a extremar las medidas de precaución ante la posible llegada de fenómenos severos.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Alerta Meteorológica",
-      "Islas del Ibicuy",
-      "Clima Delta"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "25 de Diciembre de 2026, 15:29 hs",
-    "fecha_ultima_actualizacion": "25 de Diciembre de 2026, 15:29 hs",
-    "fecha_inicio_iso": "2026-12-25T15:29:35.188545",
-    "fecha_ultima_actualizacion_iso": "2026-12-25T15:29:35.188545",
-    "resumen_whatsapp": "⚠️ Alerta climática en Villa Paranacito y el Delta: recomendaciones y cuidados ante el pronóstico de tormentas 🌧️"
   },
   {
     "acontecimiento_id": "2026-12-24-actualizacion-hidrometrica-villa-paranacito-latinta",

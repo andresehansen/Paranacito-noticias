@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-28-monitoreo-creciente-villa-paranacito-sin-evacuados",
+  "titulo": "Monitoreo fluvial en Villa Paranacito: el último reporte oficial confirma que no hay familias evacuadas por la creciente en Islas del Ibicuy",
+  "copete": "A pesar de la crecida de los ríos en la región, las autoridades locales confirmaron que Villa Paranacito y el departamento Islas del Ibicuy se encuentran sin registros de pobladores desplazados, mientras se mantiene un seguimiento constante.",
+  "cuerpo": [
+    "Ante el avance de las crecientes que afectan a distintos puntos de la provincia de Entre Ríos, el último informe oficial brindado por los organismos de emergencia trajo tranquilidad a los vecinos de Villa Paranacito y el departamento Islas del Ibicuy. El reporte detalló que, hasta el momento, no se registran personas evacuadas ni autoevacuadas en esta zona del Delta sur, a diferencia de lo que ocurre en otras cuencas fluviales del territorio entrerriano.",
+    "Desde el Municipio de Villa Paranacito y las fuerzas vivas locales se indicó que se mantiene un monitoreo permanente sobre los hidrómetros y el comportamiento del río Paranacito y sus afluentes. Las instituciones comunales y de prevención ribereña continúan en estado de alerta preventivo para responder de manera inmediata ante cualquier eventualidad que pueda surgir por la dinámica de las aguas.",
+    "Para la comunidad isleña, la situación del río es un factor determinante en la vida cotidiana, afectando desde el transporte fluvial y la asistencia escolar hasta la producción ganadera y apícola característica de la región. Por este motivo, la estabilidad actual en los niveles hidrométricos representa un alivio para los productores y pobladores de las diferentes secciones de islas, quienes continúan desarrollando sus actividades con normalidad.",
+    "Se recomienda a los habitantes de zonas bajas y ribereñas mantenerse informados a través de los canales oficiales del municipio y las instituciones locales. Ante cualquier duda o necesidad de asistencia, los vecinos pueden comunicarse con los servicios de emergencia de Villa Paranacito para recibir orientación y apoyo preventivo."
+  ],
+  "resumen": "El último reporte oficial confirmó que no hay familias evacuadas en Villa Paranacito ni en el departamento Islas del Ibicuy debido a la crecida. Las autoridades locales mantienen un monitoreo preventivo constante de los niveles del río en el Delta.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "creciente",
+    "Delta",
+    "Emergencia"
+  ],
+  "slug": "monitoreo-creciente-villa-paranacito-sin-evacuados",
+  "resumen_whatsapp": "🌊 Monitoreo en Villa Paranacito: sin familias evacuadas por la creciente en el departamento Islas del Ibicuy. Seguimiento preventivo oficial.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://9digital.com.ar/inundaciones-entre-rios-cuantas-familias-fuera-hogares-creciente/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0YbpSEg5BgRMxaubHmEEy7",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://9digital.com.ar/inundaciones-entre-rios-cuantas-familias-fuera-hogares-creciente/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0YbpSEg5BgRMxaubHmEEy7",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://9digital.com.ar/inundaciones-entre-rios-cuantas-familias-fuera-hogares-creciente/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0YbpSEg5BgRMxaubHmEEy7",
+      "fecha_consulta": "2026-12-28T18:36:13.299097"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "18:36",
+      "fecha": "2026-12-28",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El último reporte oficial confirmó que no hay familias evacuadas en Villa Paranacito ni en el departamento Islas del Ibicuy debido a la crecida. Las autoridades locales mantienen un monitoreo preventi",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "0ae9a46a5c3495520f74bc3888a755eab33f3d3e0cf79badbc984defc6615a91"
+  ],
+  "fecha_iso": "2026-12-28T18:36:13.299097",
+  "fecha_inicio_iso": "2026-12-28T18:36:13.299097",
+  "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:13.299097",
+  "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
+  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+  "archivo": "2026-12-28-monitoreo-creciente-villa-paranacito-sin-evacuados.json"
+}

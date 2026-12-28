@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-28-alerta-meteorologica-tormentas-fuertes-villa-paranacito",
+  "titulo": "Alerta meteorológica en Villa Paranacito y el Delta: prevén tormentas fuertes, ráfagas y posible caída de granizo",
+  "copete": "El Servicio Meteorológico Nacional emitió un aviso por precipitaciones intensas que afectarán a Villa Paranacito y la región de Islas del Ibicuy durante la tarde.",
+  "cuerpo": [
+    "El Servicio Meteorológico Nacional ha emitido un alerta de carácter preventivo para la zona sur de la provincia de Entre Ríos, con especial impacto en Villa Paranacito y las diferentes secciones del Delta e Islas del Ibicuy. Se prevé el desarrollo de tormentas de variada intensidad durante el transcurso de la tarde, las cuales podrían estar acompañadas por actividad eléctrica intensa, ráfagas de viento severas y la posible caída aislada de granizo en sectores específicos de la región.",
+    "Desde el área de Defensa Civil de la Municipalidad de Villa Paranacito y los destacamentos locales de Prefectura Naval Argentina se recomendó a la comunidad extremar los cuidados, dado que las condiciones climáticas adversas repercuten de manera directa en la navegación fluvial y en el normal desarrollo de las actividades productivas y cotidianas de los pobladores isleños.",
+    "Para los habitantes del Delta, este tipo de alertas implica una atención especial debido al impacto que las ráfagas fuertes generan sobre el transporte fluvial, el suministro eléctrico domiciliario y las comunicaciones en zonas rurales y de islas. Las autoridades locales se encuentran en estado de seguimiento permanente para responder ante eventuales inconvenientes en los muelles y caminos de acceso.",
+    "Se aconseja a los vecinos asegurar objetos sueltos en balcones, muelles y embarcaciones, evitar la navegación en embarcaciones menores hasta que mejoren las condiciones meteorológicas y mantenerse informados a través de los canales oficiales del municipio y los medios comunitarios. Ante cualquier emergencia, los pobladores pueden comunicarse con los servicios de guardia locales."
+  ],
+  "resumen": "Villa Paranacito y el Delta enfrentan un alerta por tormentas fuertes, ráfagas y posible granizo. Prefectura y el municipio recomiendan precaución en la navegación y resguardo de objetos.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Alerta Meteorológica",
+    "Defensa Civil",
+    "Delta Entrerriano"
+  ],
+  "slug": "alerta-meteorologica-tormentas-fuertes-villa-paranacito",
+  "resumen_whatsapp": "⚠️ Alerta en Villa Paranacito y el Delta por tormentas fuertes, ráfagas y posible granizo. ¡Precaución en el río! 🚤💨",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aimdigital.com.ar/provinciales/vuelven-las-tormentas-a-entre-ros-y-hay-alerta-por-granizo-y-fuertes-rfagas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3vprhHRRAzsdmqfwrXFK1a",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.aimdigital.com.ar/provinciales/vuelven-las-tormentas-a-entre-ros-y-hay-alerta-por-granizo-y-fuertes-rfagas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3vprhHRRAzsdmqfwrXFK1a",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aimdigital.com.ar/provinciales/vuelven-las-tormentas-a-entre-ros-y-hay-alerta-por-granizo-y-fuertes-rfagas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3vprhHRRAzsdmqfwrXFK1a",
+      "fecha_consulta": "2026-12-28T18:36:36.762840"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "18:36",
+      "fecha": "2026-12-28",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito y el Delta enfrentan un alerta por tormentas fuertes, ráfagas y posible granizo. Prefectura y el municipio recomiendan precaución en la navegación y resguardo de objetos.",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "93d038364331f3ced88e8a7b51b120dbcc56d1605c0178040fe1e3553d799e3a"
+  ],
+  "fecha_iso": "2026-12-28T18:36:36.762840",
+  "fecha_inicio_iso": "2026-12-28T18:36:36.762840",
+  "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:36.762840",
+  "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
+  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+  "archivo": "2026-12-28-alerta-meteorologica-tormentas-fuertes-villa-paranacito.json"
+}

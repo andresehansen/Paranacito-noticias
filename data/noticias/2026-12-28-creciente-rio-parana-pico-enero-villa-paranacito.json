@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-28-creciente-rio-parana-pico-enero-villa-paranacito",
+  "titulo": "Villa Paranacito en alerta: estiman el pico de creciente del río Paraná para el 10 de enero",
+  "copete": "La Junta de Defensa Civil de Villa Paranacito mantiene reuniones clave y un monitoreo constante ante el pronóstico de repunte hídrico que afectará a toda la región del Delta de Islas del Ibicuy.",
+  "cuerpo": [
+    "Las autoridades locales de Villa Paranacito y el departamento Islas del Ibicuy se encuentran en máximo estado de alerta y seguimiento permanente frente al escenario de creciente del río Paraná, cuyo pico máximo se estima para alrededor del 10 de enero. Esta situación hidrológica demanda un trabajo coordinado en todo el territorio insular y ribereño del sur entrerriano, donde las variaciones del nivel del agua impactan de manera directa en la dinámica diaria de los pobladores.",
+    "En este contexto, la Junta de Defensa Civil de Villa Paranacito convocó a reuniones de urgencia y planificación junto a diversas áreas operativas y de seguridad. El objetivo principal es evaluar los informes técnicos disponibles sobre el comportamiento de los cursos de agua, anticipar escenarios críticos y asegurar la operatividad de los protocolos de emergencia ante posibles anegamientos en zonas bajas y de islas.",
+    "Para los habitantes del Delta y los productores locales, este repunte fluvial representa un llamado a la prevención, especialmente en lo que respecta al resguardo de ganado, la protección de viviendas ribereñas y la revisión de las defensas y embarcaciones. Asimismo, se evalúa el impacto sobre los caminos rurales y los muelles de uso público, vitales para la conectividad y el traslado de vecinos y mercaderías en la región.",
+    "Desde el Municipio y Defensa Civil se solicita a la comunidad mantenerse informada exclusivamente a través de los canales oficiales de Paranacito Noticias y las áreas gubernamentales locales. Se recomienda a los pobladores isleños tomar precauciones con las instalaciones eléctricas, asegurar los elementos que puedan ser arrastrados por la correntada y reportar cualquier situación de emergencia a los cuarteles de bomberos y autoridades competentes."
+  ],
+  "resumen": "La Junta de Defensa Civil de Villa Paranacito monitorea de cerca la creciente del río Paraná, cuyo pico se espera para el 10 de enero. Autoridades y vecinos se preparan con medidas preventivas para minimizar el impacto en las zonas isleñas y ribereñas.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "creciente",
+    "Rio Parana",
+    "Defensa Civil",
+    "Villa Paranacito",
+    "Delta de Entre Rios"
+  ],
+  "slug": "creciente-rio-parana-pico-enero-villa-paranacito",
+  "resumen_whatsapp": "🌊 Alerta en Villa Paranacito: estiman el pico de la creciente del Paraná para el 10 de enero. Medidas de prevención en el Delta.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/interes-general/2026/12/28/borus-el-pico-de-creciente-del-parana-sera-alrededor-del-10-de-enero-hay-un-escenario-complicado&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3vDY38QjRYRXiw4Us9vXD-",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/interes-general/2026/12/28/borus-el-pico-de-creciente-del-parana-sera-alrededor-del-10-de-enero-hay-un-escenario-complicado&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3vDY38QjRYRXiw4Us9vXD-",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Baja",
+  "es_alerta": false,
+  "requiere_revision": true,
+  "publicado": false,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/interes-general/2026/12/28/borus-el-pico-de-creciente-del-parana-sera-alrededor-del-10-de-enero-hay-un-escenario-complicado&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3vDY38QjRYRXiw4Us9vXD-",
+      "fecha_consulta": "2026-12-28T18:36:21.558520"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "18:36",
+      "fecha": "2026-12-28",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "La Junta de Defensa Civil de Villa Paranacito monitorea de cerca la creciente del río Paraná, cuyo pico se espera para el 10 de enero. Autoridades y vecinos se preparan con medidas preventivas para mi",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "fbda7bcef6e39b60ce81f43695df64e3adf3bc8d32e012d9b3015e7743770050"
+  ],
+  "fecha_iso": "2026-12-28T18:36:21.558520",
+  "fecha_inicio_iso": "2026-12-28T18:36:21.558520",
+  "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:21.558520",
+  "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
+  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+  "archivo": "2026-12-28-creciente-rio-parana-pico-enero-villa-paranacito.json"
+}

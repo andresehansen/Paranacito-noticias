@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-28-villa-paranacito-altura-rio-estable-crecida",
+  "titulo": "Villa Paranacito se mantiene en 2,25 metros de altura de forma estable frente a la crecida en la región",
+  "copete": "Mientras varias localidades entrerrianas superan el nivel de evacuación por las crecidas, el hidrómetro local en Villa Paranacito registra 2,25 metros con comportamiento estable.",
+  "cuerpo": [
+    "El informe hidrológico reciente para el sur entrerriano trae tranquilidad relativa a los vecinos de Villa Paranacito y la zona de Islas del Ibicuy. A diferencia de otras siete ciudades de la provincia que superan el nivel de evacuación debido a las crecientes en los ríos Paraná y Uruguay, el caudal en nuestra localidad registra una marca de 2,25 metros de forma totalmente estable.",
+    "Desde los organismos locales de control y Prefectura Naval Argentina se monitorean de manera permanente los diferentes cursos de agua del Delta. En tanto el Arroyo Martínez marca 1,13 metros en descenso y otros puntos de la cuenca se mantienen estacionarios, las autoridades siguen de cerca la evolución meteorológica para anticiparse a cualquier variante en el régimen hídrico.",
+    "Esta estabilidad en las alturas del río resulta fundamental para la vida cotidiana de los isleños, garantizando la navegabilidad segura de las embarcaciones de transporte fluvial, la asistencia a escuelas rurales y el normal desarrollo de las actividades productivas y de comercialización en toda la sección de islas.",
+    "Se recomienda a los pobladores de las zonas ribereñas más bajas mantenerse informados a través de los canales oficiales del Municipio de Villa Paranacito y Defensa Civil, recordando que ante cualquier duda o emergencia fluvial se puede acudir a las dependencias locales de seguridad y rescate."
+  ],
+  "resumen": "El hidrómetro de Villa Paranacito registra 2,25 metros de manera estable frente a la crecida de ríos en la provincia. La situación trae alivio al Delta, mientras Prefectura y el Municipio monitorean los cursos de agua.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Crecida",
+    "Altura del Rio",
+    "Prefectura"
+  ],
+  "slug": "villa-paranacito-altura-rio-estable-crecida",
+  "resumen_whatsapp": "🌊 Villa Paranacito se mantiene estable en 2,25 metros frente a las crecidas regionales. Monitoreo constante en el Delta.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/entre-rios-siete-ciudades-superan-el-nivel-evacuacion-crecidas-rios-parana-y-uruguay-n10299865.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1uR0Q8aTX0wPOY5ihdHlAP",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/entre-rios-siete-ciudades-superan-el-nivel-evacuacion-crecidas-rios-parana-y-uruguay-n10299865.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1uR0Q8aTX0wPOY5ihdHlAP",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": true,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/entre-rios-siete-ciudades-superan-el-nivel-evacuacion-crecidas-rios-parana-y-uruguay-n10299865.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1uR0Q8aTX0wPOY5ihdHlAP",
+      "fecha_consulta": "2026-12-28T18:36:05.697449"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "18:36",
+      "fecha": "2026-12-28",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El hidrómetro de Villa Paranacito registra 2,25 metros de manera estable frente a la crecida de ríos en la provincia. La situación trae alivio al Delta, mientras Prefectura y el Municipio monitorean l",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "198123af6392951e2dabfd7fbada72a58f62b48a34dc509b653fbc91cc514795"
+  ],
+  "fecha_iso": "2026-12-28T18:36:05.697449",
+  "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
+  "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:05.697449",
+  "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
+  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+  "archivo": "2026-12-28-villa-paranacito-altura-rio-estable-crecida.json"
+}
