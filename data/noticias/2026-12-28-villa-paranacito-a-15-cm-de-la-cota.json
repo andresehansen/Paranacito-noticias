@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-28-villa-paranacito-a-15-cm-de-la-cota",
+  "titulo": "Villa Paranacito en alerta: el río Uruguay se encuentra a solo 15 centímetros de alcanzar la cota de evacuación",
+  "copete": "Ante la crecida sostenida que afecta a la región litoral, las autoridades locales de Villa Paranacito monitorean de cerca el avance del agua, que ya se posiciona muy cerca de los niveles críticos para la comunidad isleña.",
+  "cuerpo": [
+    "El río que baña las costas de Villa Paranacito registra una crecida preocupante que mantiene en vilo a los vecinos del departamento Islas del Ibicuy. Según los últimos reportes hidrológicos oficiales, el nivel se encuentra a tan solo 15 centímetros de la cota de evacuación, un margen estrecho que encendió las señales de alarma en todo el Delta entrerriano.",
+    "Desde el Comité de Emergencia Local y las áreas de Defensa Civil se indicó que se está realizando un seguimiento riguroso de las estaciones de medición y el comportamiento de las altas cuencas. Si bien hasta el momento no se han reportado familias evacuadas dentro del ejido urbano, la situación en zonas ribereñas bajas y de islas ya comienza a generar complicaciones operativas.",
+    "Para los habitantes de la región, este escenario impacta de manera directa en la vida cotidiana, afectando los muelles, los caminos de tierra de la zona rural y el normal funcionamiento del transporte fluvial y las actividades productivas típicas del Delta sur. Las autoridades recomiendan a los pobladores isleños asegurar botes, retirar elementos susceptibles de ser alcanzados por el agua y mantenerse informados a través de los canales oficiales.",
+    "Se solicita a la comunidad reportar cualquier situación de vulnerabilidad o requerir asistencia dirigiéndose al Municipio o comunicándose con los servicios de emergencia locales. El monitoreo continuará durante las próximas 48 horas para anticipar cualquier posible desborde y coordinar la asistencia necesaria en caso de que la tendencia en la crecida persista."
+  ],
+  "resumen": "Villa Paranacito se encuentra a solo 15 centímetros de alcanzar la cota de evacuación debido a la crecida del río. Las autoridades locales y Defensa Civil monitorean de cerca la situación para asistir preventivamente a los pobladores de la zona.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Crecida del Río",
+    "Defensa Civil",
+    "Islas del Ibicuy",
+    "Alerta Hidrológica"
+  ],
+  "slug": "villa-paranacito-a-15-cm-de-la-cota",
+  "resumen_whatsapp": "🚨 Villa Paranacito está a solo 15 cm de la cota de evacuación: Defensa Civil monitorea la crecida del río en el Delta. 🌊",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/sociedad/miles-de-evacuados-71-localidades-afectadas-y-rios-en-crecida-la-situacion-de-las-provincias-afectadas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0IOieiTLeaxlwptf6BYSnU",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/sociedad/miles-de-evacuados-71-localidades-afectadas-y-rios-en-crecida-la-situacion-de-las-provincias-afectadas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0IOieiTLeaxlwptf6BYSnU",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": true,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/sociedad/miles-de-evacuados-71-localidades-afectadas-y-rios-en-crecida-la-situacion-de-las-provincias-afectadas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0IOieiTLeaxlwptf6BYSnU",
+      "fecha_consulta": "2026-12-28T04:55:24.224076"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "04:55",
+      "fecha": "2026-12-28",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito se encuentra a solo 15 centímetros de alcanzar la cota de evacuación debido a la crecida del río. Las autoridades locales y Defensa Civil monitorean de cerca la situación para asistir",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "148b8d81323c91cdddb7d2212b603a790e224388bca8d16bfee8c4fd574ea016"
+  ],
+  "fecha_iso": "2026-12-28T04:55:24.224076",
+  "fecha_inicio_iso": "2026-12-28T04:55:24.224076",
+  "fecha_ultima_actualizacion_iso": "2026-12-28T04:55:24.224076",
+  "fecha_publicacion": "28 de Diciembre de 2026, 04:55 hs",
+  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 04:55 hs",
+  "archivo": "2026-12-28-villa-paranacito-a-15-cm-de-la-cota.json"
+}

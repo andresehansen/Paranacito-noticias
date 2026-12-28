@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-28-reporte-pesca-navegacion-villa-paranacito-rio-alto",
+  "titulo": "Reporte de pesca y navegación en Villa Paranacito: el río alto exige máxima prudencia en los arroyos del Delta",
+  "copete": "Con el caudal del Paraná en niveles altos, pescadores y pobladores de Villa Paranacito deben extremar las medidas de seguridad al navegar, aunque las autoridades confirman que por el momento no se registra una crecida alarmante en la región insular.",
+  "cuerpo": [
+    "Las condiciones hidrológicas actuales en Villa Paranacito y la zona de las Islas del Ibicuy se encuentran dominadas por un río alto que marca el pulso de la actividad diaria. La bajada de agua y los tiempos que impone el Paraná requieren que tanto los habitantes locales como los visitantes adopten una navegación sumamente prudente al transitar por los arroyos y ríos del Delta entrerriano.",
+    "Si bien el comportamiento del caudal genera atención permanente entre los referentes locales y los amantes de la pesca deportiva, hasta el momento las mediciones oficiales indican que el agua no ha llegado de forma alarmante a las costas del ejido urbano. No obstante, la acumulación de camalotes y la correntada son factores que complican las maniobras fluviales habituales.",
+    "Para la comunidad isleña, este escenario fluvial impacta directamente en el transporte diario, la logística de las lanchas de pasajeros y el traslado de la producción regional. Las autoridades recomiendan revisar permanentemente los elementos de seguridad a bordo, usar chaleco salvavidas de manera obligatoria y evitar la navegación nocturna o en condiciones de escasa visibilidad.",
+    "Se aconseja a los vecinos y pescadores mantenerse informados a través de los canales oficiales de Prefectura Naval Argentina y las actualizaciones periódicas de Paranacito Noticias. Ante cualquier emergencia en el Delta, es fundamental tener a mano los contactos de asistencia local y reportar cualquier eventualidad vinculada a la variación del nivel del agua."
+  ],
+  "resumen": "El río alto en Villa Paranacito y el Delta exige prudencia al navegar, aunque no se reportan crecidas alarmantes. Prefectura y medios locales recomiendan extremar cuidados por la correntada y la presencia de camalotes.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Delta de Entre Ríos",
+    "Pesca deportiva",
+    "Prefectura Naval",
+    "Río Paraná"
+  ],
+  "slug": "reporte-pesca-navegacion-villa-paranacito-rio-alto",
+  "resumen_whatsapp": "🚤 Reporte de pesca y río alto en Villa Paranacito: piden máxima prudencia al navegar por los arroyos del Delta. 🌊",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cronica.com.ar/sociedad/cronica-pesca-el-pique-de-la-semana-noticias-y-detalles-claves-3909/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2K9A48fT9F_WPzxxFx4xYJ",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.cronica.com.ar/sociedad/cronica-pesca-el-pique-de-la-semana-noticias-y-detalles-claves-3909/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2K9A48fT9F_WPzxxFx4xYJ",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.cronica.com.ar/sociedad/cronica-pesca-el-pique-de-la-semana-noticias-y-detalles-claves-3909/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2K9A48fT9F_WPzxxFx4xYJ",
+      "fecha_consulta": "2026-12-28T04:55:27.670601"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "04:55",
+      "fecha": "2026-12-28",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El río alto en Villa Paranacito y el Delta exige prudencia al navegar, aunque no se reportan crecidas alarmantes. Prefectura y medios locales recomiendan extremar cuidados por la correntada y la prese",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "83d0f6e30e38038adcdc7b9071ff3d0b0f044b2d8cf71ba4fa3fd1fd54163c34"
+  ],
+  "fecha_iso": "2026-12-28T04:55:27.670601",
+  "fecha_inicio_iso": "2026-12-28T04:55:27.670601",
+  "fecha_ultima_actualizacion_iso": "2026-12-28T04:55:27.670601",
+  "fecha_publicacion": "28 de Diciembre de 2026, 04:55 hs",
+  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 04:55 hs",
+  "archivo": "2026-12-28-reporte-pesca-navegacion-villa-paranacito-rio-alto.json"
+}

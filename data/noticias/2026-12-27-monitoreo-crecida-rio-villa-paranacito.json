@@ -38,6 +38,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.aimdigital.com.ar/provinciales/alerta-por-crecidas-en-entre-ros-hay-evacuados-familias-autoevacuadas-y-84-personas-aisladas.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3ksGI32XHAQk0nNpQ3IQR2",
       "fecha_consulta": "2026-12-27T20:23:24.945341"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88504402&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2W0NaneCqrwDyotC84UBWF",
+      "fecha_consulta": "2026-12-28T04:55:28.943109"
     }
   ],
   "cronologia_actualizaciones": [
@@ -54,16 +59,24 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Se detalla que la localidad superó el nivel de alerta, establecido en 2,30 metros, y que el agua continúa creciendo.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "04:55",
+      "fecha": "2026-12-28",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se detalla la cifra de al menos 62 personas evacuadas y se menciona que Villa Paranacito superó el nivel de alerta y sigue en crecimiento, aportando un dato cuantitativo adicional sobre los afectados.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "9c66cac339c5ec0b6a7aa39bdd237faa7a1f2e3205bfab2d37076ecde59ab8c3",
-    "2191d3eaa4a05ffe709ca70dc58f7d98a1514b0cac8aa7b63fbe0ff8efd1adde"
+    "2191d3eaa4a05ffe709ca70dc58f7d98a1514b0cac8aa7b63fbe0ff8efd1adde",
+    "1cc9f5ba81308bf061c78d2ecf414799e98fe769cc49f44e1bb158d78b55dd26"
   ],
   "fecha_iso": "2026-12-27T20:23:23.129787",
   "fecha_inicio_iso": "2026-12-27T20:23:23.129787",
-  "fecha_ultima_actualizacion_iso": "2026-12-27T20:23:24.945341",
+  "fecha_ultima_actualizacion_iso": "2026-12-28T04:55:28.943109",
   "fecha_publicacion": "27 de Diciembre de 2026, 20:23 hs",
-  "fecha_ultima_actualizacion": "27 de Diciembre de 2026, 20:23 hs",
+  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 04:55 hs",
   "archivo": "2026-12-27-monitoreo-crecida-rio-villa-paranacito.json"
 }

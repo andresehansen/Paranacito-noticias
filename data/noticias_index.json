@@ -19,14 +19,71 @@
     "tiempo_lectura": "2 min",
     "fuentes_consultadas": [
       "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
       "Google Alerts - Villa Paranacito"
     ],
-    "num_actualizaciones": 2,
+    "num_actualizaciones": 3,
     "fecha_publicacion": "27 de Diciembre de 2026, 20:23 hs",
-    "fecha_ultima_actualizacion": "27 de Diciembre de 2026, 20:23 hs",
+    "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 04:55 hs",
     "fecha_inicio_iso": "2026-12-27T20:23:23.129787",
-    "fecha_ultima_actualizacion_iso": "2026-12-27T20:23:24.945341",
+    "fecha_ultima_actualizacion_iso": "2026-12-28T04:55:28.943109",
     "resumen_whatsapp": "🌊 Villa Paranacito en 2,35 metros: monitorean la crecida del río en el Delta. Mantenete informado y precavido. 🚤"
+  },
+  {
+    "acontecimiento_id": "2026-12-28-reporte-pesca-navegacion-villa-paranacito-rio-alto",
+    "slug": "reporte-pesca-navegacion-villa-paranacito-rio-alto",
+    "titulo": "Reporte de pesca y navegación en Villa Paranacito: el río alto exige máxima prudencia en los arroyos del Delta",
+    "copete": "Con el caudal del Paraná en niveles altos, pescadores y pobladores de Villa Paranacito deben extremar las medidas de seguridad al navegar, aunque las autoridades confirman que por el momento no se registra una crecida alarmante en la región insular.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Delta de Entre Ríos",
+      "Pesca deportiva",
+      "Prefectura Naval",
+      "Río Paraná"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "28 de Diciembre de 2026, 04:55 hs",
+    "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 04:55 hs",
+    "fecha_inicio_iso": "2026-12-28T04:55:27.670601",
+    "fecha_ultima_actualizacion_iso": "2026-12-28T04:55:27.670601",
+    "resumen_whatsapp": "🚤 Reporte de pesca y río alto en Villa Paranacito: piden máxima prudencia al navegar por los arroyos del Delta. 🌊"
+  },
+  {
+    "acontecimiento_id": "2026-12-28-villa-paranacito-a-15-cm-de-la-cota",
+    "slug": "villa-paranacito-a-15-cm-de-la-cota",
+    "titulo": "Villa Paranacito en alerta: el río Uruguay se encuentra a solo 15 centímetros de alcanzar la cota de evacuación",
+    "copete": "Ante la crecida sostenida que afecta a la región litoral, las autoridades locales de Villa Paranacito monitorean de cerca el avance del agua, que ya se posiciona muy cerca de los niveles críticos para la comunidad isleña.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Crecida del Río",
+      "Defensa Civil",
+      "Islas del Ibicuy",
+      "Alerta Hidrológica"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "28 de Diciembre de 2026, 04:55 hs",
+    "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 04:55 hs",
+    "fecha_inicio_iso": "2026-12-28T04:55:24.224076",
+    "fecha_ultima_actualizacion_iso": "2026-12-28T04:55:24.224076",
+    "resumen_whatsapp": "🚨 Villa Paranacito está a solo 15 cm de la cota de evacuación: Defensa Civil monitorea la crecida del río en el Delta. 🌊"
   },
   {
     "acontecimiento_id": "2026-12-23-obra-social-refuerza-atencion-odontologica-villa-paranacito",
