@@ -53,6 +53,21 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://entremediosweb.com/crecida-de-los-rios-en-entre-rios-el-detalle-oficial-de-evacuados-y-alturas-localidad-por-localidad/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw30U34t8jrvIVp2O-T0NvXO",
       "fecha_consulta": "2026-12-29T02:46:51.540094"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://horadigital.com.ar/alerta-amarilla-para-cinco-departamentos-de-la-provincia/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3JW4YsDD8NUrkhBTA8InMf",
+      "fecha_consulta": "2026-12-29T22:01:03.869468"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/125028-hay-siete-evacuados-en-villa-paranacito-por-el-repunte-de-los-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1BywQlVcrkc1Vb4CxeDiRw",
+      "fecha_consulta": "2026-12-29T22:01:04.561186"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/smn-hay-alerta-amarilla-cinco-departamentos-la-provincia-n10300048.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1QAYvP-YLNBA9v1NZUw8bE",
+      "fecha_consulta": "2026-12-29T22:01:31.270694"
     }
   ],
   "cronologia_actualizaciones": [
@@ -90,6 +105,27 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El nuevo cable actualiza la altura de Villa Paranacito a 2,52 metros indicando que está en estado de alerta (con nivel de alerta en 2,30 m y evacuación en 2,60 m) y que el río continúa creciendo, a diferencia del reporte anterior que la situaba en 2,25 metros estables.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:01",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo cable indica que el río subió a 2,58 metros, alcanzando el nivel de alerta (2,30 mts) y acercándose al nivel de evacuación (2,60 mts, o 3,10 mts según otra referencia del mismo texto), lo que contradice la estabilidad de 2,25 metros reportada en la noticia anterior.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:01",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo cable reporta que hay siete personas afectadas por el repunte de los ríos, incluyendo dos evacuadas, lo cual contradice la estabilidad y tranquilidad informada en la noticia previa.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:01",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo cable reporta que la altura del río en Villa Paranacito subió a 2,58 metros, superando el nivel de alerta (2,30 metros) y encontrándose en estado de crecida, próximo al nivel de evacuación (2,60 metros), a diferencia de los 2,25 metros estables publicados previamente. Además, menciona la ex",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
@@ -97,12 +133,15 @@
     "48163e9c0fce5cc65fd2781f8ceb6d7bee51aec7ab291d8889f9f0b23c19c076",
     "f1b4523c31ec0e8fcbc667a9202ad94bdc6b13e87d97272dd13f74a5f5cc848f",
     "d634ef72ad032e30ad64df1c228def3680b45c3c73784572c59980aa269b8a09",
-    "d7ab5eb654de49ed8f2d25deeea6b0fa29ce33280200cb697d07c6ddf9d40412"
+    "d7ab5eb654de49ed8f2d25deeea6b0fa29ce33280200cb697d07c6ddf9d40412",
+    "d3fa109fd7b0b7745fc5a948b9a3bf1e700a2581e018ab96f66571e4f0366796",
+    "d61d9c760bc5d2609cf7c030a3a23c341882f535c110b94a75fd42237dd70d83",
+    "4dd18e78a555f495d86bdb0844792cfcabc80d0bc912d3188b3f68b9d78b15a3"
   ],
   "fecha_iso": "2026-12-28T18:36:05.697449",
   "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
-  "fecha_ultima_actualizacion_iso": "2026-12-29T02:46:51.540094",
+  "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:31.270694",
   "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
-  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 02:46 hs",
+  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
   "archivo": "2026-12-28-villa-paranacito-altura-rio-estable-crecida.json"
 }

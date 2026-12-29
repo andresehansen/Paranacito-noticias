@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://9digital.com.ar/inundaciones-entre-rios-cuantas-familias-fuera-hogares-creciente/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0YbpSEg5BgRMxaubHmEEy7",
       "fecha_consulta": "2026-12-28T18:36:13.299097"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lapiramide.net/noticias/2026/12/29/371031-alerta-amarilla-por-tormentas-en-cinco-departamentos-y-continua-el-monitoreo-por-la-creciente-de-los-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw226-fmAxu71oUJ3IzZYJhs",
+      "fecha_consulta": "2026-12-29T22:01:30.379709"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El último reporte oficial confirmó que no hay familias evacuadas en Villa Paranacito ni en el departamento Islas del Ibicuy debido a la crecida. Las autoridades locales mantienen un monitoreo preventi",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:01",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo cable reporta que el río está en 2,58 metros en estado de alerta y creciendo, y detalla que hay dos personas evacuadas y cinco autoevacuadas, lo que contradice el reporte anterior de que no había evacuados.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "0ae9a46a5c3495520f74bc3888a755eab33f3d3e0cf79badbc984defc6615a91"
+    "0ae9a46a5c3495520f74bc3888a755eab33f3d3e0cf79badbc984defc6615a91",
+    "090a32254b50ebaf0c942273e460ac340fa0af927381a5138aacf4050f86aa5a"
   ],
   "fecha_iso": "2026-12-28T18:36:13.299097",
   "fecha_inicio_iso": "2026-12-28T18:36:13.299097",
-  "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:13.299097",
+  "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:30.379709",
   "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
-  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
   "archivo": "2026-12-28-monitoreo-creciente-villa-paranacito-sin-evacuados.json"
 }

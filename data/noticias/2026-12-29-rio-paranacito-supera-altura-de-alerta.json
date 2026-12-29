@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-29-rio-paranacito-supera-altura-de-alerta",
+  "titulo": "El río Paranacito supera la altura de alerta y se ubica a pocos centímetros de la marca de evacuación",
+  "copete": "Con una medición actual de 2.58 metros, Prefectura Naval y Defensa Civil mantienen el seguimiento constante frente a la crecida que afecta a Villa Paranacito y la región insular de Islas del Ibicuy.",
+  "cuerpo": [
+    "La Prefectura Naval Argentina y las áreas de Defensa Civil en Villa Paranacito informaron que el río Uruguay y sus afluentes en el sur entrerriano continúan registrando una tendencia en aumento. De acuerdo con los registros hidrométricos oficiales, la altura del río alcanzó los 2.58 metros frente a las costas locales, superando con holgura los 2.30 metros establecidos como marca de alerta para la comunidad.",
+    "Esta crecida sostenida pone a la región en una situación de estrecha vigilancia, ya que la marca de evacuación se ubica en los 2.60 metros, un nivel que podría alcanzarse en las próximas horas de mantenerse el actual ritmo de ascenso. Autoridades locales y provinciales coordinan acciones preventivas para monitorear el comportamiento del agua, especialmente en las zonas bajas y ribereñas del departamento Islas del Ibicuy.",
+    "Para los vecinos, productores y docentes de las escuelas isleñas, este escenario genera complicaciones en la dinámica cotidiana, afectando los caminos rurales de tierra, los muelles de acceso y la navegación en los arroyos secundarios del Delta. Desde el municipio se recordó la importancia de asegurar las amarras de las embarcaciones, elevar elementos de valor en las viviendas ubicadas en zonas inundables y mantenerse informados a través de los canales oficiales.",
+    "Se recomienda a la población ribereña extremar las medidas de precaución y comunicarse inmediatamente con los servicios de emergencia, Prefectura o el municipio ante cualquier inconveniente derivado del avance del agua. Las instituciones locales continúan en estado de alerta permanente para asistir a las familias que comiencen a verse afectadas por este repunte hidrológico."
+  ],
+  "resumen": "El río Paranacito alcanzó los 2.58 metros y superó el nivel de alerta, quedando a sólo dos centímetros de la marca de evacuación. Prefectura y Defensa Civil monitorean de cerca la situación en Villa Paranacito y todo el Delta.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "crecida del rio",
+    "alerta",
+    "Prefectura Naval"
+  ],
+  "slug": "rio-paranacito-supera-altura-de-alerta",
+  "resumen_whatsapp": "🌊 Atención Villa Paranacito: El río llegó a 2.58m y superó el nivel de alerta. Seguimiento estricto ante la cercanía de la marca de evacuación.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/82168&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2SFJj16aqI3uaNeCbmSYfm",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/82168&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2SFJj16aqI3uaNeCbmSYfm",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": true,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/82168&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2SFJj16aqI3uaNeCbmSYfm",
+      "fecha_consulta": "2026-12-29T22:01:41.066579"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "22:01",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El río Paranacito alcanzó los 2.58 metros y superó el nivel de alerta, quedando a sólo dos centímetros de la marca de evacuación. Prefectura y Defensa Civil monitorean de cerca la situación en Villa P",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "c8779a1c4e4fe24726952a5d2c192c9acd4fe2653218e1d3115593123c4d2149"
+  ],
+  "fecha_iso": "2026-12-29T22:01:41.066579",
+  "fecha_inicio_iso": "2026-12-29T22:01:41.066579",
+  "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:41.066579",
+  "fecha_publicacion": "29 de Diciembre de 2026, 22:01 hs",
+  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
+  "archivo": "2026-12-29-rio-paranacito-supera-altura-de-alerta.json"
+}

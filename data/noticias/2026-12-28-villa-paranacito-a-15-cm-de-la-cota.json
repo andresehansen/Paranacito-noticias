@@ -38,6 +38,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/82148&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw25IaPqi5vxfHdKsoJqH_TC",
       "fecha_consulta": "2026-12-28T18:36:29.200484"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88510287&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2KEGB06NJmZk8EdjFwcz2Z",
+      "fecha_consulta": "2026-12-29T22:01:43.504399"
     }
   ],
   "cronologia_actualizaciones": [
@@ -54,16 +59,24 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Se aportan datos hidrológicos exactos: la altura actual del río es de 2.52 metros, superando la altura de alerta fijada en 2.30 metros, y se especifica la cota de evacuación en 2.60 metros (con nivel de evacuación general mencionado en 3.10 metros).",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:01",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se aporta el dato técnico preciso de la medición actual (2,52 m), la marca exacta de alerta (2,30 m) y la cota de evacuación numérica (2,60 m), confirmando que el río continúa en estado creciente.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "148b8d81323c91cdddb7d2212b603a790e224388bca8d16bfee8c4fd574ea016",
-    "eef85fec2cba6bfe9184b84a320e6b3a6d4bb34d20639cde75b0dcc6518ed9d8"
+    "eef85fec2cba6bfe9184b84a320e6b3a6d4bb34d20639cde75b0dcc6518ed9d8",
+    "518c33a95164d0ec8182151d9cc243466ee7a61b9758eff578167716a5ef4b21"
   ],
   "fecha_iso": "2026-12-28T04:55:24.224076",
   "fecha_inicio_iso": "2026-12-28T04:55:24.224076",
-  "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:29.200484",
+  "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:43.504399",
   "fecha_publicacion": "28 de Diciembre de 2026, 04:55 hs",
-  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
   "archivo": "2026-12-28-villa-paranacito-a-15-cm-de-la-cota.json"
 }

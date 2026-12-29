@@ -38,6 +38,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/el-pico-creciente-del-rio-parana-sera-alrededor-del-10-enero-aviso-juan-borus-n10299957.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0SEARfOM2EZE0nanQkE2qv",
       "fecha_consulta": "2026-12-29T02:46:39.547698"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88514546&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw26Wq7qzmSJHSv8H2yvlWtZ",
+      "fecha_consulta": "2026-12-29T22:01:42.819717"
     }
   ],
   "cronologia_actualizaciones": [
@@ -54,16 +59,24 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Se menciona al especialista Juan Borus como la fuente de la estimación del pico de la creciente y se confirma una próxima reunión con él por parte de la Junta de Defensa Civil.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:01",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se menciona específicamente a Juan Borus como la fuente de la información sobre la fecha del pico de creciente y se confirma una reunión próxima con él y la Junta de Defensa Civil de Villa Paranacito.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "fbda7bcef6e39b60ce81f43695df64e3adf3bc8d32e012d9b3015e7743770050",
-    "b9c485d6c61702bc4e85b1274f6609804b6d95fb3c95848a85f30f56de824173"
+    "b9c485d6c61702bc4e85b1274f6609804b6d95fb3c95848a85f30f56de824173",
+    "8884024daf155029d9ffe60b0b2a7ed1511801a0052dfbea2b8a0d61ad1b5bf3"
   ],
   "fecha_iso": "2026-12-28T18:36:21.558520",
   "fecha_inicio_iso": "2026-12-28T18:36:21.558520",
-  "fecha_ultima_actualizacion_iso": "2026-12-29T02:46:39.547698",
+  "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:42.819717",
   "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
-  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 02:46 hs",
+  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
   "archivo": "2026-12-28-creciente-rio-parana-pico-enero-villa-paranacito.json"
 }

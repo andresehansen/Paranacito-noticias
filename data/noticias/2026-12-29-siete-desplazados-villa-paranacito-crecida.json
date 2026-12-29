@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-29-siete-desplazados-villa-paranacito-crecida",
+  "titulo": "Reportan siete vecinos desplazados en Villa Paranacito tras la crecida de los ríos en el Delta",
+  "copete": "La Municipalidad de Villa Paranacito y Defensa Civil monitorean de cerca la situación hídrica en las zonas insulares y ribereñas del sur entrerriano, donde las familias afectadas reciben asistencia directa.",
+  "cuerpo": [
+    "Las oscilaciones en los niveles de los cursos de agua del sur entrerriano generaron complicaciones en el departamento Islas del Ibicuy, registrándose un total de siete personas desplazadas en Villa Paranacito. Las familias debieron dejar temporariamente sus hogares debido al avance del agua sobre las zonas bajas y ribereñas, un fenómeno que mantiene en alerta a los pobladores del Delta.",
+    "Desde el Comité de Emergencia local indicaron que se están monitoreando los hidrómetros de manera permanente y se articulan tareas de asistencia social y sanitaria para los isleños afectados. La crecida, que también registra impactos menores en localidades vecinas de la cuenca del río Uruguay, movilizó a los equipos comunales para garantizar la entrega de provisiones y elementos de primera necesidad.",
+    "Esta situación genera complicaciones directas en la vida cotidiana de los vecinos del Delta, afectando los muelles de acceso, los caminos de tierra en zonas de islas y los trayectos habituales de las embarcaciones de transporte fluvial. Para las familias que dependen de la producción isleña y la conectividad diaria, cada crecida representa un desafío logístico que requiere el acompañamiento constante del Estado municipal.",
+    "Las autoridades recuerdan a la comunidad la importancia de extremar los cuidados, asegurar las amarras de las embarcaciones y reportar cualquier emergencia a los números oficiales del municipio o Prefectura Naval Argentina. Se solicita a los vecinos mantenerse informados a través de los canales comunitarios ante posibles nuevas variaciones en la altura de los ríos durante los próximos días."
+  ],
+  "resumen": "Se registran siete personas desplazadas en Villa Paranacito a causa de la crecida de los ríos en el Delta. El municipio y los equipos de emergencia brindan asistencia a las familias afectadas mientras monitorean el nivel del agua.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Delta de Entre Rios",
+    "Islas del Ibicuy",
+    "crecida",
+    "emergencia hidrica"
+  ],
+  "slug": "siete-desplazados-villa-paranacito-crecida",
+  "resumen_whatsapp": "🌊 Registran siete personas desplazadas en Villa Paranacito por la crecida del río. El municipio asiste a las familias afectadas. 🚤",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/125004-encontraron-la-nina-de-4-anos-desaparecida-en-concepcion-del-uruguay&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0aTZ0RrB75t_Ohh6VA2nzS",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/125004-encontraron-la-nina-de-4-anos-desaparecida-en-concepcion-del-uruguay&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0aTZ0RrB75t_Ohh6VA2nzS",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/125004-encontraron-la-nina-de-4-anos-desaparecida-en-concepcion-del-uruguay&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0aTZ0RrB75t_Ohh6VA2nzS",
+      "fecha_consulta": "2026-12-29T22:01:27.772771"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "22:01",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se registran siete personas desplazadas en Villa Paranacito a causa de la crecida de los ríos en el Delta. El municipio y los equipos de emergencia brindan asistencia a las familias afectadas mientras",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "2cbb17686967d8e423000e30f0c34bd3092af7780c34e7d10918b4b4f7b9d9e5"
+  ],
+  "fecha_iso": "2026-12-29T22:01:27.772771",
+  "fecha_inicio_iso": "2026-12-29T22:01:27.772771",
+  "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:27.772771",
+  "fecha_publicacion": "29 de Diciembre de 2026, 22:01 hs",
+  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
+  "archivo": "2026-12-29-siete-desplazados-villa-paranacito-crecida.json"
+}
