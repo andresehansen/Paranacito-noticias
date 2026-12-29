@@ -1,5 +1,68 @@
 [
   {
+    "acontecimiento_id": "2026-12-27-monitoreo-crecida-rio-villa-paranacito",
+    "slug": "monitoreo-crecida-rio-villa-paranacito",
+    "titulo": "Monitoreo fluvial en Villa Paranacito: el río marca 2,35 metros ante la crecida que afecta a la provincia",
+    "copete": "Mientras el río Uruguay registra niveles críticos en el norte entrerriano, las autoridades locales de Villa Paranacito y el Delta de las Islas del Ibicuy mantienen un estrecho seguimiento de la altura del agua y el impacto en las zonas bajas.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "crecida",
+      "río",
+      "Delta"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 4,
+    "fecha_publicacion": "27 de Diciembre de 2026, 20:23 hs",
+    "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 02:46 hs",
+    "fecha_inicio_iso": "2026-12-27T20:23:23.129787",
+    "fecha_ultima_actualizacion_iso": "2026-12-29T02:46:52.197024",
+    "resumen_whatsapp": "🌊 Villa Paranacito en 2,35 metros: monitorean la crecida del río en el Delta. Mantenete informado y precavido. 🚤"
+  },
+  {
+    "acontecimiento_id": "2026-12-28-villa-paranacito-altura-rio-estable-crecida",
+    "slug": "villa-paranacito-altura-rio-estable-crecida",
+    "titulo": "Villa Paranacito se mantiene en 2,25 metros de altura de forma estable frente a la crecida en la región",
+    "copete": "Mientras varias localidades entrerrianas superan el nivel de evacuación por las crecidas, el hidrómetro local en Villa Paranacito registra 2,25 metros con comportamiento estable.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Crecida",
+      "Altura del Rio",
+      "Prefectura"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 5,
+    "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
+    "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 02:46 hs",
+    "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
+    "fecha_ultima_actualizacion_iso": "2026-12-29T02:46:51.540094",
+    "resumen_whatsapp": "🌊 Villa Paranacito se mantiene estable en 2,25 metros frente a las crecidas regionales. Monitoreo constante en el Delta."
+  },
+  {
     "acontecimiento_id": "2026-12-28-alerta-meteorologica-tormentas-fuertes-villa-paranacito",
     "slug": "alerta-meteorologica-tormentas-fuertes-villa-paranacito",
     "titulo": "Alerta meteorológica en Villa Paranacito y el Delta: prevén tormentas fuertes, ráfagas y posible caída de granizo",
@@ -83,64 +146,6 @@
     "fecha_inicio_iso": "2026-12-28T18:36:13.299097",
     "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:13.299097",
     "resumen_whatsapp": "🌊 Monitoreo en Villa Paranacito: sin familias evacuadas por la creciente en el departamento Islas del Ibicuy. Seguimiento preventivo oficial."
-  },
-  {
-    "acontecimiento_id": "2026-12-28-villa-paranacito-altura-rio-estable-crecida",
-    "slug": "villa-paranacito-altura-rio-estable-crecida",
-    "titulo": "Villa Paranacito se mantiene en 2,25 metros de altura de forma estable frente a la crecida en la región",
-    "copete": "Mientras varias localidades entrerrianas superan el nivel de evacuación por las crecidas, el hidrómetro local en Villa Paranacito registra 2,25 metros con comportamiento estable.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Crecida",
-      "Altura del Rio",
-      "Prefectura"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": true,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
-    "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
-    "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
-    "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:05.697449",
-    "resumen_whatsapp": "🌊 Villa Paranacito se mantiene estable en 2,25 metros frente a las crecidas regionales. Monitoreo constante en el Delta."
-  },
-  {
-    "acontecimiento_id": "2026-12-27-monitoreo-crecida-rio-villa-paranacito",
-    "slug": "monitoreo-crecida-rio-villa-paranacito",
-    "titulo": "Monitoreo fluvial en Villa Paranacito: el río marca 2,35 metros ante la crecida que afecta a la provincia",
-    "copete": "Mientras el río Uruguay registra niveles críticos en el norte entrerriano, las autoridades locales de Villa Paranacito y el Delta de las Islas del Ibicuy mantienen un estrecho seguimiento de la altura del agua y el impacto en las zonas bajas.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "crecida",
-      "río",
-      "Delta"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 3,
-    "fecha_publicacion": "27 de Diciembre de 2026, 20:23 hs",
-    "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 04:55 hs",
-    "fecha_inicio_iso": "2026-12-27T20:23:23.129787",
-    "fecha_ultima_actualizacion_iso": "2026-12-28T04:55:28.943109",
-    "resumen_whatsapp": "🌊 Villa Paranacito en 2,35 metros: monitorean la crecida del río en el Delta. Mantenete informado y precavido. 🚤"
   },
   {
     "acontecimiento_id": "2026-12-28-reporte-pesca-navegacion-villa-paranacito-rio-alto",

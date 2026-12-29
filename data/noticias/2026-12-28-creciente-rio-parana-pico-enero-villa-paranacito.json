@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/interes-general/2026/12/28/borus-el-pico-de-creciente-del-parana-sera-alrededor-del-10-de-enero-hay-un-escenario-complicado&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3vDY38QjRYRXiw4Us9vXD-",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/interes-general/2026/12/28/borus-el-pico-de-creciente-del-parana-sera-alrededor-del-10-de-enero-hay-un-escenario-complicado&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3vDY38QjRYRXiw4Us9vXD-",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Baja",
   "es_alerta": false,
   "requiere_revision": true,
@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/interes-general/2026/12/28/borus-el-pico-de-creciente-del-parana-sera-alrededor-del-10-de-enero-hay-un-escenario-complicado&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3vDY38QjRYRXiw4Us9vXD-",
       "fecha_consulta": "2026-12-28T18:36:21.558520"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/el-pico-creciente-del-rio-parana-sera-alrededor-del-10-enero-aviso-juan-borus-n10299957.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0SEARfOM2EZE0nanQkE2qv",
+      "fecha_consulta": "2026-12-29T02:46:39.547698"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "La Junta de Defensa Civil de Villa Paranacito monitorea de cerca la creciente del río Paraná, cuyo pico se espera para el 10 de enero. Autoridades y vecinos se preparan con medidas preventivas para mi",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "02:46",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se menciona al especialista Juan Borus como la fuente de la estimación del pico de la creciente y se confirma una próxima reunión con él por parte de la Junta de Defensa Civil.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "fbda7bcef6e39b60ce81f43695df64e3adf3bc8d32e012d9b3015e7743770050"
+    "fbda7bcef6e39b60ce81f43695df64e3adf3bc8d32e012d9b3015e7743770050",
+    "b9c485d6c61702bc4e85b1274f6609804b6d95fb3c95848a85f30f56de824173"
   ],
   "fecha_iso": "2026-12-28T18:36:21.558520",
   "fecha_inicio_iso": "2026-12-28T18:36:21.558520",
-  "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:21.558520",
+  "fecha_ultima_actualizacion_iso": "2026-12-29T02:46:39.547698",
   "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
-  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 02:46 hs",
   "archivo": "2026-12-28-creciente-rio-parana-pico-enero-villa-paranacito.json"
 }

@@ -43,6 +43,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88504402&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2W0NaneCqrwDyotC84UBWF",
       "fecha_consulta": "2026-12-28T04:55:28.943109"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.diariodebatepregon.com/provinciales/situacion-hidrica-en-entre-rios-nivel-verde-meteorologico-y-alertas-en-el-sur-provincial&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3llXev03xqZTfywsjAPNlA",
+      "fecha_consulta": "2026-12-29T02:46:52.197024"
     }
   ],
   "cronologia_actualizaciones": [
@@ -66,17 +71,25 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Se detalla la cifra de al menos 62 personas evacuadas y se menciona que Villa Paranacito superó el nivel de alerta y sigue en crecimiento, aportando un dato cuantitativo adicional sobre los afectados.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "02:46",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo cable detalla la altura actual exacta del río en Villa Paranacito (2,52 m), especificando que el nivel de alerta es a los 2,30 m y el de evacuación a los 2,60 m, además de mencionar un nivel verde meteorológico.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "9c66cac339c5ec0b6a7aa39bdd237faa7a1f2e3205bfab2d37076ecde59ab8c3",
     "2191d3eaa4a05ffe709ca70dc58f7d98a1514b0cac8aa7b63fbe0ff8efd1adde",
-    "1cc9f5ba81308bf061c78d2ecf414799e98fe769cc49f44e1bb158d78b55dd26"
+    "1cc9f5ba81308bf061c78d2ecf414799e98fe769cc49f44e1bb158d78b55dd26",
+    "5864fb5ac9feed8e6b9b5a3a7a3720343b85bc4ead273a922535b98e284c29f6"
   ],
   "fecha_iso": "2026-12-27T20:23:23.129787",
   "fecha_inicio_iso": "2026-12-27T20:23:23.129787",
-  "fecha_ultima_actualizacion_iso": "2026-12-28T04:55:28.943109",
+  "fecha_ultima_actualizacion_iso": "2026-12-29T02:46:52.197024",
   "fecha_publicacion": "27 de Diciembre de 2026, 20:23 hs",
-  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 04:55 hs",
+  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 02:46 hs",
   "archivo": "2026-12-27-monitoreo-crecida-rio-villa-paranacito.json"
 }

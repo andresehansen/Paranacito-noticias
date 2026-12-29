@@ -33,6 +33,26 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/entre-rios-siete-ciudades-superan-el-nivel-evacuacion-crecidas-rios-parana-y-uruguay-n10299865.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1uR0Q8aTX0wPOY5ihdHlAP",
       "fecha_consulta": "2026-12-28T18:36:05.697449"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://entremediosweb.com/que-pasa-con-los-rios-este-lunes-evacuacion-estacionaria-en-el-parana-y-crecida-en-el-uruguay/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2JHViLrhwhW-8Ez-0c2SFW",
+      "fecha_consulta": "2026-12-29T02:46:43.848792"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.eldiaonline.com/inundaciones-en-la-provincia-la-altura-de-los-rios-y-la-cantidad-de-evacuados-en-cada-localidad&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw21JV8TNpOwCV_WfQQe7hg5",
+      "fecha_consulta": "2026-12-29T02:46:46.888628"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88508293&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3QVhSVViXLAJ9CSnU1QqTn",
+      "fecha_consulta": "2026-12-29T02:46:47.713618"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://entremediosweb.com/crecida-de-los-rios-en-entre-rios-el-detalle-oficial-de-evacuados-y-alturas-localidad-por-localidad/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw30U34t8jrvIVp2O-T0NvXO",
+      "fecha_consulta": "2026-12-29T02:46:51.540094"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +62,47 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El hidrómetro de Villa Paranacito registra 2,25 metros de manera estable frente a la crecida de ríos en la provincia. La situación trae alivio al Delta, mientras Prefectura y el Municipio monitorean l",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "02:46",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se actualizan las mediciones hidrológicas del lunes: Villa Paranacito registra 2,52 m (en alerta y creciendo) y se incluye el dato de Ibicuy con 2,03 m (en alerta y creciendo).",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "02:46",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo cable actualiza la altura del río a 2,52 metros (indicando estado de alerta y que sigue creciendo, frente a los 2,25 metros estables anteriores), la altura del nivel de alerta (2,30 mts) y el umbral de evacuación (2,60 mts), además de reportar la presencia de dos familias autoevacuadas.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "02:46",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se menciona que a nivel provincial Entre Ríos continúa el monitoreo general de los ríos y se incluye a Hernandarias con 6,25 metros estacionario junto con la mención conjunta de Ibicuy, Gualeguaychú y Boca del Gualeguaychú.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "02:46",
+      "fecha": "2026-12-29",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo cable actualiza la altura de Villa Paranacito a 2,52 metros indicando que está en estado de alerta (con nivel de alerta en 2,30 m y evacuación en 2,60 m) y que el río continúa creciendo, a diferencia del reporte anterior que la situaba en 2,25 metros estables.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "198123af6392951e2dabfd7fbada72a58f62b48a34dc509b653fbc91cc514795"
+    "198123af6392951e2dabfd7fbada72a58f62b48a34dc509b653fbc91cc514795",
+    "48163e9c0fce5cc65fd2781f8ceb6d7bee51aec7ab291d8889f9f0b23c19c076",
+    "f1b4523c31ec0e8fcbc667a9202ad94bdc6b13e87d97272dd13f74a5f5cc848f",
+    "d634ef72ad032e30ad64df1c228def3680b45c3c73784572c59980aa269b8a09",
+    "d7ab5eb654de49ed8f2d25deeea6b0fa29ce33280200cb697d07c6ddf9d40412"
   ],
   "fecha_iso": "2026-12-28T18:36:05.697449",
   "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
-  "fecha_ultima_actualizacion_iso": "2026-12-28T18:36:05.697449",
+  "fecha_ultima_actualizacion_iso": "2026-12-29T02:46:51.540094",
   "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
-  "fecha_ultima_actualizacion": "28 de Diciembre de 2026, 18:36 hs",
+  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 02:46 hs",
   "archivo": "2026-12-28-villa-paranacito-altura-rio-estable-crecida.json"
 }
