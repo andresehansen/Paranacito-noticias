@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-30-crecen-evacuaciones-villa-paranacito-lluvia-crecida-rio",
+  "titulo": "Crecen las evacuaciones en Villa Paranacito tras el registro de 112 milímetros de lluvia y la crecida del río",
+  "copete": "El Municipio de Islas del Ibicuy asiste a cinco familias evacuadas y otras cinco autoevacuadas en Villa Paranacito, tras un temporal que dejó más de un centenar de milímetros caídos en la región.",
+  "cuerpo": [
+    "Las intensas precipitaciones registradas en los últimos días, que acumularon 112 milímetros en la zona, sumadas al repunte sostenido de los niveles hidrométricos, comenzaron a generar complicaciones concretas en el ejido urbano y rural de Villa Paranacito. De acuerdo con los reportes oficiales de asistencia social, el número de familias afectadas que debieron dejar sus hogares pasó de dos a cinco en las últimas horas, a las que se suman otras cinco que optaron por el autoevacuamiento preventivo hacia zonas más altas.",
+    "El Comité de Emergencia local, en coordinación con Defensa Civil y el área social del Municipio de Islas del Ibicuy, se encuentra monitoreando de cerca la evolución del río Paranacito y los arroyos tributarios del sur entrerriano. Las autoridades comunales informaron que se están relevando las necesidades básicas de los afectados, garantizando la provisión de alimentos, asistencia sanitaria y elementos de primera necesidad tanto en el casco urbano como en las zonas de islas más vulnerables al avance del agua.",
+    "Para los vecinos isleños y ribereños, este escenario meteorológico impacta de manera directa en la conectividad fluvial, los caminos de tierra y las actividades productivas tradicionales de la región del Delta. Las instituciones locales recomiendan extremar las precauciones en el transánsito por los muelles y caminos anegados, así como asegurar las embarcaciones y prevenir la acumulación de agua que pueda favorecer la proliferación de vectores.",
+    "Se solicita a la comunidad mantenerse informada exclusivamente a través de los canales oficiales del Municipio de Villa Paranacito y Defensa Civil. Ante cualquier emergencia o necesidad de asistencia por ingreso de agua a los hogares, los vecinos pueden comunicarse de manera directa con las guardia locales de bomberos, salud y servicios públicos dispuestas para la contingencia."
+  ],
+  "resumen": "Villa Paranacito registra cinco familias evacuadas y cinco autoevacuadas tras caer 112 mm de lluvia y subir el nivel del río. El municipio y Defensa Civil asisten a los afectados y monitorean la situación en todo el Delta.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "crecida del rio",
+    "evacuados",
+    "clima"
+  ],
+  "slug": "crecen-evacuaciones-villa-paranacito-lluvia-crecida-rio",
+  "resumen_whatsapp": "🌊🌧️ Villa Paranacito: 5 familias evacuadas y 5 autoevacuadas tras 112 mm de lluvia y la crecida del río. Monitoreo oficial.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/provinciales/2026/12/30/el-rio-subio-llovieron-112-milimetros-y-en-parana-los-evacuados-siguen-siendo-los-mismos&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw23WRduysUZeDZfKZlZfIwr",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/provinciales/2026/12/30/el-rio-subio-llovieron-112-milimetros-y-en-parana-los-evacuados-siguen-siendo-los-mismos&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw23WRduysUZeDZfKZlZfIwr",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": true,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/provinciales/2026/12/30/el-rio-subio-llovieron-112-milimetros-y-en-parana-los-evacuados-siguen-siendo-los-mismos&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw23WRduysUZeDZfKZlZfIwr",
+      "fecha_consulta": "2026-12-30T21:49:29.090633"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito registra cinco familias evacuadas y cinco autoevacuadas tras caer 112 mm de lluvia y subir el nivel del río. El municipio y Defensa Civil asisten a los afectados y monitorean la situa",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "00bea4c9ae4fe037d8e7084efdfa54180ccc1b25711faeae0368b465b2df1ad1"
+  ],
+  "fecha_iso": "2026-12-30T21:49:29.090633",
+  "fecha_inicio_iso": "2026-12-30T21:49:29.090633",
+  "fecha_ultima_actualizacion_iso": "2026-12-30T21:49:29.090633",
+  "fecha_publicacion": "30 de Diciembre de 2026, 21:49 hs",
+  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 21:49 hs",
+  "archivo": "2026-12-30-crecen-evacuaciones-villa-paranacito-lluvia-crecida-rio.json"
+}

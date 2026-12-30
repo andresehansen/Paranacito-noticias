@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-30-villa-paranacito-evacuados-y-complicaciones-por-lluvias",
+  "titulo": "Villa Paranacito: Registran evacuados y complicaciones en caminos por las intensas lluvias en la región",
+  "copete": "Las precipitaciones recientes provocaron familias desplazadas y anegamientos en zonas vulnerables de Villa Paranacito, afectando la circulación y la vida cotidiana en el Delta.",
+  "cuerpo": [
+    "Las recientes inclemencias climáticas que azotaron a la región del sur entrerriano generaron anegamientos y complicaciones severas en distintos puntos de Villa Paranacito y sus alrededores. Las intensas precipitaciones caídas en las últimas horas provocaron la subida de los arroyos y el acumulamiento de agua en caminos rurales y sectores ribereños, afectando directamente la conectividad terrestre y la tranquilidad de los vecinos.",
+    "De acuerdo con los reportes oficiales emitidos en Villa Paranacito, la situación hídrica actual demandó la asistencia directa a la comunidad, contabilizándose hasta el momento dos personas evacuadas y otras cinco en condición de autoevacuados. Las autoridades locales y los equipos de emergencia se encuentran monitoreando de manera permanente el comportamiento de los cursos de agua para asistir a quienes lo necesiten.",
+    "El impacto del temporal no solo se refleja en el agua acumulada, sino también en el deterioro de los caminos de tierra y los accesos principales. Los vecinos de zonas afectadas denuncian que el paso de vehículos pesados y particulares genera un oleaje que perjudica directamente a las viviendas ubicadas a la vera de los caminos anegados, ingresando agua a los hogares y complicando la circulación vehicular y peatonal.",
+    "Desde el Municipio de Villa Paranacito y las áreas de Defensa Civil se reiteraron las recomendaciones de circular con extrema precaución, evitar transitar por caminos rurales en mal estado para no agravar la situación de las viviendas linderas y reportar cualquier emergencia a los números oficiales habilitados para la asistencia en la zona insular y continental."
+  ],
+  "resumen": "Las intensas lluvias en Villa Paranacito dejaron un saldo de dos evacuados y cinco autoevacuados. Se registran caminos anegados y complicaciones por el tránsito en zonas ribereñas.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Delta de Entre Ríos",
+    "evacuados",
+    "clima",
+    "lluvias"
+  ],
+  "slug": "villa-paranacito-evacuados-y-complicaciones-por-lluvias",
+  "resumen_whatsapp": "⚠️ Villa Paranacito: Reportan evacuados y caminos anegados tras las intensas lluvias. Conocé los detalles. 🌧️",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://plazaweb.com.ar/bajada-grande-quedo-aislada-por-las-lluvias/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3SUP09M-3ANefm3meMvRcu",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://plazaweb.com.ar/bajada-grande-quedo-aislada-por-las-lluvias/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3SUP09M-3ANefm3meMvRcu",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://plazaweb.com.ar/bajada-grande-quedo-aislada-por-las-lluvias/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3SUP09M-3ANefm3meMvRcu",
+      "fecha_consulta": "2026-12-30T21:49:14.661642"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Las intensas lluvias en Villa Paranacito dejaron un saldo de dos evacuados y cinco autoevacuados. Se registran caminos anegados y complicaciones por el tránsito en zonas ribereñas.",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "3951ea6f4f2c85797e6e585b8bb45a155078aa0f0794a971e443654bd656307c"
+  ],
+  "fecha_iso": "2026-12-30T21:49:14.661642",
+  "fecha_inicio_iso": "2026-12-30T21:49:14.661642",
+  "fecha_ultima_actualizacion_iso": "2026-12-30T21:49:14.661642",
+  "fecha_publicacion": "30 de Diciembre de 2026, 21:49 hs",
+  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 21:49 hs",
+  "archivo": "2026-12-30-villa-paranacito-evacuados-y-complicaciones-por-lluvias.json"
+}

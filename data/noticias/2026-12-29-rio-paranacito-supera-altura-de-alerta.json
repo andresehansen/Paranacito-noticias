@@ -43,6 +43,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://portal.entrerios.gov.ar/noticias/82194&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1MpO_d5FXykqSjuhN24AQ7",
       "fecha_consulta": "2026-12-30T15:47:33.835103"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://plazaweb.com.ar/entre-rios-al-menos-116-familias-evacuadas-y-autoevacuadas-por-la-creciente-y-las-lluvias/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2hdAoRd_wSEVmxerrKKyCF",
+      "fecha_consulta": "2026-12-30T21:49:46.410093"
     }
   ],
   "cronologia_actualizaciones": [
@@ -52,15 +57,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El río Paranacito alcanzó los 2.58 metros y superó el nivel de alerta, quedando a sólo dos centímetros de la marca de evacuación. Prefectura y Defensa Civil monitorean de cerca la situación en Villa P",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "c8779a1c4e4fe24726952a5d2c192c9acd4fe2653218e1d3115593123c4d2149"
+    "c8779a1c4e4fe24726952a5d2c192c9acd4fe2653218e1d3115593123c4d2149",
+    "016eae46009d7e4ed9f0916e6a9c39e98e07a2a55c5155b0418ab3889f766914"
   ],
   "fecha_iso": "2026-12-29T22:01:41.066579",
   "fecha_inicio_iso": "2026-12-29T22:01:41.066579",
-  "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:41.066579",
+  "fecha_ultima_actualizacion_iso": "2026-12-30T21:49:46.410093",
   "fecha_publicacion": "29 de Diciembre de 2026, 22:01 hs",
-  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
+  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 21:49 hs",
   "archivo": "2026-12-29-rio-paranacito-supera-altura-de-alerta.json"
 }

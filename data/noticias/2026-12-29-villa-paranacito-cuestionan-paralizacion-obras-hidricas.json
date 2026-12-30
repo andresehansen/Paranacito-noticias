@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.perfil.com/canal-e/exsecretario-de-agricultura-ganaderia-y-pesca-cuestiono-a-milei-por-las-obras-hidricas-paralizadas-y-pidio-acelerar-la-baja-de-retenciones-aF3lK0w00RbN&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1vDSHOIqrHjDbOrL_rtQu5",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.perfil.com/canal-e/exsecretario-de-agricultura-ganaderia-y-pesca-cuestiono-a-milei-por-las-obras-hidricas-paralizadas-y-pidio-acelerar-la-baja-de-retenciones-aF3lK0w00RbN&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1vDSHOIqrHjDbOrL_rtQu5",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Media",
   "es_alerta": false,
   "requiere_revision": false,
@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.perfil.com/canal-e/exsecretario-de-agricultura-ganaderia-y-pesca-cuestiono-a-milei-por-las-obras-hidricas-paralizadas-y-pidio-acelerar-la-baja-de-retenciones-aF3lK0w00RbN&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1vDSHOIqrHjDbOrL_rtQu5",
       "fecha_consulta": "2026-12-29T22:01:02.357870"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lanacion.com.ar/economia/campo/inundaciones-un-exsecretario-de-agricultura-presento-un-amparo-por-el-manejo-del-fondo-hidrico-nid30122026/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1tBp3kpwsse1osHcA46Ncn",
+      "fecha_consulta": "2026-12-30T21:49:05.442839"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El exsecretario Juan José Bahillo cuestionó la paralización de obras hídricas en Villa Paranacito, Colón y San José. Vecinos y productores del Delta advierten sobre el riesgo que implica frenar proyec",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se detalla que el exsecretario Juan José Bahillo presentó una acción legal (un amparo) con el patrocinio del abogado Vladimir Alejandro Nichajew en relación con el manejo de la situación y las inundaciones en Villa Paranacito.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "1731425dc5422a27d5f58066deedf4a6a9256aefce6f07eec9fc62de572dbbac"
+    "1731425dc5422a27d5f58066deedf4a6a9256aefce6f07eec9fc62de572dbbac",
+    "0e5acadd75c11bdc7c665d7c72c34dc55825d86dff486bd97d19bf9d37d59c7b"
   ],
   "fecha_iso": "2026-12-29T22:01:02.357870",
   "fecha_inicio_iso": "2026-12-29T22:01:02.357870",
-  "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:02.357870",
+  "fecha_ultima_actualizacion_iso": "2026-12-30T21:49:05.442839",
   "fecha_publicacion": "29 de Diciembre de 2026, 22:01 hs",
-  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
+  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 21:49 hs",
   "archivo": "2026-12-29-villa-paranacito-cuestionan-paralizacion-obras-hidricas.json"
 }

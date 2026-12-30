@@ -1,5 +1,64 @@
 [
   {
+    "acontecimiento_id": "2026-12-29-rio-paranacito-supera-altura-de-alerta",
+    "slug": "rio-paranacito-supera-altura-de-alerta",
+    "titulo": "El río Paranacito supera la altura de alerta y se ubica a pocos centímetros de la marca de evacuación",
+    "copete": "Con una medición actual de 2.58 metros, Prefectura Naval y Defensa Civil mantienen el seguimiento constante frente a la crecida que afecta a Villa Paranacito y la región insular de Islas del Ibicuy.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "crecida del rio",
+      "alerta",
+      "Prefectura Naval"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "29 de Diciembre de 2026, 22:01 hs",
+    "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 21:49 hs",
+    "fecha_inicio_iso": "2026-12-29T22:01:41.066579",
+    "fecha_ultima_actualizacion_iso": "2026-12-30T21:49:46.410093",
+    "resumen_whatsapp": "🌊 Atención Villa Paranacito: El río llegó a 2.58m y superó el nivel de alerta. Seguimiento estricto ante la cercanía de la marca de evacuación."
+  },
+  {
+    "acontecimiento_id": "2026-12-30-crecen-evacuaciones-villa-paranacito-lluvia-crecida-rio",
+    "slug": "crecen-evacuaciones-villa-paranacito-lluvia-crecida-rio",
+    "titulo": "Crecen las evacuaciones en Villa Paranacito tras el registro de 112 milímetros de lluvia y la crecida del río",
+    "copete": "El Municipio de Islas del Ibicuy asiste a cinco familias evacuadas y otras cinco autoevacuadas en Villa Paranacito, tras un temporal que dejó más de un centenar de milímetros caídos en la región.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "crecida del rio",
+      "evacuados",
+      "clima"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "30 de Diciembre de 2026, 21:49 hs",
+    "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 21:49 hs",
+    "fecha_inicio_iso": "2026-12-30T21:49:29.090633",
+    "fecha_ultima_actualizacion_iso": "2026-12-30T21:49:29.090633",
+    "resumen_whatsapp": "🌊🌧️ Villa Paranacito: 5 familias evacuadas y 5 autoevacuadas tras 112 mm de lluvia y la crecida del río. Monitoreo oficial."
+  },
+  {
     "acontecimiento_id": "2026-12-28-villa-paranacito-altura-rio-estable-crecida",
     "slug": "villa-paranacito-altura-rio-estable-crecida",
     "titulo": "Villa Paranacito se mantiene en 2,25 metros de altura de forma estable frente a la crecida en la región",
@@ -64,36 +123,6 @@
     "fecha_inicio_iso": "2026-12-28T04:55:24.224076",
     "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:43.504399",
     "resumen_whatsapp": "🚨 Villa Paranacito está a solo 15 cm de la cota de evacuación: Defensa Civil monitorea la crecida del río en el Delta. 🌊"
-  },
-  {
-    "acontecimiento_id": "2026-12-29-rio-paranacito-supera-altura-de-alerta",
-    "slug": "rio-paranacito-supera-altura-de-alerta",
-    "titulo": "El río Paranacito supera la altura de alerta y se ubica a pocos centímetros de la marca de evacuación",
-    "copete": "Con una medición actual de 2.58 metros, Prefectura Naval y Defensa Civil mantienen el seguimiento constante frente a la crecida que afecta a Villa Paranacito y la región insular de Islas del Ibicuy.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "crecida del rio",
-      "alerta",
-      "Prefectura Naval"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": true,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "29 de Diciembre de 2026, 22:01 hs",
-    "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
-    "fecha_inicio_iso": "2026-12-29T22:01:41.066579",
-    "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:41.066579",
-    "resumen_whatsapp": "🌊 Atención Villa Paranacito: El río llegó a 2.58m y superó el nivel de alerta. Seguimiento estricto ante la cercanía de la marca de evacuación."
   },
   {
     "acontecimiento_id": "2026-11-30-alerta-meteorologica-villa-paranacito-rio-estable",

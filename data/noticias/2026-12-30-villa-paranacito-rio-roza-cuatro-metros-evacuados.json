@@ -23,7 +23,7 @@
   "fuente_nombre": "Google Alerts - Villa Paranacito",
   "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/125058-si-sopla-fuerte-la-sudestada-el-rio-va-a-llegar-a-4_50-dice-un-prestador-de-la-ribera&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1q5yGZHV-NRibPrNCVpU3A",
   "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/125058-si-sopla-fuerte-la-sudestada-el-rio-va-a-llegar-a-4_50-dice-un-prestador-de-la-ribera&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1q5yGZHV-NRibPrNCVpU3A",
-  "estado": "Publicado",
+  "estado": "En desarrollo",
   "nivel_confiabilidad": "Media",
   "es_alerta": false,
   "requiere_revision": false,
@@ -38,6 +38,21 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/125049-las-inundaciones-obligan-a-trasladar-miles-de-animales-en-chaco-corrientes-y-entre-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw18mOzWzN4IWToGJ95lz8gV",
       "fecha_consulta": "2026-12-30T15:47:51.486594"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.paralelo32.com.ar/entre-rios-permanece-bajo-alerta-amarilla-y-hay-familias-evacuadas-en-varias-localidades&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0J5nM0mD2ZlPUR7dkDjLrv",
+      "fecha_consulta": "2026-12-30T21:49:38.238949"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.lapiramide.net/noticias/2026/12/30/371199-entre-rios-permanece-bajo-alerta-amarilla-y-continua-el-monitoreo-por-la-crecida-de-los-rios&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3O3rB2aaNRKxo5_oA1Tpd2",
+      "fecha_consulta": "2026-12-30T21:49:47.091663"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88522836&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw03n78-CL4EDiTVkxV26vRo",
+      "fecha_consulta": "2026-12-30T21:49:47.319399"
     }
   ],
   "cronologia_actualizaciones": [
@@ -47,15 +62,39 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El río roza los 4 metros en Villa Paranacito y ya se registran siete evacuados. Los ribereños advierten que una sudestada podría elevar el nivel hasta los 4,50 metros, por lo que se monitorea de cerca",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo cable actualiza la altura exacta del río en 2,45 metros (nivel de alerta) y ajusta la cifra de personas evacuadas a cinco.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Entre Ríos: cómo sigue la situación hídrica - Examedia",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "3409f593883e78d769c71d99c0c4a62e846b055a4e6f3e0bda578b06962ed426"
+    "3409f593883e78d769c71d99c0c4a62e846b055a4e6f3e0bda578b06962ed426",
+    "e8ac7e18646b39e52147526f595fe0ab6c4fa5f889ba525df7a4198e519a764c",
+    "580c951644c71d9888b96afe3021ebb0bab21305f78a8740102236f95857ee1e",
+    "5c54e46a632ce65d8ab1fcbf946d7b17bb2b06fbb6de40daa50c24b6c464ebe2"
   ],
   "fecha_iso": "2026-12-30T15:47:46.575324",
   "fecha_inicio_iso": "2026-12-30T15:47:46.575324",
-  "fecha_ultima_actualizacion_iso": "2026-12-30T15:47:46.575324",
+  "fecha_ultima_actualizacion_iso": "2026-12-30T21:49:47.319399",
   "fecha_publicacion": "30 de Diciembre de 2026, 15:47 hs",
-  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 15:47 hs",
+  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 21:49 hs",
   "archivo": "2026-12-30-villa-paranacito-rio-roza-cuatro-metros-evacuados.json"
 }
