@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-30-villa-paranacito-resiste-crecida-por-el-nino",
+  "titulo": "Villa Paranacito resiste el embate de la crecida: los 7.000 pobladores enfrentan el drama de las inundaciones por el fenómeno 'El Niño'",
+  "copete": "La cabecera del departamento Islas convive con la complejidad hídrica provocada por el avance del agua sobre las zonas ribereñas y los caminos del Delta entrerriano.",
+  "cuerpo": [
+    "Los pobladores de Villa Paranacito, cabecera del departamento Islas, continúan soportando el duro impacto de la crecida de los ríos y arroyos impulsada por el persistente fenómeno climático 'El Niño'. Con una población estimada en 7.000 habitantes, la comunidad isleña se encuentra en máxima alerta ante el desborde de los cursos de agua que afectan tanto a la zona urbana ribereña como a los diferentes parajes insulares de la región.",
+    "Autoridades locales, junto con la Junta de Defensa Civil y fuerzas de seguridad asentadas en el territorio, monitorean de manera constante las marcas hidrométricas para anticiparse a cualquier situación de emergencia. El comportamiento del río Paraná y sus afluentes mantiene en vilo a los vecinos, quienes debieron adaptar sus rutinas diarias y productivas a un escenario marcado por la presencia constante del agua.",
+    "Esta situación genera complicaciones directas en la vida cotidiana de los isleños, afectando la transitabilidad de los caminos rurales, los muelles y los servicios esenciales vinculados al transporte fluvial y la producción local. Las escuelas de islas y los centros de salud rural también operan bajo protocolos de seguimiento estricto para garantizar la asistencia a las familias que habitan en las zonas más vulnerables del Delta.",
+    "Desde el Municipio de Villa Paranacito se reitera la importancia de mantener las precauciones necesarias, asegurar embarcaciones, proteger animales de granja y comunicarse ante cualquier emergencia con los organismos locales de respuesta rápida como Bomberos Voluntarios, Prefectura Naval Argentina y el Hospital local."
+  ],
+  "resumen": "Los 7.000 habitantes de Villa Paranacito enfrentan el impacto de la crecida por el fenómeno 'El Niño'. Autoridades y fuerzas de seguridad monitorean la situación para garantizar la asistencia en las zonas ribereñas e insulares.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Inundaciones",
+    "El Niño",
+    "Delta de Entre Ríos"
+  ],
+  "slug": "villa-paranacito-resiste-crecida-por-el-nino",
+  "resumen_whatsapp": "🌊 Villa Paranacito en alerta: los 7.000 pobladores enfrentan el impacto de la crecida por 'El Niño'. Seguimiento constante en el Delta.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.eldia.com/opinion/miles-de-litoralenos-enfrentados-al-drama-de-las-inundaciones-por-el-el-nino-opinion_1798603741&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3yX5U_tj11ID7ijJRDr3zT",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.eldia.com/opinion/miles-de-litoralenos-enfrentados-al-drama-de-las-inundaciones-por-el-el-nino-opinion_1798603741&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3yX5U_tj11ID7ijJRDr3zT",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.eldia.com/opinion/miles-de-litoralenos-enfrentados-al-drama-de-las-inundaciones-por-el-el-nino-opinion_1798603741&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3yX5U_tj11ID7ijJRDr3zT",
+      "fecha_consulta": "2026-12-30T05:04:34.570211"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "05:04",
+      "fecha": "2026-12-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Los 7.000 habitantes de Villa Paranacito enfrentan el impacto de la crecida por el fenómeno 'El Niño'. Autoridades y fuerzas de seguridad monitorean la situación para garantizar la asistencia en las z",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "ce030717938e265dccf663c7c4c39858bff56f785f0273901b6e3742fa0c3c49"
+  ],
+  "fecha_iso": "2026-12-30T05:04:34.570211",
+  "fecha_inicio_iso": "2026-12-30T05:04:34.570211",
+  "fecha_ultima_actualizacion_iso": "2026-12-30T05:04:34.570211",
+  "fecha_publicacion": "30 de Diciembre de 2026, 05:04 hs",
+  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 05:04 hs",
+  "archivo": "2026-12-30-villa-paranacito-resiste-crecida-por-el-nino.json"
+}

@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-30-siete-evacuados-en-villa-paranacito-por-repunte-rios",
+  "titulo": "Siete evacuados en Villa Paranacito por el repunte de los ríos en el Delta del Paraná",
+  "copete": "El municipio y Defensa Civil asisten a siete personas afectadas por la crecida en la región insular, mientras se monitorea de cerca la altura de los cursos de agua.",
+  "cuerpo": [
+    "Villa Paranacito registra un total de siete personas evacuadas como consecuencia directa del repunte sostenido de los ríos en la región del Delta sur de Entre Ríos. La crecida, impulsada por las recientes condiciones hidrometeorológicas que afectan a toda la cuenca, comenzó a impactar con mayor fuerza en las zonas bajas e isleñas del Departamento Islas del Ibicuy, encendiendo las alertas en las autoridades locales.",
+    "Desde el Comité de Emergencia Municipal indicaron que se están coordinando tareas de asistencia directa junto a Prefectura Naval Argentina y Defensa Civil para garantizar la seguridad de las familias afectadas. Los equipos técnicos se encuentran recorriendo los arroyos y brazos del río para evaluar la situación de los pobladores que, debido a la geografía del Delta, sufren el ingreso paulatino del agua en sus terrenos.",
+    "Este fenómeno genera complicaciones cotidianas en la vida de los isleños, afectando especialmente los muelles particulares, los caminos internos y la conectividad fluvial que resulta indispensable para el traslado de vecinos, docentes y la producción local. Las autoridades sanitarias y de desarrollo social mantienen un seguimiento permanente para responder de manera inmediata ante cualquier eventualidad que requiera nuevos traslados o asistencia médica.",
+    "Se recomienda a los habitantes de las zonas ribereñas mantenerse informados a través de los canales oficiales del municipio, asegurar elementos que puedan ser arrastrados por la corriente y reportar cualquier emergencia ante las instituciones locales de primera respuesta."
+  ],
+  "resumen": "Siete personas fueron evacuadas en Villa Paranacito debido al repunte de los ríos en el Delta. Las autoridades locales y fuerzas de seguridad coordinan la asistencia a las familias afectadas mientras monitorean la evolución de la crecida.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Crecida",
+    "Evacuados",
+    "Delta del Paraná"
+  ],
+  "slug": "siete-evacuados-en-villa-paranacito-por-repunte-rios",
+  "resumen_whatsapp": "🌊 Hay 7 evacuados en Villa Paranacito por la crecida de los ríos. Defensa Civil y el municipio asisten a las familias afectadas. 🚤",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/124980-el-rio-gualeguaychu-permanece-en-3_96-metros-y-crece-la-preocupacion-por-el-pronostico-de-lluvias-y-vientos&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2DV50kHJc4kHULDpx5-_Zb",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/124980-el-rio-gualeguaychu-permanece-en-3_96-metros-y-crece-la-preocupacion-por-el-pronostico-de-lluvias-y-vientos&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2DV50kHJc4kHULDpx5-_Zb",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/124980-el-rio-gualeguaychu-permanece-en-3_96-metros-y-crece-la-preocupacion-por-el-pronostico-de-lluvias-y-vientos&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2DV50kHJc4kHULDpx5-_Zb",
+      "fecha_consulta": "2026-12-30T05:04:54.527605"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "05:04",
+      "fecha": "2026-12-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Siete personas fueron evacuadas en Villa Paranacito debido al repunte de los ríos en el Delta. Las autoridades locales y fuerzas de seguridad coordinan la asistencia a las familias afectadas mientras ",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "6736e811fc5f32b33d2716ed9466608c88376bdeb9598f616e4b642c20ae27db"
+  ],
+  "fecha_iso": "2026-12-30T05:04:54.527605",
+  "fecha_inicio_iso": "2026-12-30T05:04:54.527605",
+  "fecha_ultima_actualizacion_iso": "2026-12-30T05:04:54.527605",
+  "fecha_publicacion": "30 de Diciembre de 2026, 05:04 hs",
+  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 05:04 hs",
+  "archivo": "2026-12-30-siete-evacuados-en-villa-paranacito-por-repunte-rios.json"
+}
