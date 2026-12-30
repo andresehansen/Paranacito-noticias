@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-30-creciente-villa-paranacito-familias-evacuadas",
+  "titulo": "Creciente en Villa Paranacito: Registran familias evacuadas y alerta en el Delta",
+  "copete": "Las intensas precipitaciones y la crecida de los ríos afectan a Villa Paranacito y zonas de islas, dejando un saldo de familias asistidas y monitoreo constante por parte de Defensa Civil.",
+  "cuerpo": [
+    "La comunidad de Villa Paranacito y el sur del Delta entrerriano atraviesan horas de tensión debido a la crecida de los cursos de agua y las recientes lluvias que golpean la región. En el ejido urbano y las zonas insulares del departamento Islas del Ibicuy, la situación ya generó las primeras complicaciones habitacionales, obligando a los vecinos a redoblar los esfuerzos de prevención ante el avance del agua sobre las costas y Bajada Grande.",
+    "De acuerdo con los reportes oficiales brindados por las áreas de asistencia social y los organismos de emergencia locales, en Villa Paranacito se registran actualmente dos personas evacuadas y cinco autoevacuadas que debieron abandonar temporalmente sus hogares. Las autoridades comunales y provinciales mantienen un seguimiento estrecho de las marcas hidrométricas, evaluando permanentemente la evolución del caudal en los principales arroyos y ríos del delta sur.",
+    "Este panorama genera un impacto directo en la vida cotidiana de los isleños y productores de la región, afectando los caminos rurales, las defensas precarias y la logística de transporte fluvial indispensable para la conectividad y el traslado de insumos. Las familias ribereñas deben extremar los cuidados, asegurar sus bienes y estar atentas al estado de los muelles y pasos anegables, mientras los servicios de salud y seguridad municipal coordinan acciones de contención.",
+    "Desde el Municipio de Villa Paranacito y los equipos de emergencia se solicita a la población mantenerse informada a través de los canales oficiales y comunicarse de inmediato ante cualquier urgencia. Se recuerda la importancia de no aguardar hasta último momento para solicitar asistencia en caso de que el agua comience a ingresar a los domicilios, priorizando siempre la seguridad personal y familiar."
+  ],
+  "resumen": "Villa Paranacito registra familias evacuadas y autoevacuadas debido a la crecida del agua y las lluvias. Las autoridades locales monitorean la situación en el Delta y brindan asistencia a los afectados.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Creciente",
+    "Evacuados",
+    "Delta entrerriano"
+  ],
+  "slug": "creciente-villa-paranacito-familias-evacuadas",
+  "resumen_whatsapp": "🌊 Creciente en Villa Paranacito: reportan familias evacuadas y asistencia en las islas. 🚤 Mantenerse alerta.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/provinciales/2026/12/30/llovio-sobre-el-agua-bajada-grande-amanecio-aislada-y-ya-hay-110-familias-entrerrianas-fuera-de-sus-casas&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3y72oJs64flSxU02IHo9tT",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/provinciales/2026/12/30/llovio-sobre-el-agua-bajada-grande-amanecio-aislada-y-ya-hay-110-familias-entrerrianas-fuera-de-sus-casas&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3y72oJs64flSxU02IHo9tT",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/provinciales/2026/12/30/llovio-sobre-el-agua-bajada-grande-amanecio-aislada-y-ya-hay-110-familias-entrerrianas-fuera-de-sus-casas&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3y72oJs64flSxU02IHo9tT",
+      "fecha_consulta": "2026-12-30T15:47:42.570213"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "15:47",
+      "fecha": "2026-12-30",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito registra familias evacuadas y autoevacuadas debido a la crecida del agua y las lluvias. Las autoridades locales monitorean la situación en el Delta y brindan asistencia a los afectado",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "96b38d29c3cc5e19024b50f7e99537765f3bbc334e47d77b45483f4a2795d81d"
+  ],
+  "fecha_iso": "2026-12-30T15:47:42.570213",
+  "fecha_inicio_iso": "2026-12-30T15:47:42.570213",
+  "fecha_ultima_actualizacion_iso": "2026-12-30T15:47:42.570213",
+  "fecha_publicacion": "30 de Diciembre de 2026, 15:47 hs",
+  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 15:47 hs",
+  "archivo": "2026-12-30-creciente-villa-paranacito-familias-evacuadas.json"
+}

@@ -1,5 +1,98 @@
 [
   {
+    "acontecimiento_id": "2026-12-28-villa-paranacito-altura-rio-estable-crecida",
+    "slug": "villa-paranacito-altura-rio-estable-crecida",
+    "titulo": "Villa Paranacito se mantiene en 2,25 metros de altura de forma estable frente a la crecida en la región",
+    "copete": "Mientras varias localidades entrerrianas superan el nivel de evacuación por las crecidas, el hidrómetro local en Villa Paranacito registra 2,25 metros con comportamiento estable.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Crecida",
+      "Altura del Rio",
+      "Prefectura"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 9,
+    "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
+    "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 15:47 hs",
+    "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
+    "fecha_ultima_actualizacion_iso": "2026-12-30T15:47:51.490506",
+    "resumen_whatsapp": "🌊 Villa Paranacito se mantiene estable en 2,25 metros frente a las crecidas regionales. Monitoreo constante en el Delta."
+  },
+  {
+    "acontecimiento_id": "2026-12-30-villa-paranacito-rio-roza-cuatro-metros-evacuados",
+    "slug": "villa-paranacito-rio-roza-cuatro-metros-evacuados",
+    "titulo": "Villa Paranacito en alerta: el río roza los 4 metros y ya hay familias evacuadas por el repunte",
+    "copete": "El persistente crecimiento de los cursos de agua en el Delta de Islas del Ibicuy generó preocupación y afecta directamente a vecinos de la ribera.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Crecida del rio",
+      "Evacuados",
+      "Islas del Ibicuy",
+      "Sudestada"
+    ],
+    "estado": "Publicado",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "30 de Diciembre de 2026, 15:47 hs",
+    "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 15:47 hs",
+    "fecha_inicio_iso": "2026-12-30T15:47:46.575324",
+    "fecha_ultima_actualizacion_iso": "2026-12-30T15:47:46.575324",
+    "resumen_whatsapp": "🌊 Alerta en Villa Paranacito: el río roza los 4 metros y ya hay siete evacuados. Seguí las recomendaciones oficiales. ⚠️"
+  },
+  {
+    "acontecimiento_id": "2026-12-30-creciente-villa-paranacito-familias-evacuadas",
+    "slug": "creciente-villa-paranacito-familias-evacuadas",
+    "titulo": "Creciente en Villa Paranacito: Registran familias evacuadas y alerta en el Delta",
+    "copete": "Las intensas precipitaciones y la crecida de los ríos afectan a Villa Paranacito y zonas de islas, dejando un saldo de familias asistidas y monitoreo constante por parte de Defensa Civil.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Creciente",
+      "Evacuados",
+      "Delta entrerriano"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "30 de Diciembre de 2026, 15:47 hs",
+    "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 15:47 hs",
+    "fecha_inicio_iso": "2026-12-30T15:47:42.570213",
+    "fecha_ultima_actualizacion_iso": "2026-12-30T15:47:42.570213",
+    "resumen_whatsapp": "🌊 Creciente en Villa Paranacito: reportan familias evacuadas y asistencia en las islas. 🚤 Mantenerse alerta."
+  },
+  {
     "acontecimiento_id": "2026-12-30-siete-evacuados-en-villa-paranacito-por-repunte-rios",
     "slug": "siete-evacuados-en-villa-paranacito-por-repunte-rios",
     "titulo": "Siete evacuados en Villa Paranacito por el repunte de los ríos en el Delta del Paraná",
@@ -104,6 +197,8 @@
     "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
     "tiempo_lectura": "2 min",
     "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
       "Google Alerts - Villa Paranacito"
     ],
     "num_actualizaciones": 1,
@@ -112,41 +207,6 @@
     "fecha_inicio_iso": "2026-12-29T22:01:41.066579",
     "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:41.066579",
     "resumen_whatsapp": "🌊 Atención Villa Paranacito: El río llegó a 2.58m y superó el nivel de alerta. Seguimiento estricto ante la cercanía de la marca de evacuación."
-  },
-  {
-    "acontecimiento_id": "2026-12-28-villa-paranacito-altura-rio-estable-crecida",
-    "slug": "villa-paranacito-altura-rio-estable-crecida",
-    "titulo": "Villa Paranacito se mantiene en 2,25 metros de altura de forma estable frente a la crecida en la región",
-    "copete": "Mientras varias localidades entrerrianas superan el nivel de evacuación por las crecidas, el hidrómetro local en Villa Paranacito registra 2,25 metros con comportamiento estable.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Crecida",
-      "Altura del Rio",
-      "Prefectura"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": true,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 8,
-    "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
-    "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
-    "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
-    "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:31.270694",
-    "resumen_whatsapp": "🌊 Villa Paranacito se mantiene estable en 2,25 metros frente a las crecidas regionales. Monitoreo constante en el Delta."
   },
   {
     "acontecimiento_id": "2026-12-28-monitoreo-creciente-villa-paranacito-sin-evacuados",
