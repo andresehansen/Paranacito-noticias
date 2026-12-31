@@ -38,6 +38,26 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.eldiaonline.com/la-justicia-federal-inicio-un-proceso-de-amparo-colectivo-impulsado-por-bahillo-y-castagnino-reclamando-el-fondo-hidrico&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1E8ChKP2e8sEkKtoNidInZ",
       "fecha_consulta": "2026-12-30T21:49:47.316588"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.agencianova.com/nota.asp%3Fn%3D2026_12_30%26id%3D177284%26id_tiponota%3D4&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0Ghv-evtKJ8uXBmPxqrB-k",
+      "fecha_consulta": "2026-12-31T05:08:29.268675"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://impactocastex.com.ar/nacionales/24022/amparo-contra-el-gobierno-por-los-fondos-para-obras-hidricas&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0BI7qxQt125omhE18O-8fu",
+      "fecha_consulta": "2026-12-31T05:08:29.272226"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://hoydia.com.ar/politica/nacional/denuncian-al-gobierno-por-desviar-258-000-millones-del-fondo-hidrico-a-letras-del-tesoro/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2Ny0JZ0MhYFFiUrOz2yQ28",
+      "fecha_consulta": "2026-12-31T05:08:29.900391"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.a24.com/actualidad/inundaciones-un-exsecretario-agricultura-presento-un-amparo-el-uso-los-fondos-obras-hidricas-n1630970&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw31SrY1V2q5iGcAHPAKGSs2",
+      "fecha_consulta": "2026-12-31T05:08:30.450410"
     }
   ],
   "cronologia_actualizaciones": [
@@ -54,16 +74,48 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "05:08",
+      "fecha": "2026-12-31",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se menciona que la denuncia o planteo incluye al presidente Milei y detalla que el Ministerio de Economía informó al Congreso que al 6 de abril de 2026 se invirtieron 258 mil millones de pesos del Fondo Hídrico.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "05:08",
+      "fecha": "2026-12-31",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Amparo contra el Gobierno por los fondos para obras hídricas - Impacto Castex",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "05:08",
+      "fecha": "2026-12-31",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "La Justicia Federal de Gualeguaychú tuvo por promovida la acción colectiva, aunque todavía no se pronunció sobre el fondo de la cuestión.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "05:08",
+      "fecha": "2026-12-31",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se menciona el nombre del abogado patrocinante (Vladimir Alejandro Nichajew) y la vinculación o mención de Bahillo como exsecretario de Agricultura.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "13485ba00ece887e88713117b9e1fa91187dda92e11857e0ec0b85cf690db622",
-    "84623f9ffd5e7160fc1289fbef88f002fddfda2fa40bb3558f6d97fda64a0995"
+    "84623f9ffd5e7160fc1289fbef88f002fddfda2fa40bb3558f6d97fda64a0995",
+    "901bb99d4303758752df378b2af5c7163ad02bf0637af4b617a6c20d476f0042",
+    "79915702ee26b18e1eaac8acc2af67932f9128c5c5df18117d8ade275ccf8176",
+    "390a575e6204d04741d34efc4a0e53e5222f14e919e9ce6ff5089ee95d1eaa74",
+    "a11c8c5b800b5de48ca9460e16e05c258fee3b6792a97e62f2a7e98611cf84c2"
   ],
   "fecha_iso": "2026-12-30T21:49:17.447695",
   "fecha_inicio_iso": "2026-12-30T21:49:17.447695",
-  "fecha_ultima_actualizacion_iso": "2026-12-30T21:49:47.316588",
+  "fecha_ultima_actualizacion_iso": "2026-12-31T05:08:30.450410",
   "fecha_publicacion": "30 de Diciembre de 2026, 21:49 hs",
-  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 21:49 hs",
+  "fecha_ultima_actualizacion": "31 de Diciembre de 2026, 05:08 hs",
   "archivo": "2026-12-30-amparo-judicial-fondos-hidricos-villa-paranacito.json"
 }
