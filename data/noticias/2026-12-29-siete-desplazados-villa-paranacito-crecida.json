@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/29/125004-encontraron-la-nina-de-4-anos-desaparecida-en-concepcion-del-uruguay&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0aTZ0RrB75t_Ohh6VA2nzS",
       "fecha_consulta": "2026-12-29T22:01:27.772771"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/entre-rios-seis-localidades-estan-nivel-evacuacion-n10300314.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1jm0kXQRLcBQJqUT5Kjbbu",
+      "fecha_consulta": "2026-12-31T16:00:05.242708"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Se registran siete personas desplazadas en Villa Paranacito a causa de la crecida de los ríos en el Delta. El municipio y los equipos de emergencia brindan asistencia a las familias afectadas mientras",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "16:00",
+      "fecha": "2026-12-31",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se aportan mediciones hidrométricas específicas: Villa Paranacito en 2,40 metros y Canal Nuevo en 2,54 metros, además de mencionarse que Entre Ríos tiene seis localidades en nivel de evacuación.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "2cbb17686967d8e423000e30f0c34bd3092af7780c34e7d10918b4b4f7b9d9e5"
+    "2cbb17686967d8e423000e30f0c34bd3092af7780c34e7d10918b4b4f7b9d9e5",
+    "4f279dbdd556579ba007fff440327110513089f727c51884dcf4fc92616ad1fe"
   ],
   "fecha_iso": "2026-12-29T22:01:27.772771",
   "fecha_inicio_iso": "2026-12-29T22:01:27.772771",
-  "fecha_ultima_actualizacion_iso": "2026-12-29T22:01:27.772771",
+  "fecha_ultima_actualizacion_iso": "2026-12-31T16:00:05.242708",
   "fecha_publicacion": "29 de Diciembre de 2026, 22:01 hs",
-  "fecha_ultima_actualizacion": "29 de Diciembre de 2026, 22:01 hs",
+  "fecha_ultima_actualizacion": "31 de Diciembre de 2026, 16:00 hs",
   "archivo": "2026-12-29-siete-desplazados-villa-paranacito-crecida.json"
 }

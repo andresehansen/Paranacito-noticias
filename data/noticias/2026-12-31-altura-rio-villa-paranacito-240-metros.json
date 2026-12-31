@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-31-altura-rio-villa-paranacito-240-metros",
+  "titulo": "Actualización hidrométrica: El río Paraná se mantiene estable en Villa Paranacito con registros de 2,40 metros",
+  "copete": "La Prefectura Naval Argentina informó los últimos registros hidrométricos para la zona, donde Villa Paranacito marca 2,40 metros y Canal Nuevo alcanza los 2,54 metros, valores monitoreados de cerca por la comunidad isleña.",
+  "cuerpo": [
+    "Las mediciones del río en el sur de la provincia de Entre Ríos continúan bajo la atenta mirada de los pobladores y productores del Delta. De acuerdo con los datos brindados por los organismos de control fluvial, la estación de medición en Villa Paranacito se ubica en los 2,40 metros, mientras que en la zona del Canal Nuevo el registro alcanza los 2,54 metros.",
+    "Estos niveles forman parte del monitoreo constante que se realiza en toda la región de las Islas del Ibicuy para anticiparse a cualquier variante en el régimen hídrico. Autoridades locales y referentes de instituciones como Prefectura recuerdan la importancia de mantenerse informados a través de canales oficiales ante las oscilaciones propias del curso de agua.",
+    "Para los habitantes de las islas y los operadores del transporte fluvial, el seguimiento de la altura del río es un factor fundamental en la planificación diaria, desde el traslado de la producción local hasta el movimiento escolar y la conectividad náutica indispensable para la vida comunitaria.",
+    "Se recomienda a los vecinos y navegantes de la zona verificar las condiciones de amarres, asegurar la carga en embarcaciones y reportar cualquier novedad a las delegaciones locales de seguridad y asistencia civil ante eventuales modificaciones en el comportamiento del río."
+  ],
+  "resumen": "Los registros hidrométricos en Villa Paranacito marcan 2,40 metros y Canal Nuevo alcanza los 2,54 metros. Prefectura y las autoridades locales mantienen el monitoreo constante para garantizar la seguridad en la navegación y la vida cotidiana de los isleños.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Altura del Río",
+    "Prefectura Naval",
+    "Delta Entrerriano"
+  ],
+  "slug": "altura-rio-villa-paranacito-240-metros",
+  "resumen_whatsapp": "🌊 El río en Villa Paranacito registra 2,40 metros y Canal Nuevo 2,54 m. Monitoreo constante en el Delta.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/parana-se-desmorono-parte-la-barranca-el-puente-los-suspiros-n10300305.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw30RrmV99CTllYaT8CogfqI",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/parana-se-desmorono-parte-la-barranca-el-puente-los-suspiros-n10300305.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw30RrmV99CTllYaT8CogfqI",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.unoentrerios.com.ar/la-provincia/parana-se-desmorono-parte-la-barranca-el-puente-los-suspiros-n10300305.html&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw30RrmV99CTllYaT8CogfqI",
+      "fecha_consulta": "2026-12-31T16:00:04.506967"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "16:00",
+      "fecha": "2026-12-31",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Los registros hidrométricos en Villa Paranacito marcan 2,40 metros y Canal Nuevo alcanza los 2,54 metros. Prefectura y las autoridades locales mantienen el monitoreo constante para garantizar la segur",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "a91027a1287b611f632fcacdaed164f89fd99c905302f0f001643c1c0c206f73"
+  ],
+  "fecha_iso": "2026-12-31T16:00:04.506967",
+  "fecha_inicio_iso": "2026-12-31T16:00:04.506967",
+  "fecha_ultima_actualizacion_iso": "2026-12-31T16:00:04.506967",
+  "fecha_publicacion": "31 de Diciembre de 2026, 16:00 hs",
+  "fecha_ultima_actualizacion": "31 de Diciembre de 2026, 16:00 hs",
+  "archivo": "2026-12-31-altura-rio-villa-paranacito-240-metros.json"
+}
