@@ -58,6 +58,16 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.a24.com/actualidad/inundaciones-un-exsecretario-agricultura-presento-un-amparo-el-uso-los-fondos-obras-hidricas-n1630970&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw31SrY1V2q5iGcAHPAKGSs2",
       "fecha_consulta": "2026-12-31T05:08:30.450410"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.momarandu.com/notix/noticia/70914_promueven-un-amparo-contra-economa-por-el-destino-del-fondo-hdrico.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3_u0t-AjFWF0KI4uD45pzy",
+      "fecha_consulta": "2026-12-31T21:49:34.310264"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://lapoliticambiental.com.ar/contenido/8657/entre-rios-el-peronismo-llevo-a-milei-a-la-justicia-por-usar-el-dinero-para-prev&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw20CBJWDCGFCL1XfKrcEoli",
+      "fecha_consulta": "2026-12-31T21:49:38.918333"
     }
   ],
   "cronologia_actualizaciones": [
@@ -102,6 +112,20 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Se menciona el nombre del abogado patrocinante (Vladimir Alejandro Nichajew) y la vinculación o mención de Bahillo como exsecretario de Agricultura.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-31",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se suma como co-promovente del amparo Patricia Alejandra Irigoy, concejala de Colón, y se menciona la existencia de un número de expediente.",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-31",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se detalla que los demandantes (vinculados al peronismo) cuestionan específicamente que la Nación utiliza dichos fondos para colocar o renovar Letras del Tesoro en lugar de destinarlos a la prevención.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
@@ -110,12 +134,14 @@
     "901bb99d4303758752df378b2af5c7163ad02bf0637af4b617a6c20d476f0042",
     "79915702ee26b18e1eaac8acc2af67932f9128c5c5df18117d8ade275ccf8176",
     "390a575e6204d04741d34efc4a0e53e5222f14e919e9ce6ff5089ee95d1eaa74",
-    "a11c8c5b800b5de48ca9460e16e05c258fee3b6792a97e62f2a7e98611cf84c2"
+    "a11c8c5b800b5de48ca9460e16e05c258fee3b6792a97e62f2a7e98611cf84c2",
+    "ac3bca0d2e33d0b0625f4462a6666ace1d5ebd91181d1ba77914e32090b4b3a1",
+    "b81f6deebcae096c3b2a7b754e65835efa6cdc282f48e40c15c256434cc82135"
   ],
   "fecha_iso": "2026-12-30T21:49:17.447695",
   "fecha_inicio_iso": "2026-12-30T21:49:17.447695",
-  "fecha_ultima_actualizacion_iso": "2026-12-31T05:08:30.450410",
+  "fecha_ultima_actualizacion_iso": "2026-12-31T21:49:38.918333",
   "fecha_publicacion": "30 de Diciembre de 2026, 21:49 hs",
-  "fecha_ultima_actualizacion": "31 de Diciembre de 2026, 05:08 hs",
+  "fecha_ultima_actualizacion": "31 de Diciembre de 2026, 21:49 hs",
   "archivo": "2026-12-30-amparo-judicial-fondos-hidricos-villa-paranacito.json"
 }

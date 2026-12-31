@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-31-crecida-villa-paranacito-brazo-largo-altura-rio",
+  "titulo": "Crecida en Villa Paranacito y Brazo Largo: el río alcanza los 2,40 metros tras el récord histórico de lluvias",
+  "copete": "Tras las intensas precipitaciones acumuladas en la región, Villa Paranacito registra una altura de 2,40 metros y Brazo Largo alcanza los 1,81 metros con tendencia a un leve ascenso.",
+  "cuerpo": [
+    "Las recientes marcas registradas en el sur de Entre Ríos encendieron la atención de los vecinos de Villa Paranacito y el Delta de Islas del Ibicuy, luego de que el río Paraná marcara un récord histórico de precipitaciones que impacta directamente en las cuencas locales. Actualmente, los registros oficiales ubican la altura del agua en 2,40 metros frente a las costas de nuestra localidad cabecera, mientras que en la zona de Brazo Largo el hidrómetro marca 1,81 metros con una leve tendencia al ascenso.",
+    "Autoridades locales y referentes de Defensa Civil monitorean de manera permanente el comportamiento de los cursos de agua y los arroyos internos del Delta. Si bien la situación se mantiene bajo estricta observación debido al volumen de agua que baja desde el norte y los acumulados extraordinarios caídos durante las últimas semanas, los valores actuales forman parte del ciclo hidrológico estacional condicionado por las intensas lluvias regionales.",
+    "Para los habitantes de las islas y los productores de la zona, esta crecida exige especial atención en los muelles, amarras y caminos rurales de tierra que conectan los diferentes parajes productivos. El transporte fluvial y la logística cotidiana se adaptan preventivamente a la altura del río para garantizar el normal traslado de vecinos, docentes y mercaderías esenciales hacia los establecimientos educativos y centros comunitarios.",
+    "Desde el Municipio de Villa Paranacito y las instituciones de la región se recomienda a la comunidad mantenerse informada a través de los canales oficiales, asegurar elementos flotantes en la costa y reportar cualquier eventualidad o necesidad de asistencia a los organismos locales de emergencia y Prefectura Naval Argentina."
+  ],
+  "resumen": "Villa Paranacito registra una altura de 2,40 metros y Brazo Largo alcanza los 1,81 metros tras las históricas lluvias en la cuenca. Prefectura y autoridades locales monitorean el leve ascenso del río en todo el Delta.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Brazo Largo",
+    "Islas del Ibicuy",
+    "Crecida",
+    "Delta de Entre Ríos"
+  ],
+  "slug": "crecida-villa-paranacito-brazo-largo-altura-rio",
+  "resumen_whatsapp": "🌊 Crecida en el Delta: Villa Paranacito registra 2,40m y Brazo Largo 1,81m con leve ascenso. Monitoreo preventivo. 🛶",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://0343.com.ar/parana/record-historico-de-lluvias-en-parana-diciembre-acumulo-577-7-milimetros-y-supero-las-marcas-registradas-desde-1934_1798723500&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0j6jmfsr9y8Yeud30M3BPw",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://0343.com.ar/parana/record-historico-de-lluvias-en-parana-diciembre-acumulo-577-7-milimetros-y-supero-las-marcas-registradas-desde-1934_1798723500&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0j6jmfsr9y8Yeud30M3BPw",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://0343.com.ar/parana/record-historico-de-lluvias-en-parana-diciembre-acumulo-577-7-milimetros-y-supero-las-marcas-registradas-desde-1934_1798723500&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw0j6jmfsr9y8Yeud30M3BPw",
+      "fecha_consulta": "2026-12-31T21:49:37.769561"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-31",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito registra una altura de 2,40 metros y Brazo Largo alcanza los 1,81 metros tras las históricas lluvias en la cuenca. Prefectura y autoridades locales monitorean el leve ascenso del río ",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "ecdb6cdf15e4f1ddae9f718834d8d531b67912083048e5a3f59dc37f203c49f6"
+  ],
+  "fecha_iso": "2026-12-31T21:49:37.769561",
+  "fecha_inicio_iso": "2026-12-31T21:49:37.769561",
+  "fecha_ultima_actualizacion_iso": "2026-12-31T21:49:37.769561",
+  "fecha_publicacion": "31 de Diciembre de 2026, 21:49 hs",
+  "fecha_ultima_actualizacion": "31 de Diciembre de 2026, 21:49 hs",
+  "archivo": "2026-12-31-crecida-villa-paranacito-brazo-largo-altura-rio.json"
+}

@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2026-12-31-registro-lluvias-villa-paranacito-12-mm",
+  "titulo": "Registro de lluvias en Villa Paranacito y el Delta: cayeron 12 milímetros en el cierre del año",
+  "copete": "Las precipitaciones registradas en Villa Paranacito alcanzaron los 12 milímetros, enmarcadas en el fenómeno de El Niño que condiciona los caminos rurales y el pulso productivo de las Islas del Ibicuy.",
+  "cuerpo": [
+    "Villa Paranacito registró un acumulado de 12 milímetros de precipitaciones durante las últimas horas, un nivel pluviométrico que también se replicó de manera idéntica en la vecina Sección Urquiza, según los reportes meteorológicos zonales. Estas marcas se inscriben en el contexto de variabilidad climática impulsada por el fenómeno de El Niño, que continúa marcando el pulso del tiempo en toda la región del Delta entrerriano.",
+    "Si bien el volumen de agua caída no generó alertas por anegamientos urbanos inmediatos, los productores agropecuarios locales y los pobladores rurales siguen con atención la evolución climática. Las precipitaciones frecuentes impactan directamente sobre los caminos de tierra y los accesos a los distintos parajes isleños, donde la logística depende estrictamente de las condiciones de los suelos.",
+    "Para los habitantes de Villa Paranacito y las zonas insulares, estos episodios climáticos reiterados exigen un monitoreo constante de los arroyos y ríos, así como de las defensas y los caminos productivos. La actividad apícola, ganadera y forestal de las Islas del Ibicuy ajusta sus cronogramas de trabajo ante la persistencia de jornadas inestables que alternan humedad y altas temperaturas.",
+    "Desde los organismos locales se recomienda a los vecinos y productores mantenerse informados a través de los canales oficiales sobre el estado de los caminos rurales y las previsiones meteorológicas a corto plazo para planificar las actividades cotidianas y el transporte fluvial en el Delta."
+  ],
+  "resumen": "Villa Paranacito registró 12 milímetros de lluvia en el marco de las condiciones climáticas marcadas por El Niño. El registro impacta en los caminos rurales y la producción del Delta de las Islas del Ibicuy.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Lluvias",
+    "El Niño",
+    "Clima Delta"
+  ],
+  "slug": "registro-lluvias-villa-paranacito-12-mm",
+  "resumen_whatsapp": "🌧️ Villa Paranacito registró 12 mm de lluvia en medio del impacto de El Niño en el Delta. Seguimiento en zonas rurales y caminos.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://tn.com.ar/campo/2026/12/31/fin-de-ano-pasado-por-agua-las-lluvias-y-el-nino-marcan-el-pulso-del-campo/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2xLSNv1vXzLsuLAWqB4Ivt",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://tn.com.ar/campo/2026/12/31/fin-de-ano-pasado-por-agua-las-lluvias-y-el-nino-marcan-el-pulso-del-campo/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2xLSNv1vXzLsuLAWqB4Ivt",
+  "estado": "Publicado",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://tn.com.ar/campo/2026/12/31/fin-de-ano-pasado-por-agua-las-lluvias-y-el-nino-marcan-el-pulso-del-campo/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2xLSNv1vXzLsuLAWqB4Ivt",
+      "fecha_consulta": "2026-12-31T21:49:33.681665"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "21:49",
+      "fecha": "2026-12-31",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Villa Paranacito registró 12 milímetros de lluvia en el marco de las condiciones climáticas marcadas por El Niño. El registro impacta en los caminos rurales y la producción del Delta de las Islas del ",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "e0c379553e14f103cc08606fa51ac249db2a5a51988bb5686b114fe5fb06ba8f"
+  ],
+  "fecha_iso": "2026-12-31T21:49:33.681665",
+  "fecha_inicio_iso": "2026-12-31T21:49:33.681665",
+  "fecha_ultima_actualizacion_iso": "2026-12-31T21:49:33.681665",
+  "fecha_publicacion": "31 de Diciembre de 2026, 21:49 hs",
+  "fecha_ultima_actualizacion": "31 de Diciembre de 2026, 21:49 hs",
+  "archivo": "2026-12-31-registro-lluvias-villa-paranacito-12-mm.json"
+}
