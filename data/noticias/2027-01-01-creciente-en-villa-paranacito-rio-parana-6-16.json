@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/provinciales/2027/01/01/el-ano-empezo-con-el-rio-parana-en-616-metros-116-familias-entrerrianas-brindaron-fuera-de-sus-casas&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3Q1OX94i123CPuOmdZSUBL",
       "fecha_consulta": "2027-01-01T16:23:42.110435"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.analisisdigital.com.ar/provinciales/2027/01/01/el-ano-empezo-con-el-rio-parana-en-616-metros-116-familias-entrerrianas-no-pudieron-celebrarlo&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3rR4dUKoXjKGflUcKW_Qul",
+      "fecha_consulta": "2027-01-01T22:02:02.877577"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El río Paraná comenzó el año midiendo 6,16 metros y cinco familias de Villa Paranacito se vieron afectadas por la crecida. Las autoridades locales y de Defensa Civil mantienen el monitoreo en la zona ",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:02",
+      "fecha": "2027-01-01",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "A nivel provincial hay 116 familias entrerrianas afectadas. Específicamente, dos familias del Camino de la Costa (cinco adultos y cuatro menores) fueron evacuadas y trasladadas a casas de familiares.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "2f4dc1c7dc6e3a686cb47e8ae44cfce3e4a6bc62691ff9d619432dc695fec36c"
+    "2f4dc1c7dc6e3a686cb47e8ae44cfce3e4a6bc62691ff9d619432dc695fec36c",
+    "0db8c0b7853679fd452b215907ce1d4b066aa506c70c154d1310265e418a2134"
   ],
   "fecha_iso": "2027-01-01T16:23:42.110435",
   "fecha_inicio_iso": "2027-01-01T16:23:42.110435",
-  "fecha_ultima_actualizacion_iso": "2027-01-01T16:23:42.110435",
+  "fecha_ultima_actualizacion_iso": "2027-01-01T22:02:02.877577",
   "fecha_publicacion": "1 de Enero de 2027, 16:23 hs",
-  "fecha_ultima_actualizacion": "1 de Enero de 2027, 16:23 hs",
+  "fecha_ultima_actualizacion": "1 de Enero de 2027, 22:02 hs",
   "archivo": "2027-01-01-creciente-en-villa-paranacito-rio-parana-6-16.json"
 }

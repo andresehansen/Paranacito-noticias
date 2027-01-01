@@ -38,6 +38,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.esnotadiario.com/politica/fondo-hidrico--piden-a-la-justicia-que-lo-destine-a-las-inundaciones-y-no-a-la-especulacion-financiera_a6b36755e81a7620217dbe687&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1cRi-nZ1Wp_2SxRE_9GUw_",
       "fecha_consulta": "2027-01-01T16:23:43.292092"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://tn24.com.ar/2026/12/la-justicia-federal-inicio-un-amparo-que-busca-destinar-el-fondo-hidrico-a-obras-contra-las-inundaciones-en-entre-rios/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1UPRMNJT7RZ8Sb46jDldwY",
+      "fecha_consulta": "2027-01-01T22:02:03.629598"
     }
   ],
   "cronologia_actualizaciones": [
@@ -54,16 +59,24 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Se menciona explícitamente que el pedido a la Justicia busca que los fondos se destinen a las inundaciones en lugar de a la especulación, y enumera otras ciudades en emergencia como Gualeguaychú, Gualeguay, La Paz, Victoria, Concepción del Uruguay y Paraná.",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:02",
+      "fecha": "2027-01-01",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "La justicia federal inició un amparo que busca destinar el Fondo Hídrico a obras contra las ... - TN24",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "56f6cc31d289d4e1262f532f6afc2c503d3e4e617cf4e9c590a5b76f224de2f3",
-    "f871f5c1ab23aef45aa97dd083cb57b34387fcdc0d775a079a1df2bded60e8ca"
+    "f871f5c1ab23aef45aa97dd083cb57b34387fcdc0d775a079a1df2bded60e8ca",
+    "6d401552c01b9d40bdc1e41c2e7e30993b4ae2fbfb023059ae9725cbec01896d"
   ],
   "fecha_iso": "2027-01-01T01:18:44.506647",
   "fecha_inicio_iso": "2027-01-01T01:18:44.506647",
-  "fecha_ultima_actualizacion_iso": "2027-01-01T16:23:43.292092",
+  "fecha_ultima_actualizacion_iso": "2027-01-01T22:02:03.629598",
   "fecha_publicacion": "1 de Enero de 2027, 01:18 hs",
-  "fecha_ultima_actualizacion": "1 de Enero de 2027, 16:23 hs",
+  "fecha_ultima_actualizacion": "1 de Enero de 2027, 22:02 hs",
   "archivo": "2027-01-01-amparo-por-obras-hidricas-inconclusas-en-villa-paranacito.json"
 }

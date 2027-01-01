@@ -73,6 +73,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88518398&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3mdkByfObn94kIYJeOu1bZ",
       "fecha_consulta": "2026-12-30T15:47:51.490506"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.elonce.com/sociedad/los-rios-parana-y-uruguay-siguen-en-ascenso-como-estan-las-alturas-en-entre-rios.htm&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2h5esGI1ZfuGLXX9NjC_pM",
+      "fecha_consulta": "2027-01-01T22:02:03.623987"
     }
   ],
   "cronologia_actualizaciones": [
@@ -138,6 +143,13 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Siete ciudades entrerrianas superan el nivel de evacuación por crecidas en ríos Paraná y Uruguay",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "22:02",
+      "fecha": "2027-01-01",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El nuevo reporte indica que la altura del puerto en Villa Paranacito subió a 2,82 metros, superando el nivel de evacuación establecido en 2,60 metros, a diferencia del informe anterior que la ubicaba de forma estable en 2,25 metros.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
@@ -149,12 +161,13 @@
     "d3fa109fd7b0b7745fc5a948b9a3bf1e700a2581e018ab96f66571e4f0366796",
     "d61d9c760bc5d2609cf7c030a3a23c341882f535c110b94a75fd42237dd70d83",
     "4dd18e78a555f495d86bdb0844792cfcabc80d0bc912d3188b3f68b9d78b15a3",
-    "0630eb1f2ff34d7722caa00201dffac8c8c08f085a12e52874fda1738fd1bf18"
+    "0630eb1f2ff34d7722caa00201dffac8c8c08f085a12e52874fda1738fd1bf18",
+    "9c34d8826c1727b935602e45646a8dbaba3c9a63317125d6ae6a967292285167"
   ],
   "fecha_iso": "2026-12-28T18:36:05.697449",
   "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
-  "fecha_ultima_actualizacion_iso": "2026-12-30T15:47:51.490506",
+  "fecha_ultima_actualizacion_iso": "2027-01-01T22:02:03.623987",
   "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
-  "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 15:47 hs",
+  "fecha_ultima_actualizacion": "1 de Enero de 2027, 22:02 hs",
   "archivo": "2026-12-28-villa-paranacito-altura-rio-estable-crecida.json"
 }

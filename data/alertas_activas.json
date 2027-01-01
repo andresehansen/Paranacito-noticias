@@ -1,5 +1,42 @@
 [
   {
+    "acontecimiento_id": "2026-12-28-villa-paranacito-altura-rio-estable-crecida",
+    "slug": "villa-paranacito-altura-rio-estable-crecida",
+    "titulo": "Villa Paranacito se mantiene en 2,25 metros de altura de forma estable frente a la crecida en la región",
+    "copete": "Mientras varias localidades entrerrianas superan el nivel de evacuación por las crecidas, el hidrómetro local en Villa Paranacito registra 2,25 metros con comportamiento estable.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Crecida",
+      "Altura del Rio",
+      "Prefectura"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": true,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 10,
+    "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
+    "fecha_ultima_actualizacion": "1 de Enero de 2027, 22:02 hs",
+    "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
+    "fecha_ultima_actualizacion_iso": "2027-01-01T22:02:03.623987",
+    "resumen_whatsapp": "🌊 Villa Paranacito se mantiene estable en 2,25 metros frente a las crecidas regionales. Monitoreo constante en el Delta."
+  },
+  {
     "acontecimiento_id": "2026-12-29-rio-paranacito-supera-altura-de-alerta",
     "slug": "rio-paranacito-supera-altura-de-alerta",
     "titulo": "El río Paranacito supera la altura de alerta y se ubica a pocos centímetros de la marca de evacuación",
@@ -57,42 +94,6 @@
     "fecha_inicio_iso": "2026-12-30T21:49:29.090633",
     "fecha_ultima_actualizacion_iso": "2026-12-30T21:49:29.090633",
     "resumen_whatsapp": "🌊🌧️ Villa Paranacito: 5 familias evacuadas y 5 autoevacuadas tras 112 mm de lluvia y la crecida del río. Monitoreo oficial."
-  },
-  {
-    "acontecimiento_id": "2026-12-28-villa-paranacito-altura-rio-estable-crecida",
-    "slug": "villa-paranacito-altura-rio-estable-crecida",
-    "titulo": "Villa Paranacito se mantiene en 2,25 metros de altura de forma estable frente a la crecida en la región",
-    "copete": "Mientras varias localidades entrerrianas superan el nivel de evacuación por las crecidas, el hidrómetro local en Villa Paranacito registra 2,25 metros con comportamiento estable.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Crecida",
-      "Altura del Rio",
-      "Prefectura"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": true,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 9,
-    "fecha_publicacion": "28 de Diciembre de 2026, 18:36 hs",
-    "fecha_ultima_actualizacion": "30 de Diciembre de 2026, 15:47 hs",
-    "fecha_inicio_iso": "2026-12-28T18:36:05.697449",
-    "fecha_ultima_actualizacion_iso": "2026-12-30T15:47:51.490506",
-    "resumen_whatsapp": "🌊 Villa Paranacito se mantiene estable en 2,25 metros frente a las crecidas regionales. Monitoreo constante en el Delta."
   },
   {
     "acontecimiento_id": "2026-12-28-villa-paranacito-a-15-cm-de-la-cota",
