@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2027-01-01-rio-supera-nivel-de-alerta-en-villa-paranacito",
+  "titulo": "El río Uruguay supera el nivel de alerta en Villa Paranacito y mantiene en vilo a las familias del Delta",
+  "copete": "Con una marca actual de 2,45 metros frente a las costas de Villa Paranacito, el caudal continúa en ascenso y supera el umbral de alerta establecido en los 2,30 metros, mientras rigen pronósticos de tormentas severas para la región.",
+  "cuerpo": [
+    "La Prefectura Naval Argentina y las autoridades locales de Villa Paranacito mantienen un riguroso monitoreo sobre la altura del río, que en las últimas horas se ubicó en los 2,45 metros. Este registro confirma el estado de alerta para la zona urbana y los arroyos isleños del departamento Islas del Ibicuy, superando la marca preventiva fijada en los 2,30 metros y acercándose progresivamente al nivel de evacuación, estipulado en los 2,60 metros.",
+    "El fenómeno hidrometeorológico se ve potenciado por las recientes lluvias y el pronóstico de tormentas severas que afectan a diversos departamentos de la provincia de Entre Ríos. Las autoridades meteorológicas y de defensa civil advierten sobre la combinación de sudestadas y el escurrimiento de agua desde el curso superior, factores que complican el drenaje natural de los arroyos y cauces internos del Delta.",
+    "Para los pobladores isleños y los productores de la zona, esta crecida representa una preocupación constante que impacta directamente en las rutinas productivas, el transporte fluvial y el estado de los caminos ribereños. Las instituciones locales recomiendan asegurar las amarras de las embarcaciones, elevar elementos de valor en las zonas bajas y mantenerse informados a través de los canales oficiales del municipio y los organismos de emergencia.",
+    "Desde la comuna y el comité de emergencia local se recuerda a la comunidad que ante cualquier inconveniente o necesidad de asistencia, se deben utilizar los canales de contacto habituales con Defensa Civil, Bomberos Voluntarios y el Hospital local. El seguimiento de la altura hidrométrica continuará de manera permanente durante las próximas horas para anticipar cualquier medida de contingencia necesaria."
+  ],
+  "resumen": "El río frente a Villa Paranacito alcanzó los 2,45 metros y superó el nivel de alerta, enmarcado en un escenario de pronósticos meteorológicos adversos. Las familias isleñas y ribereñas se mantienen en alerta ante la persistente crecida.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Islas del Ibicuy",
+    "Crecida del Río",
+    "Alerta",
+    "Delta de Entre Ríos"
+  ],
+  "slug": "rio-supera-nivel-de-alerta-en-villa-paranacito",
+  "resumen_whatsapp": "🌊 ¡Atención vecinos! El río en Villa Paranacito trepó a 2,45 metros y superó el nivel de alerta. Seguí las recomendaciones oficiales.",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88533333&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2X3BPBjuYQl8gEuLVD0ULx",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88533333&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2X3BPBjuYQl8gEuLVD0ULx",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.examedia.com.ar/portada/post/88533333&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw2X3BPBjuYQl8gEuLVD0ULx",
+      "fecha_consulta": "2027-01-01T16:23:46.377052"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "16:23",
+      "fecha": "2027-01-01",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El río frente a Villa Paranacito alcanzó los 2,45 metros y superó el nivel de alerta, enmarcado en un escenario de pronósticos meteorológicos adversos. Las familias isleñas y ribereñas se mantienen en",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "11099997fe0c0551b6992c1dd621526591f8b77d7f5efedb49c2bc603729ca85"
+  ],
+  "fecha_iso": "2027-01-01T16:23:46.377052",
+  "fecha_inicio_iso": "2027-01-01T16:23:46.377052",
+  "fecha_ultima_actualizacion_iso": "2027-01-01T16:23:46.377052",
+  "fecha_publicacion": "1 de Enero de 2027, 16:23 hs",
+  "fecha_ultima_actualizacion": "1 de Enero de 2027, 16:23 hs",
+  "archivo": "2027-01-01-rio-supera-nivel-de-alerta-en-villa-paranacito.json"
+}

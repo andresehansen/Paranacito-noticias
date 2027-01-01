@@ -33,6 +33,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/31/125190-el-rio-llego-a-4_36-metros-y-se-auto-evacuaron-familias-del-barrio-munilla&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1PSO--hG-j4wONnsUksAyN",
       "fecha_consulta": "2027-01-01T01:18:47.868805"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/31/125190-el-rio-llego-a-4_36-metros-y-evacuaron-a-la-primera-familia-del-barrio-munilla&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw06VXT07wKLP0Wk3Qd-G0Gi",
+      "fecha_consulta": "2027-01-01T16:23:46.382843"
     }
   ],
   "cronologia_actualizaciones": [
@@ -42,15 +47,23 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "El río alcanzó los 4,36 metros en Villa Paranacito y ya se registran siete personas autoevacuadas en el barrio Munilla. Las autoridades locales monitorean el impacto de la crecida en todo el departame",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "16:23",
+      "fecha": "2027-01-01",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El río llegó a 4,36 metros y evacuaron a la primera familia del barrio Munilla | R2820",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
-    "0922be17071a76141ce292551370dedc0b16e38a08a2398d60bc4c18e4bfbb3d"
+    "0922be17071a76141ce292551370dedc0b16e38a08a2398d60bc4c18e4bfbb3d",
+    "75d27a8ef775fff93b2bbf3eb884d67b8e38d5e421602e3df8bebb5cd797ec73"
   ],
   "fecha_iso": "2027-01-01T01:18:47.868805",
   "fecha_inicio_iso": "2027-01-01T01:18:47.868805",
-  "fecha_ultima_actualizacion_iso": "2027-01-01T01:18:47.868805",
+  "fecha_ultima_actualizacion_iso": "2027-01-01T16:23:46.382843",
   "fecha_publicacion": "1 de Enero de 2027, 01:18 hs",
-  "fecha_ultima_actualizacion": "1 de Enero de 2027, 01:18 hs",
+  "fecha_ultima_actualizacion": "1 de Enero de 2027, 16:23 hs",
   "archivo": "2027-01-01-rio-alcanza-436-metros-villa-paranacito.json"
 }

@@ -1,5 +1,119 @@
 [
   {
+    "acontecimiento_id": "2027-01-01-rio-alcanza-436-metros-villa-paranacito",
+    "slug": "rio-alcanza-436-metros-villa-paranacito",
+    "titulo": "El río alcanza los 4,36 metros y se registran autoevacuados en Villa Paranacito",
+    "copete": "Ante el repunte de los ríos en el sur entrerriano, familias del barrio Munilla en Villa Paranacito debieron autoevacuarse a casas de parientes, mientras el Municipio y Defensa Civil monitorean la situación en el Delta.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Crecida del Río",
+      "Islas del Ibicuy",
+      "Defensa Civil",
+      "Delta de Entre Ríos"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "1 de Enero de 2027, 01:18 hs",
+    "fecha_ultima_actualizacion": "1 de Enero de 2027, 16:23 hs",
+    "fecha_inicio_iso": "2027-01-01T01:18:47.868805",
+    "fecha_ultima_actualizacion_iso": "2027-01-01T16:23:46.382843",
+    "resumen_whatsapp": "🌊 El río llegó a 4,36 metros en Villa Paranacito: hay familias autoevacuadas en el barrio Munilla y el Municipio monitorea la crecida en el Delta. ⚠️"
+  },
+  {
+    "acontecimiento_id": "2027-01-01-rio-supera-nivel-de-alerta-en-villa-paranacito",
+    "slug": "rio-supera-nivel-de-alerta-en-villa-paranacito",
+    "titulo": "El río Uruguay supera el nivel de alerta en Villa Paranacito y mantiene en vilo a las familias del Delta",
+    "copete": "Con una marca actual de 2,45 metros frente a las costas de Villa Paranacito, el caudal continúa en ascenso y supera el umbral de alerta establecido en los 2,30 metros, mientras rigen pronósticos de tormentas severas para la región.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Crecida del Río",
+      "Alerta",
+      "Delta de Entre Ríos"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "1 de Enero de 2027, 16:23 hs",
+    "fecha_ultima_actualizacion": "1 de Enero de 2027, 16:23 hs",
+    "fecha_inicio_iso": "2027-01-01T16:23:46.377052",
+    "fecha_ultima_actualizacion_iso": "2027-01-01T16:23:46.377052",
+    "resumen_whatsapp": "🌊 ¡Atención vecinos! El río en Villa Paranacito trepó a 2,45 metros y superó el nivel de alerta. Seguí las recomendaciones oficiales."
+  },
+  {
+    "acontecimiento_id": "2027-01-01-amparo-por-obras-hidricas-inconclusas-en-villa-paranacito",
+    "slug": "amparo-por-obras-hidricas-inconclusas-en-villa-paranacito",
+    "titulo": "Presentan un amparo en Entre Ríos para exigir respuestas por obras hídricas inconclusas en Villa Paranacito",
+    "copete": "La acción judicial reclama el destino de los fondos destinados a mitigar los efectos del fenómeno El Niño, señalando trabajos paralizados en el departamento Islas del Ibicuy.",
+    "categoria": "Obras y Servicios",
+    "tags": [
+      "Villa Paranacito",
+      "Islas del Ibicuy",
+      "Obras Hídricas",
+      "Fondo Hídrico",
+      "Justicia"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito",
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 2,
+    "fecha_publicacion": "1 de Enero de 2027, 01:18 hs",
+    "fecha_ultima_actualizacion": "1 de Enero de 2027, 16:23 hs",
+    "fecha_inicio_iso": "2027-01-01T01:18:44.506647",
+    "fecha_ultima_actualizacion_iso": "2027-01-01T16:23:43.292092",
+    "resumen_whatsapp": "⚠️ Presentan amparo judicial por obras hídricas inconclusas y el destino del Fondo Hídrico en Villa Paranacito y la región. 💧"
+  },
+  {
+    "acontecimiento_id": "2027-01-01-creciente-en-villa-paranacito-rio-parana-6-16",
+    "slug": "creciente-en-villa-paranacito-rio-parana-6-16",
+    "titulo": "Creciente en Villa Paranacito: el río Paraná comenzó el año en 6,16 metros y afecta a cinco familias isleñas",
+    "copete": "Mientras la comunidad de Villa Paranacito celebraba el inicio de 2024, la crecida del caudal obligó a asistir a cinco familias locales que debieron modificar sus rutinas habituales en el Delta.",
+    "categoria": "Río y Clima",
+    "tags": [
+      "Villa Paranacito",
+      "Delta",
+      "Creciente",
+      "Rio Parana",
+      "Islas del Ibicuy"
+    ],
+    "estado": "En desarrollo",
+    "es_alerta": false,
+    "nivel_confiabilidad": "Media",
+    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tiempo_lectura": "2 min",
+    "fuentes_consultadas": [
+      "Google Alerts - Villa Paranacito"
+    ],
+    "num_actualizaciones": 1,
+    "fecha_publicacion": "1 de Enero de 2027, 16:23 hs",
+    "fecha_ultima_actualizacion": "1 de Enero de 2027, 16:23 hs",
+    "fecha_inicio_iso": "2027-01-01T16:23:42.110435",
+    "fecha_ultima_actualizacion_iso": "2027-01-01T16:23:42.110435",
+    "resumen_whatsapp": "🌊 Creciente en Villa Paranacito: el río Paraná arrancó el año en 6,16 metros y hay cinco familias afectadas en la zona isleña. 🚤"
+  },
+  {
     "acontecimiento_id": "2026-12-30-amparo-judicial-por-defensas-contra-inundaciones-en-paranacito",
     "slug": "amparo-judicial-por-defensas-contra-inundaciones-en-paranacito",
     "titulo": "Amparo judicial en Villa Paranacito: exigen a la Nación precisiones sobre los fondos para las defensas contra inundaciones",
@@ -31,62 +145,6 @@
     "fecha_inicio_iso": "2026-12-30T21:49:46.184664",
     "fecha_ultima_actualizacion_iso": "2027-01-01T01:18:50.859700",
     "resumen_whatsapp": "⚠️ Amparo judicial por las defensas contra inundaciones en Villa Paranacito: exigen a Nación respuestas y fondos. 🌊"
-  },
-  {
-    "acontecimiento_id": "2027-01-01-rio-alcanza-436-metros-villa-paranacito",
-    "slug": "rio-alcanza-436-metros-villa-paranacito",
-    "titulo": "El río alcanza los 4,36 metros y se registran autoevacuados en Villa Paranacito",
-    "copete": "Ante el repunte de los ríos en el sur entrerriano, familias del barrio Munilla en Villa Paranacito debieron autoevacuarse a casas de parientes, mientras el Municipio y Defensa Civil monitorean la situación en el Delta.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Crecida del Río",
-      "Islas del Ibicuy",
-      "Defensa Civil",
-      "Delta de Entre Ríos"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "1 de Enero de 2027, 01:18 hs",
-    "fecha_ultima_actualizacion": "1 de Enero de 2027, 01:18 hs",
-    "fecha_inicio_iso": "2027-01-01T01:18:47.868805",
-    "fecha_ultima_actualizacion_iso": "2027-01-01T01:18:47.868805",
-    "resumen_whatsapp": "🌊 El río llegó a 4,36 metros en Villa Paranacito: hay familias autoevacuadas en el barrio Munilla y el Municipio monitorea la crecida en el Delta. ⚠️"
-  },
-  {
-    "acontecimiento_id": "2027-01-01-amparo-por-obras-hidricas-inconclusas-en-villa-paranacito",
-    "slug": "amparo-por-obras-hidricas-inconclusas-en-villa-paranacito",
-    "titulo": "Presentan un amparo en Entre Ríos para exigir respuestas por obras hídricas inconclusas en Villa Paranacito",
-    "copete": "La acción judicial reclama el destino de los fondos destinados a mitigar los efectos del fenómeno El Niño, señalando trabajos paralizados en el departamento Islas del Ibicuy.",
-    "categoria": "Obras y Servicios",
-    "tags": [
-      "Villa Paranacito",
-      "Islas del Ibicuy",
-      "Obras Hídricas",
-      "Fondo Hídrico",
-      "Justicia"
-    ],
-    "estado": "Publicado",
-    "es_alerta": false,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 1,
-    "fecha_publicacion": "1 de Enero de 2027, 01:18 hs",
-    "fecha_ultima_actualizacion": "1 de Enero de 2027, 01:18 hs",
-    "fecha_inicio_iso": "2027-01-01T01:18:44.506647",
-    "fecha_ultima_actualizacion_iso": "2027-01-01T01:18:44.506647",
-    "resumen_whatsapp": "⚠️ Presentan amparo judicial por obras hídricas inconclusas y el destino del Fondo Hídrico en Villa Paranacito y la región. 💧"
   },
   {
     "acontecimiento_id": "2026-12-30-villa-paranacito-rio-roza-cuatro-metros-evacuados",
@@ -1925,37 +1983,6 @@
     "fecha_inicio_iso": "2026-12-04T20:21:41.763703",
     "fecha_ultima_actualizacion_iso": "2026-12-05T16:50:06.502506",
     "resumen_whatsapp": "♿ Hospital y vecinos de Villa Paranacito recibieron nuevas sillas de ruedas y capacitación de CILSA para mejorar la accesibilidad en el Delta. 🏥💪"
-  },
-  {
-    "acontecimiento_id": "2026-11-30-alerta-meteorologica-villa-paranacito-rio-estable",
-    "slug": "alerta-meteorologica-villa-paranacito-rio-estable",
-    "titulo": "Alerta Meteorológica en el Delta: Villa Paranacito Mantiene Nivel del Río Estacionario y Sin Evacuados",
-    "copete": "A pesar de la alerta por tormentas que rige para varios departamentos de Entre Ríos, el nivel del río en Villa Paranacito se mantiene en 1,60 metros, estacionario y sin necesidad de evacuaciones.",
-    "categoria": "Río y Clima",
-    "tags": [
-      "Villa Paranacito",
-      "Delta Entrerriano",
-      "Alerta Meteorológica",
-      "Nivel del Río",
-      "Islas del Ibicuy",
-      "Emergencia Hídrica"
-    ],
-    "estado": "En desarrollo",
-    "es_alerta": true,
-    "nivel_confiabilidad": "Media",
-    "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    "tiempo_lectura": "2 min",
-    "fuentes_consultadas": [
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito",
-      "Google Alerts - Villa Paranacito"
-    ],
-    "num_actualizaciones": 3,
-    "fecha_publicacion": "30 de Noviembre de 2026, 20:51 hs",
-    "fecha_ultima_actualizacion": "4 de Diciembre de 2026, 20:21 hs",
-    "fecha_inicio_iso": "2026-11-30T20:51:37.412440",
-    "fecha_ultima_actualizacion_iso": "2026-12-04T20:21:43.614546",
-    "resumen_whatsapp": "⚠️ Alerta por tormentas en Entre Ríos, pero en Villa Paranacito el río se mantiene estable a 1.60m y sin evacuados. ¡Precaución! 🌊☔"
   },
   {
     "acontecimiento_id": "2026-12-02-villa-paranacito-incluida-en-plan-de-saneamiento-rio",
