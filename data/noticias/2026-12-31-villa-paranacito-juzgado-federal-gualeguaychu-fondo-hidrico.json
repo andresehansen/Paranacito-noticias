@@ -43,6 +43,16 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://eraverde.com.ar/28040-2/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw04y3J9nZ4ZGx8tAcPOSS2X",
       "fecha_consulta": "2026-12-31T21:49:30.672489"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.diariohuarpe.com/nota/presentaron-un-amparo-para-que-el-fondo-hidrico-financie-obras-contra-las-inundaciones-en-entre-rios-20261231205100&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3PHqYownED7CZW_PSrkS0Q",
+      "fecha_consulta": "2027-01-01T01:18:41.079063"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://infoqom.com.ar/reclaman-que-millones-del-fondo-hidrico-se-destinen-a-obras-contra-inundaciones/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw13Ljmaq8GHcxvZHbbG7wgl",
+      "fecha_consulta": "2027-01-01T01:18:41.084251"
     }
   ],
   "cronologia_actualizaciones": [
@@ -59,16 +69,32 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Bahillo presentó un amparo para que el Fondo Hídrico vaya a obras y no a deuda",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "01:18",
+      "fecha": "2027-01-01",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Presentaron un amparo para que el Fondo Hídrico financie obras contra las inundaciones ...",
+      "es_dato_nuevo": true
+    },
+    {
+      "hora": "01:18",
+      "fecha": "2027-01-01",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Reclaman que millones del Fondo Hídrico se destinen a obras contra inundaciones",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "3858ac4fb93e155f38a11ef064c39d6024a54ba844fba4c8af388a93d058fa8b",
-    "1288b44ab0dd43ddef10095b8bd6e5b34f680eddc6564137e78fd2f4c10a6448"
+    "1288b44ab0dd43ddef10095b8bd6e5b34f680eddc6564137e78fd2f4c10a6448",
+    "e1c465572e52d8727041d16db009a9a9c494d1874561e101765d956f8b63f1ae",
+    "a2f8402d50e85461622a48360668652e7d8646e4a5fd9a32a31270753997b2a4"
   ],
   "fecha_iso": "2026-12-31T21:49:26.919389",
   "fecha_inicio_iso": "2026-12-31T21:49:26.919389",
-  "fecha_ultima_actualizacion_iso": "2026-12-31T21:49:30.672489",
+  "fecha_ultima_actualizacion_iso": "2027-01-01T01:18:41.084251",
   "fecha_publicacion": "31 de Diciembre de 2026, 21:49 hs",
-  "fecha_ultima_actualizacion": "31 de Diciembre de 2026, 21:49 hs",
+  "fecha_ultima_actualizacion": "1 de Enero de 2027, 01:18 hs",
   "archivo": "2026-12-31-villa-paranacito-juzgado-federal-gualeguaychu-fondo-hidrico.json"
 }

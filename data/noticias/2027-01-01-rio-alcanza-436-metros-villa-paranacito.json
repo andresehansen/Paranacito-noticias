@@ -1,0 +1,56 @@
+{
+  "acontecimiento_id": "2027-01-01-rio-alcanza-436-metros-villa-paranacito",
+  "titulo": "El río alcanza los 4,36 metros y se registran autoevacuados en Villa Paranacito",
+  "copete": "Ante el repunte de los ríos en el sur entrerriano, familias del barrio Munilla en Villa Paranacito debieron autoevacuarse a casas de parientes, mientras el Municipio y Defensa Civil monitorean la situación en el Delta.",
+  "cuerpo": [
+    "El nivel del río en la región alcanzó los 4,36 metros, generando anegamientos y obligando a vecinos del barrio Munilla en Villa Paranacito a tomar medidas preventivas. Ante el avance del agua sobre zonas ribereñas, varias familias comenzaron con la autoevacuación hacia hogares de familiares, utilizando ladrillos, maderas y plataformas para elevar los muebles y proteger los bienes esenciales dentro de los hogares.",
+    "Fuentes locales confirmaron que hasta el momento son siete las personas afectadas que debieron dejar sus viviendas de forma preventiva en el ejido urbano de Villa Paranacito. Las instituciones locales, junto a equipos municipales y de seguridad, se encuentran recorriendo las zonas más vulnerables del departamento Islas del Ibicuy para relevar necesidades y brindar asistencia directa a los pobladores isleños.",
+    "Este nuevo repunte hídrico impacta de manera directa en la vida cotidiana de la comunidad, afectando los caminos internos, las defensas precarias y la normal conectividad fluvial en distintos arroyos y bajadas de lancha. Los productores y vecinos de las islas extreman los recaudos ante la crecida, que complica tanto el traslado diario hacia los centros educativos y centros de salud como el resguardo del ganado y la producción local.",
+    "Desde el Comité de Emergencia local se solicita a los vecinos mantenerse informados a través de los canales oficiales de Villa Paranacito y reportar cualquier inconveniente de manera inmediata. Se recomienda evitar transitar por zonas anegadas, asegurar embarcaciones y tener a mano la documentación personal, números de contacto útiles y elementos de primera necesidad en caso de requerir asistencia oficial."
+  ],
+  "resumen": "El río alcanzó los 4,36 metros en Villa Paranacito y ya se registran siete personas autoevacuadas en el barrio Munilla. Las autoridades locales monitorean el impacto de la crecida en todo el departamento Islas del Ibicuy.",
+  "categoria": "Río y Clima",
+  "tags": [
+    "Villa Paranacito",
+    "Crecida del Río",
+    "Islas del Ibicuy",
+    "Defensa Civil",
+    "Delta de Entre Ríos"
+  ],
+  "slug": "rio-alcanza-436-metros-villa-paranacito",
+  "resumen_whatsapp": "🌊 El río llegó a 4,36 metros en Villa Paranacito: hay familias autoevacuadas en el barrio Munilla y el Municipio monitorea la crecida en el Delta. ⚠️",
+  "imagen": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+  "fuente_nombre": "Google Alerts - Villa Paranacito",
+  "fuente_url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/31/125190-el-rio-llego-a-4_36-metros-y-se-auto-evacuaron-familias-del-barrio-munilla&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1PSO--hG-j4wONnsUksAyN",
+  "url_original": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/31/125190-el-rio-llego-a-4_36-metros-y-se-auto-evacuaron-familias-del-barrio-munilla&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1PSO--hG-j4wONnsUksAyN",
+  "estado": "En desarrollo",
+  "nivel_confiabilidad": "Media",
+  "es_alerta": false,
+  "requiere_revision": false,
+  "publicado": true,
+  "fuentes_consultadas": [
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.r2820.com/noticias/2026/12/31/125190-el-rio-llego-a-4_36-metros-y-se-auto-evacuaron-familias-del-barrio-munilla&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw1PSO--hG-j4wONnsUksAyN",
+      "fecha_consulta": "2027-01-01T01:18:47.868805"
+    }
+  ],
+  "cronologia_actualizaciones": [
+    {
+      "hora": "01:18",
+      "fecha": "2027-01-01",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "El río alcanzó los 4,36 metros en Villa Paranacito y ya se registran siete personas autoevacuadas en el barrio Munilla. Las autoridades locales monitorean el impacto de la crecida en todo el departame",
+      "es_dato_nuevo": true
+    }
+  ],
+  "fingerprints": [
+    "0922be17071a76141ce292551370dedc0b16e38a08a2398d60bc4c18e4bfbb3d"
+  ],
+  "fecha_iso": "2027-01-01T01:18:47.868805",
+  "fecha_inicio_iso": "2027-01-01T01:18:47.868805",
+  "fecha_ultima_actualizacion_iso": "2027-01-01T01:18:47.868805",
+  "fecha_publicacion": "1 de Enero de 2027, 01:18 hs",
+  "fecha_ultima_actualizacion": "1 de Enero de 2027, 01:18 hs",
+  "archivo": "2027-01-01-rio-alcanza-436-metros-villa-paranacito.json"
+}

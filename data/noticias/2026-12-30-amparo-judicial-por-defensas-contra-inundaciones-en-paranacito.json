@@ -49,6 +49,11 @@
       "nombre": "Google Alerts - Villa Paranacito",
       "url": "https://www.google.com/url?rct=j&sa=t&url=https://elresaltador.com.ar/fondo-hidrico-la-plata-contra-las-inundaciones-en-letras-del-tesoro/&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw38YO8sg7CVFZFSGcR-zg1B",
       "fecha_consulta": "2026-12-31T21:49:37.772660"
+    },
+    {
+      "nombre": "Google Alerts - Villa Paranacito",
+      "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.noticiasdelacalle.com.ar/noticias/2026/12/31/216492-amparo-colectivo-contra-el-gobierno-de-milei-por-desviar-258000-millones-del-fondo-hidrico-a-letras-del-tesoro&ct=ga&cd=CAIyGjgwMmE4OWQxMTQ1MTFhMmM6Y29tOmVzOlVT&usg=AOvVaw3w2Nqpzy76WG-yW-DCW_rM",
+      "fecha_consulta": "2027-01-01T01:18:50.859700"
     }
   ],
   "cronologia_actualizaciones": [
@@ -79,18 +84,26 @@
       "fuente": "Google Alerts - Villa Paranacito",
       "dato": "Fondo Hídrico: la plata contra las inundaciones, en Letras del Tesoro - El Resaltador",
       "es_dato_nuevo": true
+    },
+    {
+      "hora": "01:18",
+      "fecha": "2027-01-01",
+      "fuente": "Google Alerts - Villa Paranacito",
+      "dato": "Se detalla que el amparo es colectivo y dirigido contra el Gobierno de Milei (Ministerio de Economía), reclamando específicamente por el desvío de $258.000 millones provenientes de un fideicomiso.",
+      "es_dato_nuevo": true
     }
   ],
   "fingerprints": [
     "dbb0fe5cc69a950f87e3d3127516b417de5d02926f3cee27a9a9a0a62c40a5f1",
     "c152de79b0447d403ef2708f7a85a30916bb11bfb86efafecdd01bf1c797f491",
     "3f0dbfaf14bc00462dd24024dc183162a8c0c03fc474892cc3e678a0b8b8bd85",
-    "5a468ba3a982eb7f706b6bbf880452c2ae894601069d1c389a7b50e9cc13dbe8"
+    "5a468ba3a982eb7f706b6bbf880452c2ae894601069d1c389a7b50e9cc13dbe8",
+    "1390f7b825121635f24f9a8729e7cfc720f54f7a9e11899af8901255814c27ab"
   ],
   "fecha_iso": "2026-12-30T21:49:46.184664",
   "fecha_inicio_iso": "2026-12-30T21:49:46.184664",
-  "fecha_ultima_actualizacion_iso": "2026-12-31T21:49:37.772660",
+  "fecha_ultima_actualizacion_iso": "2027-01-01T01:18:50.859700",
   "fecha_publicacion": "30 de Diciembre de 2026, 21:49 hs",
-  "fecha_ultima_actualizacion": "31 de Diciembre de 2026, 21:49 hs",
+  "fecha_ultima_actualizacion": "1 de Enero de 2027, 01:18 hs",
   "archivo": "2026-12-30-amparo-judicial-por-defensas-contra-inundaciones-en-paranacito.json"
 }
