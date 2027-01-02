@@ -1,13 +1,13 @@
 {
-  "ultima_actualizacion": "02/01/2027 05:36",
-  "timestamp_iso": "2027-01-02T05:36:43.425656",
+  "ultima_actualizacion": "02/01/2027 11:05",
+  "timestamp_iso": "2027-01-02T11:05:47.545759",
   "ubicacion": "Villa Paranacito, Entre Ríos",
   "clima": {
-    "temperatura": 20,
-    "sensacion_termica": 19,
+    "temperatura": 21,
+    "sensacion_termica": 21,
     "humedad": 72,
-    "viento_velocidad_kmh": 12,
-    "viento_direccion": "E",
+    "viento_velocidad_kmh": 10,
+    "viento_direccion": "ENE",
     "presion_hpa": 1020,
     "descripcion": "Cielo despejado",
     "icono": "☀️",
@@ -15,34 +15,34 @@
       {
         "fecha": "2027-01-02",
         "temp_max": 30,
-        "temp_min": 17,
+        "temp_min": 18,
         "prob_lluvia": 0,
-        "descripcion": "Nublado",
-        "icono": "☁️"
+        "descripcion": "Parcialmente nublado",
+        "icono": "⛅"
       },
       {
         "fecha": "2027-01-03",
-        "temp_max": 29,
-        "temp_min": 18,
-        "prob_lluvia": 25,
-        "descripcion": "Chaparrones leves",
-        "icono": "🌦️"
+        "temp_max": 28,
+        "temp_min": 19,
+        "prob_lluvia": 31,
+        "descripcion": "Tormenta eléctrica",
+        "icono": "⚡"
       },
       {
         "fecha": "2027-01-04",
-        "temp_max": 31,
-        "temp_min": 21,
-        "prob_lluvia": 49,
+        "temp_max": 30,
+        "temp_min": 20,
+        "prob_lluvia": 59,
         "descripcion": "Llovizna leve",
         "icono": "🌦️"
       },
       {
         "fecha": "2027-01-05",
-        "temp_max": 31,
-        "temp_min": 21,
-        "prob_lluvia": 45,
-        "descripcion": "Llovizna leve",
-        "icono": "🌦️"
+        "temp_max": 30,
+        "temp_min": 22,
+        "prob_lluvia": 53,
+        "descripcion": "Llovizna intensa",
+        "icono": "🌧️"
       }
     ]
   },
@@ -55,6 +55,6 @@
     "color_alerta": "verde",
     "nivel_alerta": 2.3,
     "nivel_evacuacion": 2.6,
-    "actualizado": "2027-01-02 05:36"
+    "actualizado": "2027-01-02 11:05"
   }
 }
